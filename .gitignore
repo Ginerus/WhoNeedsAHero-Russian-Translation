@@ -1,7 +1,14 @@
-﻿OriginalFiles/
-*.exe
-*.dll
-*.pak
-*.assets
-*.bundle
-*.unity3d
+﻿# Original game binaries
+OriginalFiles/**/*.dll
+OriginalFiles/**/*.exe
+
+# Large game resources
+OriginalFiles/**/*.resS
+OriginalFiles/**/*.resource
+
+# Private game data
+OriginalFiles/**/secretkey.txt
+
+# Temporary files
+*.tmp
+*.log
