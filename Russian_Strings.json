@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 2904,
+  "translated_entries": 2954,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -11620,6 +11620,206 @@
     [
       "Let's move, time's of the essence.",
       "Пошли, время не ждёт."
+    ],
+    [
+      "Let's opt for a different occasion",
+      "Давай в другой раз."
+    ],
+    [
+      "Let's rain check; the serpent is in slumber mode at the moment.",
+      "Давай отложим это: сейчас змей спит."
+    ],
+    [
+      "Let's root for you!",
+      "Будем за тебя болеть!"
+    ],
+    [
+      "Let's sidestep that for now. Our primary target, the first God, is within reach! Got the radar with you?",
+      "Давай пока оставим это. Наша главная цель, первый бог, уже совсем близко! Радар у тебя с собой?"
+    ],
+    [
+      "Let's try again...",
+      "Давай попробуем ещё раз..."
+    ],
+    [
+      "Lets get drunk today too!",
+      "Давай и сегодня напьёмся!"
+    ],
+    [
+      "Level",
+      "Уровень"
+    ],
+    [
+      "Liar",
+      "Лжец"
+    ],
+    [
+      "Liar, that breath of yours is not from boar meat",
+      "Лжец, у тебя изо рта пахнет вовсе не кабанятиной."
+    ],
+    [
+      "Libra",
+      "Весы"
+    ],
+    [
+      "Library Guardian",
+      "Страж библиотеки"
+    ],
+    [
+      "Lick",
+      "Лизнуть"
+    ],
+    [
+      "Lie",
+      "Ложь"
+    ],
+    [
+      "Life",
+      "Жизнь"
+    ],
+    [
+      "Like the view? Beautiful, right? Used to be my home before they kicked me out.",
+      "Нравится вид? Красиво, правда? Раньше это был мой дом, пока меня не выгнали."
+    ],
+    [
+      "Liked it, did you? We’re scraping the barrel for that secret ingredient. Not to worry, the black market’s got our back; replenishment’s on its way.",
+      "Понравилось? Наши запасы секретного ингредиента почти иссякли. Не волнуйся, чёрный рынок нас выручит — новая партия уже в пути."
+    ],
+    [
+      "Lil Mushroom",
+      "Маленький гриб"
+    ],
+    [
+      "Lil Mushrooms",
+      "Маленькие грибы"
+    ],
+    [
+      "Line up and wait your turn.",
+      "Встань в очередь и жди своей очереди."
+    ],
+    [
+      "Little Devil",
+      "Маленький дьявол"
+    ],
+    [
+      "Little Devils Group",
+      "Группа маленьких дьяволов"
+    ],
+    [
+      "Little Flying Devil",
+      "Маленький летающий дьявол"
+    ],
+    [
+      "Little elf",
+      "Маленький эльф"
+    ],
+    [
+      "Loading your data.",
+      "Загрузка твоих данных."
+    ],
+    [
+      "Wait in silence so you dont awaken the dragon...",
+      "Жди молча, чтобы не разбудить дракона..."
+    ],
+    [
+      "Lock clicks open.  ",
+      "Замок щёлкает и открывается.  "
+    ],
+    [
+      "Lockpicking",
+      "Взлом замков"
+    ],
+    [
+      "Long live the Queen!",
+      "Да здравствует королева!"
+    ],
+    [
+      "Longsword",
+      "Длинный меч"
+    ],
+    [
+      "Look at me now... I'm a nobody! I ended up being captured after I escape and they turned me into a slave! No one should live like this!",
+      "Посмотри, кем я стал... Я теперь никто! После побега меня поймали и сделали рабом! Никто не должен так жить!"
+    ],
+    [
+      "Look at the size of this crazy person",
+      "Только посмотри на размеры этого безумца!"
+    ],
+    [
+      "Look at this beauty, now you should be able to cut even the toughest iron in the world",
+      "Полюбуйся на эту красоту! Теперь ты сможешь разрубить даже самую прочную сталь в мире."
+    ],
+    [
+      "Look for me once you're back at the castle. A soothing bath awaits you as well.",
+      "Загляни ко мне, когда вернёшься в замок. Тебя также ждёт расслабляющая ванна."
+    ],
+    [
+      "Look frail, do I? Mind over muscle, buddy. Watch and learn.",
+      "Кажусь слабым? Главное — сила духа, приятель. Смотри и учись."
+    ],
+    [
+      "Look hahA",
+      "Смотри, ха-ха!"
+    ],
+    [
+      "Look his legs, so tiny",
+      "Посмотри на его ноги, такие крошечные."
+    ],
+    [
+      "Look is the dark maaage!",
+      "Смотри, это Тёмный маааг!"
+    ],
+    [
+      "Look on the bright side, at least now you can store something when you need to.",
+      "Посмотри на это с хорошей стороны: теперь ты хотя бы можешь хранить вещи, когда понадобится."
+    ],
+    [
+      "Look to his third eye!",
+      "Посмотри на его третий глаз!"
+    ],
+    [
+      "Look up! A portal is already being opened right over the kingdom, and if that's what we imagine, it intends to release the Soul Eater to kill everyone.",
+      "Посмотри наверх! Прямо над королевством уже открывают портал. И если наши догадки верны, через него собираются выпустить Пожирателя душ, чтобы он всех убил."
+    ],
+    [
+      "Look who's back! All this time hangin' out better have made us BFFs.",
+      "Смотрите, кто вернулся! Надеюсь, за всё это время мы стали лучшими друзьями."
+    ],
+    [
+      "Look, I've started a family! Meet my wonderful son Junior.",
+      "Смотри, я завёл семью! Познакомься с моим замечательным сыном Джуниором."
+    ],
+    [
+      "Look, are just stories",
+      "Послушай, это всего лишь истории."
+    ],
+    [
+      "Looking a little lost, can't find the castle, huh? No worries, I found someone who knows the way, just gonna cost you a brew barrel.",
+      "Похоже, ты заблудился и не можешь найти замок, да? Не беда, я нашёл того, кто знает дорогу. Правда, это обойдётся тебе в бочку пива."
+    ],
+    [
+      "Looks like I got a little dirty, could you clean it up for me?",
+      "Кажется, я немного испачкался. Не мог бы ты меня почистить?"
+    ],
+    [
+      "Looks like I'm late, everyone's already gone. Maybe you'd like to buy something?",
+      "Похоже, я опоздал — все уже ушли. Может, хочешь что-нибудь купить?"
+    ],
+    [
+      "Looks like I've got no choice but to show you what I've been hiding up my sleeve.",
+      "Похоже, мне ничего не остаётся, кроме как показать тебе то, что я припрятал в рукаве."
+    ],
+    [
+      "Looks like he's creating a monster to participate in the tournament.",
+      "Похоже, он создаёт монстра для участия в турнире."
+    ],
+    [
+      "Looks like one of those armors is hidden under the sea.",
+      "Похоже, одна из этих броней спрятана под водой."
+    ],
+    [
+      "Looks like the Golden Boar had been lurking just beyond the Gods' Main Hall.",
+      "Похоже, Золотой кабан скрывался неподалёку от Главного зала богов."
     ]
   ]
 }
