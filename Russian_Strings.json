@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 4058,
+  "translated_entries": 4108,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -16236,6 +16236,206 @@
     [
       "TOTAL HOAX",
       "ПОЛНЫЙ ОБМАН"
+    ],
+    [
+      "TOUGH HERO",
+      "КРЕПКИЙ ГЕРОЙ"
+    ],
+    [
+      "TRADE",
+      "Обмен"
+    ],
+    [
+      "TRADE ME",
+      "ОБМЕНЯЙ МЕНЯ"
+    ],
+    [
+      "TRADE ME FOR GOD SAKE",
+      "ОБМЕНЯЙ МЕНЯ, РАДИ БОГА"
+    ],
+    [
+      "TRUST SHE'S THE QUEEN",
+      "ПОВЕРЬ, ОНА КОРОЛЕВА"
+    ],
+    [
+      "TRY",
+      "ПОПРОБОВАТЬ"
+    ],
+    [
+      "AGAIN",
+      "ЕЩЁ РАЗ"
+    ],
+    [
+      "TUS SEGUIDORES ESTÁN CANSADOS, INTENTA DE NUEVO MÁS TARDE",
+      "ТВОИ ПОСЛЕДОВАТЕЛИ УСТАЛИ. ПОПРОБУЙ СНОВА ПОЗЖЕ."
+    ],
+    [
+      "Taaank yahhh, mister adventurer!",
+      "Спа-а-асибо тебе, господин искатель приключений!"
+    ],
+    [
+      "Table for learning how to make potions. Perhaps you should learn how to make the love potion.",
+      "Стол для изучения алхимии. Возможно, тебе стоит научиться готовить приворотное зелье."
+    ],
+    [
+      "Take a quick one",
+      "Быстро выпить"
+    ],
+    [
+      "Take a shower wearing armor",
+      "Принять душ, не снимая брони"
+    ],
+    [
+      "Take cover! He's approaching!",
+      "В укрытие! Он приближается!"
+    ],
+    [
+      "Take him back to the castle",
+      "Отвести его обратно в замок"
+    ],
+    [
+      "Take him down",
+      "Одолеть его"
+    ],
+    [
+      "Take me with you",
+      "Возьми меня с собой"
+    ],
+    [
+      "Take out Saori. If you do this, I'll never doubt you again.",
+      "Убей Саори. Если сделаешь это, я больше никогда в тебе не усомнюсь."
+    ],
+    [
+      "Take the blue one.",
+      "Возьми синий."
+    ],
+    [
+      "Take these coins as a thank you for your bravery.",
+      "Возьми эти монеты в благодарность за твою храбрость."
+    ],
+    [
+      "Take these cookies, they will help! ",
+      "Возьми это печенье, оно поможет! "
+    ],
+    [
+      "Take this chocolate first, buddy. Gotta add some sweetness to that topsy-turvy heart of yours first.",
+      "Для начала возьми этот шоколад, приятель. Нужно подсластить твоё перевёрнутое вверх дном сердечко."
+    ],
+    [
+      "Talk about being biased...",
+      "Вот это предвзятость..."
+    ],
+    [
+      "Talk to animals",
+      "Разговаривать с животными"
+    ],
+    [
+      "Talking Vase",
+      "Говорящая ваза"
+    ],
+    [
+      "Tame Baby Dragon",
+      "Приручить маленького дракона"
+    ],
+    [
+      "Tanned",
+      "Загорелый"
+    ],
+    [
+      "Tea",
+      "Чай"
+    ],
+    [
+      "Teach me",
+      "Научи меня"
+    ],
+    [
+      "Tear out the dragon's tongue",
+      "Выдрать язык дракона"
+    ],
+    [
+      "Tell a story",
+      "Рассказать историю"
+    ],
+    [
+      "Tell me, if you've made it this far, you believe you can win, right?",
+      "Скажи мне: раз уж ты зашёл так далеко, ты ведь веришь, что сможешь победить?"
+    ],
+    [
+      "Tell that chicken to be quiet!",
+      "Скажи той курице, чтобы замолчала!"
+    ],
+    [
+      "Tell the truth",
+      "Сказать правду"
+    ],
+    [
+      "Temperature 10,000°C",
+      "Температура 10 000 °C"
+    ],
+    [
+      "Temperature 42°C",
+      "Температура 42 °C"
+    ],
+    [
+      "Temperature 50°C",
+      "Температура 50 °C"
+    ],
+    [
+      "Ten thousand for each individual",
+      "По десять тысяч на каждого"
+    ],
+    [
+      "TerrIffyed",
+      "В УЖАСЕ"
+    ],
+    [
+      "Texts powered by GPT-4",
+      "Тексты созданы с помощью GPT-4"
+    ],
+    [
+      "Th..thank... you. Now, I can ... re... rest in peace. (There you go, soon he should turn to ashes and his suffering will end. Rest in peace, little friend.)",
+      "С..спаси...бо. Теперь я могу... поко...иться с миром. (Вот и всё. Скоро он превратится в пепел, и его мучения закончатся. Покойся с миром, маленький друг.)"
+    ],
+    [
+      "Thaaaank you adventurer! I will never forget that! ",
+      "Спа-а-асибо тебе, искатель приключений! Я никогда этого не забуду! "
+    ],
+    [
+      "Thaaank you thank you, I promise to reward you.",
+      "Спаси-и-ибо, спасибо! Обещаю тебя вознаградить."
+    ],
+    [
+      "Thank you",
+      "Спасибо"
+    ],
+    [
+      "Thank you for believing in me, I promise I'll be back to reward you.",
+      "Спасибо, что поверил в меня. Обещаю вернуться и вознаградить тебя."
+    ],
+    [
+      "Thank you for making my daughter's dream come true. Now that you are married, you are part of the family! Hi-Five!",
+      "Спасибо, что исполнил мечту моей дочери. Теперь, когда вы женаты, ты часть нашей семьи! Дай пять!"
+    ],
+    [
+      "Thank you for the money good hero. This is good money",
+      "Спасибо за деньги, добрый герой. Это хорошие деньги."
+    ],
+    [
+      "Thank you friend, I promise to reward you.",
+      "Спасибо, друг. Обещаю тебя вознаградить."
+    ],
+    [
+      "Thank you hero, I owe you one. I have to leave now, 2023 is at War!...and Grimar's kingdom needs you! ",
+      "Спасибо, герой, я твой должник. Мне пора идти: в 2023 году идёт война!... И королевству Гримар нужен ты! "
+    ],
+    [
+      "Thank you my friend. But I didn't forget your debt, we drank a lot together. You owe me 300 coins, remember?",
+      "Спасибо, друг мой. Но я не забыл о твоём долге: мы вместе много выпили. Ты должен мне 300 монет, помнишь?"
+    ],
+    [
+      "Thank you so much adventurer!",
+      "Огромное спасибо, искатель приключений!"
     ]
   ]
 }
