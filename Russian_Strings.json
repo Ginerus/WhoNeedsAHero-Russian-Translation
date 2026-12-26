@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "complete",
-  "translated_entries": 6204,
+  "translated_entries": 6307,
   "note": "Полный перевод списка English_Strings.txt. Все непустые строки исходного файла сопоставлены с переводами; многострочные значения сохранены как многострочные ключи. Варианты исходных строк, отличающиеся только пробелами в конце, сохранены отдельно для точного сопоставления.",
   "translations": [
     [
@@ -24820,6 +24820,418 @@
     [
       "“\"Dear Executioner <3. I know you wear this hood because you’re ugly as hell, but I love you with all my heart! My hammer will always be yours. With love, John the Blacksmith”\"",
       "«Дорогой палач <3. Я знаю, что ты носишь этот капюшон, потому что ты чертовски уродлив, но я люблю тебя всем сердцем! Мой молот всегда будет твоим. С любовью, Джон Кузнец»"
+    ],
+    [
+      "Unable to load your saved data in the Cloud. Check your internet and restart the game again.\n\nIf you wish to continue, you may lose your saved data in the cloud. Do you want to continue anyway?",
+      "Не удалось загрузить сохранение из облака. Проверьте подключение к интернету и перезапустите игру.\n\nЕсли вы продолжите, данные сохранения в облаке могут быть потеряны. Всё равно хотите продолжить?"
+    ],
+    [
+      "No",
+      "Нет"
+    ],
+    [
+      "TRY\nAGAIN",
+      "ПОПРОБОВАТЬ\nСНОВА"
+    ],
+    [
+      "Yes",
+      "Да"
+    ],
+    [
+      "yes",
+      "да"
+    ],
+    [
+      "no",
+      "нет"
+    ],
+    [
+      "EXCLUSIVE\nHAT!",
+      "ЭКСКЛЮЗИВНАЯ\nШЛЯПА!"
+    ],
+    [
+      "                You and the queen now have an agreement, not just an agreement, but also a secret. If anyone finds out that you conspired and killed the king, you could be beheaded in public. However, you don't care since you are invincible and no one in the kingdom can defeat you.",
+      "                Теперь вас с королевой связывает не просто договор, но и общая тайна. Если кто-нибудь узнает, что вы сговорились и убили короля, вас могут публично казнить. Но вам всё равно: вы непобедимы, и в королевстве нет никого, кто смог бы одолеть вас."
+    ],
+    [
+      "                The queen quickly spreads the news that the king is dead, but that the culprit, the mad alchemist, has been arrested. To celebrate, the two of you have a wild party in the royal bedroom. And when I say wild, I mean they could probably hear you throughout the kingdom.",
+      "                Королева быстро распространяет весть о смерти короля, объявляя, что виновник — безумный алхимик — уже арестован. В честь этого вы устраиваете бурную вечеринку в королевской спальне. И поверьте, её, должно быть, слышало всё королевство."
+    ],
+    [
+      "                The next day, you decide to continue your journey and hunt the Gods. However, the people of Grimar now worship you as a legendary hero - perhaps even a bit too legendary after that epic party.",
+      "                На следующий день вы решаете продолжить путь и отправиться на охоту за богами. Однако жители Гримара уже поклоняются вам как легендарному герою — возможно, после той грандиозной вечеринки даже чересчур легендарному."
+    ],
+    [
+      "                You have saved the kingdom again, and again. And the king is eternally grateful to you, no wealth in the world is enough to thank you for what you have done. He is so grateful that if he could, he would carry your child in his belly.",
+      "                Вы снова и снова спасали королевство. Король бесконечно благодарен вам, и никаких сокровищ мира не хватит, чтобы отблагодарить за ваши подвиги. Он настолько признателен, что, будь у него такая возможность, сам бы выносил для вас ребёнка."
+    ],
+    [
+      "                However, as an upright and loyal hero, you inform the king about the queen's treachery, even if it may cause you problems. Unfortunately, the king is so blinded by love for her that the queen manages to deceive him and make you appear as a liar.",
+      "                Однако вы, как честный и преданный герой, рассказываете королю о предательстве королевы, даже понимая, что это может обернуться против вас. К сожалению, любовь настолько ослепила короля, что королева сумела обмануть его и выставить вас лжецом."
+    ],
+    [
+      "                Although you feel like you should help the king get out of this abusive relationship, you decide that your mission to prove yourself as the strongest is more important and continue your journey to seek the gods.",
+      "                Вы чувствуете, что должны помочь королю выбраться из этих разрушительных отношений. Но решаете, что важнее доказать, что вы сильнейший, и продолжаете путь в поисках богов."
+    ],
+    [
+      "        And part of the story finally comes to an end. That adventurer who once wore only underwear and was a nobody is now hated by the whole kingdom. Everyone blames you for the destruction of the Kingdom, because they had pinned all their hopes on you. ",
+      "        И вот одна из историй подходит к концу. Когда-то вы были никем — жалким искателем приключений в одном лишь нижнем белье. Теперь же вас ненавидит всё королевство. Все винят вас в его разрушении, ведь когда-то возлагали на вас все свои надежды."
+    ],
+    [
+      "        The Devourer of Souls got tired of destroying the kingdom and decided to go on vacation, some say he even has a family now. After that, the kingdom was rebuilt, the markets started to function and people could walk freely around the kingdom again. ",
+      "        Пожирателю душ надоело разрушать королевство, и он решил отправиться в отпуск. Говорят, теперь у него даже есть семья. После этого королевство восстановили, рынки снова заработали, а жители вновь смогли свободно гулять по улицам."
+    ],
+    [
+      "        Despite not saving the kingdom and everyone hating you, you raised your head and went on your way, because a true hero never gives up.",
+      "        Несмотря на то что вы не спасли королевство и теперь все вас ненавидят, вы не опустили голову и отправились дальше. Ведь настоящий герой никогда не сдаётся."
+    ],
+    [
+      "        And finally a part of the story comes to an end. That adventurer who once wore only underwear and a pair of socks, has now become the Hero of the people! Gradually, the Kingdom of Grimar rebuilt itself again, the markets returned to work and people walked freely through the kingdom, without fear.",
+      "        И вот одна из историй наконец подходит к концу. Искатель приключений, который когда-то носил лишь нижнее бельё и пару носков, стал Народным героем! Постепенно королевство Гримар вновь отстроилось, рынки заработали, а люди снова смогли без страха свободно гулять по его улицам."
+    ],
+    [
+      "        Your name traveled all over the world... they even christened a continent with your name. Your name became a new religion. Unfortunately the king of Grimar fell into a coma after being stung by a giant wasp, which transmitted a virus called Coruna. Everyone was saddened, but they knew that there was an even better candidate to be the new king of Grimar! ",
+      "        Молва о вас разнеслась по всему миру... В вашу честь даже назвали целый континент. Ваше имя стало основой новой религии. К сожалению, король Гримара впал в кому после укуса гигантской осы, переносившей вирус под названием «Корона». Все опечалились, но знали, что есть кандидат куда лучше на роль нового короля Гримара!"
+    ],
+    [
+      "        Exactly, you should be the new King. You do not accept the offer, of course, because your journey could not end here in Grimar! after all... who needs a hero? Perhaps another kingdom is in need of your help. You then continue your journey, seeking fame, money and glory!",
+      "        Именно вы должны стать новым королём! Разумеется, вы отказываетесь от предложения: ваше путешествие не может закончиться здесь, в Гримаре! В конце концов... кому нужен герой? Возможно, помощи ждёт другое королевство. И вы продолжаете путь в поисках славы, денег и величия!"
+    ],
+    [
+      "        It's okay, these beings are called Gods because they are the strongest. Despite you being the strongest hero in the Kingdom, you still lack power. You return to the streets of the kingdom with your tail between your legs, fearing that the Goddess of Beauty might find you and give you another beating.",
+      "        Ничего страшного: этих существ называют богами не просто так — они сильнейшие. Пусть вы и самый могущественный герой королевства, вашей силы всё ещё недостаточно. Поджав хвост, вы возвращаетесь на улицы королевства, опасаясь, что Богиня Красоты найдёт вас и снова задаст вам трёпку."
+    ],
+    [
+      "        You decide to hide in an inn and take a bath to heal your wounds, but when you look at yourself in the mirror, you notice that your beauty has been taken away as well. You were already unattractive, but now you look even worse. Fortunately, someone played the legendary trumpets of the valkyries. All the valkyries were summoned, and the Goddess of Beauty was defeated.",
+      "        Вы решаете спрятаться в таверне и принять ванну, чтобы залечить раны. Но, взглянув в зеркало, замечаете, что вас лишили ещё и красоты. Вы и раньше не были красавцем, но теперь выглядите совсем ужасно. К счастью, кто-то протрубил в легендарные трубы валькирий. Все валькирии явились на зов, и Богиня Красоты была повержена."
+    ],
+    [
+      "         But make no mistake, you still remain ugly and weak. However, you're a hero, and heroes don't give up easily. You raise your head and continue your journey. Now it's your turn to seek revenge against the gods.",
+      "         Но не обольщайтесь: вы всё ещё уродливы и слабы. Однако вы герой, а герои не сдаются так просто. Вы поднимаете голову и продолжаете путь. Теперь настала ваша очередь мстить богам."
+    ],
+    [
+      "          You did it. YOU REALLY DID IT! As you emerged from the sewers, the entire kingdom was in celebration, rejoicing because they had regained their beauty. The news of the Goddess of Beauty being defeated by a hero spread far and wide across the world.",
+      "          Вы сделали это. ВЫ И ПРАВДА СДЕЛАЛИ ЭТО! Когда вы выбрались из канализации, всё королевство праздновало возвращение красоты. Весть о том, что герой победил Богиню Красоты, разлетелась по всему миру."
+    ],
+    [
+      "         The news that spread was: ",
+      "         По всему миру разнеслась такая весть: "
+    ],
+    [
+      "          But you knew that your potential was much greater than that. A demigod? That's a joke. You are above that. It was time for the Gods to get ready because you were just getting started..",
+      "          Но вы знали, что способны на гораздо большее. Полубог? Да это смешно. Вы стоите выше этого. Богам пора приготовиться: вы только начинаете..."
+    ],
+    [
+      "        The end of the grand tournament finally comes to an end, you are defeated and forgotten by everyone! Passed out in the middle of the arena, the guards think you're dead and throw you in a pile of dead bodies.",
+      "        Великий турнир наконец завершён. Вы потерпели поражение, и все о вас забыли! Без сознания посреди арены, вы кажетесь стражникам мёртвым, и они бросают вас в кучу трупов."
+    ],
+    [
+      "         After a few days, you wake up inside a henhouse, being attacked by a group of chickens. You then walk back through the Kingdom, but no one recognizes you, it's like you're a ghost. With your defeat, all wives now belonged to the greatest Hero of all, Juggermon!",
+      "         Несколько дней спустя вы приходите в себя в курятнике, где на вас нападает стая куриц. Вы возвращаетесь в королевство, но никто вас не узнаёт — словно вы призрак. После вашего поражения все жёны теперь принадлежат величайшему из героев — Джаггермону!"
+    ],
+    [
+      "        Despite having lost the grand hero tournament, you raised your head, took the feathers out of your ass and went on your way, because a true hero never gives up. YOU WILL RISE AGAIN!!",
+      "        Несмотря на поражение в великом турнире героев, вы подняли голову, вытащили перья из задницы и отправились дальше. Ведь настоящий герой никогда не сдаётся. ВЫ ЕЩЁ ВОССТАНЕТЕ!!"
+    ],
+    [
+      "        The grand hero tournament finally comes to an end and you are the greatest Hero of all! The crowd won't stop screaming your name and start throwing their underclothes in your direction! Naked, the crowd invades the arena and starts celebrating with you, they throw you in the air and start a cult in your name!",
+      "        Великий турнир героев наконец завершён, и вы стали величайшим Героем всех времён! Толпа без умолку скандирует ваше имя и бросает в вашу сторону своё нижнее бельё! Люди раздеваются, врываются на арену и празднуют вместе с вами: подбрасывают вас в воздух и создают культ в вашу честь!"
+    ],
+    [
+      "        After your victory, the news spread and people started to see you as a new God, the old God they believed in no longer existed, now all prayers were made for you. All the evil that existed in the world disappeared. You've traveled the world, ended 837 wars, saved over 7541 marriages, and discovered secret places never before accessed by an ordinary human.",
+      "        После вашей победы весть разлетелась повсюду, и люди начали считать вас новым богом. Прежнего бога больше не существовало — теперь все молитвы обращали к вам. Всё зло в мире исчезло. Вы объездили весь свет, завершили 837 войн, спасли более 7541 брака и открыли тайные места, куда прежде не ступала нога обычного человека."
+    ],
+    [
+      "        You were the greatest hero of all time, but now what? There must be something you couldn't do! The answer was simple: Gods! You were no longer a hero, you wanted to become a true god. You then go on your new journey, now in search of other Gods to test your newfound strength!",
+      "        Вы стали величайшим героем всех времён. Но что теперь? Неужели осталось что-то, чего вы не можете сделать? Ответ прост: боги! Вы больше не хотите быть героем — вы желаете стать настоящим богом. И отправляетесь в новое путешествие, чтобы найти других богов и испытать обретённую силу!"
+    ],
+    [
+      "Reach level 20 to learn ",
+      "Достигните 20-го уровня, чтобы изучить "
+    ],
+    [
+      "IN DEVELOPMENT...\n\nAVAILABLE SOON.",
+      "В РАЗРАБОТКЕ...\n\nСКОРО БУДЕТ ДОСТУПНО."
+    ],
+    [
+      "NO,\nFUCK YOU",
+      "НЕТ,\nДА ПОШЁЛ ТЫ"
+    ],
+    [
+      "<color=#FDBB1E>Gifts</color> fall from the sky starting from <color=#FDBB1E>level 17</color>.\nTo <color=#FDBB1E>change weapons</color>, unlock your house and use the <color=#FDBB1E>furniture</color>: Change Sword.",
+      "<color=#FDBB1E>Подарки</color> начинают падать с неба с <color=#FDBB1E>17-го уровня</color>.\nЧтобы <color=#FDBB1E>сменить оружие</color>, откройте свой дом и воспользуйтесь <color=#FDBB1E>мебелью</color>: «Смена меча»."
+    ],
+    [
+      "FIND SR. EDWARD AND EARN THE ",
+      "НАЙДИТЕ СЭРА ЭДВАРДА И ПОЛУЧИТЕ "
+    ],
+    [
+      "Loading your data.\nWait in silence so you dont awaken the dragon...",
+      "Загружаем ваши данные.\nСоблюдайте тишину, чтобы не разбудить дракона..."
+    ],
+    [
+      "ACCEPT\nQUEST",
+      "ПРИНЯТЬ\nЗАДАНИЕ"
+    ],
+    [
+      "QUEST\nDIFFICULTY:",
+      "СЛОЖНОСТЬ\nЗАДАНИЯ:"
+    ],
+    [
+      " FIRST ",
+      " ПЕРВЫЙ "
+    ],
+    [
+      " PURCHASE!",
+      " ПОКУПКА!"
+    ],
+    [
+      "This dragon scale symbolizes that you successfully tamed dragon. ",
+      "Эта чешуйка дракона — знак того, что вам удалось приручить дракона. "
+    ],
+    [
+      "The only thing you can hear is the noise of the wind, it seems that everyone is afraid to approach because of the curse. The coffin is covered with sand, but you approach and notice that some writing is hidden behind the sand: ",
+      "Слышен лишь шум ветра. Кажется, все боятся приближаться из-за проклятия. Гроб занесён песком, но вы подходите ближе и замечаете надпись, скрытую под песком: "
+    ],
+    [
+      "The only thing you can hear is the noise of the wind, it seems that everyone is afraid to approach because of the curse. The coffin is covered with snow, but you approach and notice that some writing is hidden behind the snow: ",
+      "Слышен лишь шум ветра. Кажется, все боятся приближаться из-за проклятия. Гроб занесён снегом, но вы подходите ближе и замечаете надпись, скрытую под снегом: "
+    ],
+    [
+      "Your sanity is questionable, as you opt to take the flaming poster. As it burns and scorches your fingers, you manage to read part of it: ",
+      "Ваше здравомыслие вызывает сомнения: вы решаете взять горящий плакат. Обжигая пальцы, вам удаётся прочесть часть надписи: "
+    ],
+    [
+      "The fire is blazing; reaching in would cause a serious burn. Instead, you ingeniously decide to read the poster without touching it. It reads: ",
+      "Пламя бушует, и попытка дотянуться до плаката закончилась бы серьёзными ожогами. Вместо этого вы гениально решаете прочитать его, не прикасаясь. На нём написано: "
+    ],
+    [
+      "An immense energy radiates from the object, as if it were alive and craving for blood. Hesitant, you place your hand inside, but the object detects your fear. A voice resonates in your mind: ",
+      "От предмета исходит колоссальная энергия, словно он живой и жаждет крови. Сомневаясь, вы просовываете внутрь руку, но предмет чувствует ваш страх. В голове раздаётся голос: "
+    ],
+    [
+      "An immense energy radiates from the object, as if it were alive and craving for blood. Resolved to make sacrifices to conquer the gods, you choose to place your hand inside the object. Almost immediately, a voice resonates in your mind: ",
+      "От предмета исходит колоссальная энергия, словно он живой и жаждет крови. Решив принести жертвы ради покорения богов, вы просовываете внутрь руку. Почти сразу в голове раздаётся голос: "
+    ],
+    [
+      "Oink! Oink! ",
+      "Хрю-хрю! "
+    ],
+    [
+      "Nose pinched, you approach that mess to brainstorm a master strategy. Looking closely, you brain kicks into overdrive, working out a mathematical formula for a back-flipping leap over the poop, retrieving what was inside with your sword's tip. The math was just kid's stuff: ",
+      "Зажав нос, вы подходите к этой куче, чтобы придумать гениальный план. Присмотревшись, вы заставляете мозг работать на полную мощность и вычисляете формулу для сальто через навоз, чтобы достать спрятанное кончиком меча. Математика для вас — детская забава: "
+    ],
+    [
+      "As the reincarnation of the ancient pharaoh, magic barriers are just minor annoyances. You shatter the magical barrier around the tower, only to find another guarding the door. The living locks address you, ",
+      "Будучи перерождением древнего фараона, вы считаете магические барьеры сущей мелочью. Вы разбиваете защиту вокруг башни, но у двери обнаруживается ещё один барьер. Живые замки обращаются к вам: "
+    ],
+    [
+      "A suspiciously pristine chest in an abandoned library screams ",
+      "Подозрительно чистый сундук в заброшенной библиотеке буквально кричит: "
+    ],
+    [
+      "You hold the egg in your hand, encouraging it to trust in its own potential, then launch it skyward with all your might. The egg cracks open, and its first steps become ",
+      "Вы держите яйцо в руках, убеждаете его поверить в собственные силы, а затем изо всех сил подбрасываете в небо. Скорлупа трескается, и его первые шаги превращаются в "
+    ],
+    [
+      "Among the thousands of books in the library, you pick the first edition of ",
+      "Среди тысяч книг в библиотеке вы выбираете первое издание произведения "
+    ],
+    [
+      "You try to use the little magic knowledge that you have, the only thing you can decrypt is: ",
+      "Вы пытаетесь применить скромные познания в магии. Единственное, что вам удаётся расшифровать: "
+    ],
+    [
+      "An old wise man once said to me: ",
+      "Один старый мудрец как-то сказал мне: "
+    ],
+    [
+      "Bara buuuu biiinuuuu babiparu puuuuu ratatu! Oh yeah lets dance baby blue! radadaaaaaaam! ",
+      "Бара буууу бииинуууу бабипару пуuuуу ратату! О да, потанцуем, детка! Рададааааам! "
+    ],
+    [
+      "But I'm broooooookeeee!!!! ",
+      "Но я же нищийииии!!!! "
+    ],
+    [
+      "Look up! A portal is already being opened right over the kingdom, and if that's what we imagine, it intends to release the Soul Eater to kill everyone. ",
+      "Посмотрите наверх! Прямо над королевством уже открывается портал. Судя по всему, через него собираются выпустить Пожирателя душ, чтобы он всех уничтожил."
+    ],
+    [
+      "Alright then. ",
+      "Ну что ж. "
+    ],
+    [
+      "Could you ask some of your followers to protect my farm? You never know when the monsters will attack again. I can afford that. ",
+      "Не мог бы ты попросить кого-нибудь из своих последователей защитить мою ферму? Никогда не знаешь, когда монстры нападут снова. Я могу за это заплатить. "
+    ],
+    [
+      "3 ears of corn and 10 gold coins, that's all I have! ",
+      "Три початка кукурузы и 10 золотых монет — вот и всё, что у меня есть! "
+    ],
+    [
+      "“Stones don't hold grudges or anger. They are grateful to have met you.",
+      "«Камни не умеют злиться и таить обиды. Они благодарны за встречу с тобой.»"
+    ],
+    [
+      "“They can't hear you, but they can feel the warmth of your heart. They are grateful to have met you.",
+      "«Они не слышат тебя, но чувствуют тепло твоего сердца. Они благодарны за встречу с тобой.»"
+    ],
+    [
+      "Since we're married now and you have the riding skill. Wouldn't you mind riding me? ",
+      "Раз уж мы теперь женаты, а ты умеешь ездить верхом, не хочешь прокатиться на мне? "
+    ],
+    [
+      "You are right, you are a HERO... And heroes need to make sacrifices! Don't worry, I won't tell anyone it was you. ",
+      "Ты прав, ты же ГЕРОЙ... А героям приходится приносить жертвы! Не волнуйся, я никому не скажу, что это был ты. "
+    ],
+    [
+      "Congratulations. I didn't think you would get this far. Now that you've reached level 20, it's time to become a Knight. ",
+      "Поздравляю! Не думал, что ты зайдёшь так далеко. Теперь, когда ты достиг 20-го уровня, пора стать рыцарем."
+    ],
+    [
+      "Now do you want an advice for your life? An old friend taught me. ",
+      "Хочешь совет на всю жизнь? Меня ему научил старый друг."
+    ],
+    [
+      "As my old friend Paralytic Dinosaur used to say... ",
+      "Как говаривал мой старый друг, Парализованный Динозавр... "
+    ],
+    [
+      "I knew a man once who said, ",
+      "Однажды я знал человека, который сказал: "
+    ],
+    [
+      "Would you like to confess your sins? ",
+      "Не желаете исповедаться? "
+    ],
+    [
+      "Did you hear about the tragedy that happened? It looks like a snake swallowed the farmer, it was hidden in his basket. ",
+      "Слышал о случившейся трагедии? Похоже, змея проглотила фермера — она пряталась в его корзине."
+    ],
+    [
+      "You're lying, they don't exist. ",
+      "Ты лжёшь, их не существует."
+    ],
+    [
+      "(It looks like someone just killed that mouse, who was it?) ",
+      "(Похоже, кто-то только что убил эту мышь. Кто бы это мог быть?) "
+    ],
+    [
+      "Thank you for making my daughter's dream come true. Now that you are married, you are part of the family! Hi-Five! ",
+      "Спасибо, что исполнил мечту моей дочери. Теперь, когда вы женаты, ты часть нашей семьи! Дай пять! "
+    ],
+    [
+      "Why not? You broke my heart...I shall return to the bottom of the sea, goodbye. ",
+      "Почему бы и нет? Ты разбил мне сердце... Я возвращаюсь на морское дно. Прощай."
+    ],
+    [
+      "But before I go! Maaaan, you're insane. Thank you for playing, wish you all the best. The Kingdom is on debt with you! ",
+      "Но перед уходом! Чувак, ты просто безумен. Спасибо за игру, желаю тебе всего наилучшего. Королевство перед тобой в долгу! "
+    ],
+    [
+      "You are even more handsome.......Ok, enough with the small talk. ",
+      "Ты стал ещё красивее... Ладно, хватит болтать."
+    ],
+    [
+      "Alright, just a little clue for ya: starts with ",
+      "Ладно, вот тебе небольшая подсказка: начинается на "
+    ],
+    [
+      "Kept mutterin': ",
+      "Всё бормотал: "
+    ],
+    [
+      "But aren't you married? Your place in hell must be reserved already. ",
+      "Но разве ты не женат? Для тебя в аду уже наверняка забронировано местечко. "
+    ],
+    [
+      "Got some gold to spare for my shop expansion? I'd hit up the King, but the guards are all ",
+      "Не найдётся немного золота на расширение моей лавки? Я бы обратился к королю, но вся стража "
+    ],
+    [
+      "Yesterday is history, tomorrow is a mystery, and today is a gift. That's why it's called the ",
+      "Вчера — уже история, завтра — загадка, а сегодня — подарок. Именно поэтому его называют "
+    ],
+    [
+      "Oh, and 'cause I got the boot, you can just say ",
+      "А, и раз уж меня вышвырнули, можешь просто сказать "
+    ],
+    [
+      "Easy enough, right? Just say ",
+      "Всё просто, правда? Просто скажи "
+    ],
+    [
+      "Here's a hint: starts with ",
+      "Вот подсказка: начинается на "
+    ],
+    [
+      "Or, did you hit your head and think, ",
+      "Или ты ударился головой и решил, что "
+    ],
+    [
+      "She preached the whole ",
+      "Она проповедовала целую "
+    ],
+    [
+      "Fancy some pirate-hunting? We share the booty 50/50. Oh, and I even got this ",
+      "Не хочешь поохотиться на пиратов? Добычу поделим пополам. И, кстати, у меня даже есть "
+    ],
+    [
+      "First, I was like ",
+      "Сначала я был такой: "
+    ],
+    [
+      "Word on the street is you're playing ",
+      "По слухам, ты играешь в "
+    ],
+    [
+      "What's the deal with this water? Doesn't scream ",
+      "Что не так с этой водой? Она совсем не похожа на "
+    ],
+    [
+      " I even have the coordinates on how to get there. Do you have a piece of paper for me to write down the coordinates?",
+      " У меня даже есть координаты, как туда добраться. Не найдётся листка, чтобы я мог их записать?"
+    ],
+    [
+      "Hand over that ancient document, the one you folks call ",
+      "Отдай мне тот древний документ, который вы называете "
+    ],
+    [
+      "This book says that we carrots, from the vegetable family, are rich in vitamins. ",
+      "В этой книге сказано, что мы, морковь из семейства овощных, богаты витаминами. "
+    ],
+    [
+      "What part of ",
+      "Что именно в словах "
+    ],
+    [
+      "*You found a dusty book that fell off the shelf, a rare volume on ",
+      "*Вы нашли пыльную книгу, упавшую с полки, — редкое издание о "
+    ],
+    [
+      "*You found a dusty book, a rare volume on ",
+      "*Вы нашли пыльную книгу — редкое издание о "
+    ],
+    [
+      "We prefer to call it a ",
+      "Мы предпочитаем называть это "
+    ],
+    [
+      "Remember my ",
+      "Помнишь мой "
+    ],
+    [
+      "You can turn off the effect of the Drink in the ",
+      "Эффект напитка можно отключить в разделе "
+    ],
+    [
+      "Pentagram",
+      "Пентаграмма"
+    ],
+    [
+      "Finish the song ",
+      "Продолжи песню "
     ]
   ],
   "coverage_check": {
