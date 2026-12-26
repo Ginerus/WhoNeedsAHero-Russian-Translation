@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 5648,
+  "translated_entries": 5698,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -22596,6 +22596,206 @@
     [
       "look",
       "Смотри"
+    ],
+    [
+      "look that cheeks **",
+      "Только посмотри на эти щёчки **"
+    ],
+    [
+      "look that hot biceps",
+      "Только посмотри на эти мощные бицепсы!"
+    ],
+    [
+      "look the bag! RUUUN!",
+      "Смотри, сумка! БЕГИИИ!"
+    ],
+    [
+      "look the shadow on his leg",
+      "Посмотри на тень на его ноге."
+    ],
+    [
+      "looks aren't the whole story",
+      "Внешность — это ещё не всё."
+    ],
+    [
+      "looks like it's time to hit the road",
+      "Похоже, пора отправляться в путь."
+    ],
+    [
+      "looks like my aunt's behind",
+      "Похоже на задницу моей тёти."
+    ],
+    [
+      "lool",
+      "Лол"
+    ],
+    [
+      "loool",
+      "Лооол"
+    ],
+    [
+      "loooool",
+      "Лоооол"
+    ],
+    [
+      "looooool",
+      "Лоооол"
+    ],
+    [
+      "loooooooool",
+      "Лооооооол"
+    ],
+    [
+      "looooooooool",
+      "Лоооооооол"
+    ],
+    [
+      "love is in the air",
+      "Любовь витает в воздухе"
+    ],
+    [
+      "loyalty test",
+      "Проверка на верность"
+    ],
+    [
+      "lunch time",
+      "Время обеда"
+    ],
+    [
+      "magiiiic",
+      "Ма-а-агия"
+    ],
+    [
+      "make him work",
+      "Заставить его работать"
+    ],
+    [
+      "mamamia",
+      "Мамма мия"
+    ],
+    [
+      "mamammmia",
+      "Мамма мияяя"
+    ],
+    [
+      "marry her",
+      "Жениться на ней"
+    ],
+    [
+      "marry her and be rich",
+      "Женись на ней и разбогатей"
+    ],
+    [
+      "marry her!",
+      "Женись на ней!"
+    ],
+    [
+      "marry her, you’re gonna be rich",
+      "Женись на ней, станешь богатым."
+    ],
+    [
+      "marry me",
+      "Выходи за меня"
+    ],
+    [
+      "marry meee too",
+      "Выходи за меня то-о-оже"
+    ],
+    [
+      "me too",
+      "Я тоже"
+    ],
+    [
+      "mey vein is pulsing",
+      "Моя вена пульсирует."
+    ],
+    [
+      "mine him",
+      "Пусть он добывает руду"
+    ],
+    [
+      "mine too",
+      "И мою тоже"
+    ],
+    [
+      "miss piss on the beach",
+      "Мисс Пис на пляже"
+    ],
+    [
+      "mount",
+      "Оседлать"
+    ],
+    [
+      "mushroom barrel",
+      "Бочка с грибами"
+    ],
+    [
+      "music name?",
+      "Как называется музыка?"
+    ],
+    [
+      "my balls are smooth as silk",
+      "Мои яйца гладкие, как шёлк."
+    ],
+    [
+      "my dumps are work-only, so they pay me to shit basically",
+      "Я хожу по-большому только на работе, так что, по сути, мне платят за то, что я сру."
+    ],
+    [
+      "my girl left me =(((",
+      "Моя девушка меня бросила =((("
+    ],
+    [
+      "my girl left me again =(((",
+      "Моя девушка снова меня бросила =((("
+    ],
+    [
+      "my heart",
+      "Моё сердце"
+    ],
+    [
+      "my parents are divorced",
+      "Мои родители разведены."
+    ],
+    [
+      "my wife",
+      "Моя жена"
+    ],
+    [
+      "my wife always get lost",
+      "Моя жена постоянно теряется."
+    ],
+    [
+      "my wife has",
+      "У моей жены есть..."
+    ],
+    [
+      "my wife said I have a short sword T_T",
+      "Жена сказала, что у меня короткий меч T_T"
+    ],
+    [
+      "my wife tells me to stop too, now i have no wife",
+      "Жена тоже велела мне остановиться. Теперь у меня нет жены."
+    ],
+    [
+      "my wife told me to stop",
+      "Жена сказала мне остановиться."
+    ],
+    [
+      "nah",
+      "Не-а"
+    ],
+    [
+      "need jungler!",
+      "Нужен лесник!"
+    ],
+    [
+      "never",
+      "Никогда"
+    ],
+    [
+      "never give up",
+      "Никогда не сдавайся"
     ]
   ]
 }
