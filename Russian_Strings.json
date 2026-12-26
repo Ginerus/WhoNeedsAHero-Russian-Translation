@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 2355,
+  "translated_entries": 2405,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -9424,6 +9424,206 @@
     [
       "I'll kill you",
       "Я тебя убью"
+    ],
+    [
+      "I'll let the orc baby know.",
+      "Я сообщу маленькому орку."
+    ],
+    [
+      "I'll let you know when it's all ready. But don't tell anyone, what we're doing here is illegal.",
+      "Я сообщу тебе, когда всё будет готово. Но никому не рассказывай: то, чем мы здесь занимаемся, незаконно."
+    ],
+    [
+      "I'll make a great mom.",
+      "Из меня получится отличная мама."
+    ],
+    [
+      "I'll now return to the future to conclude Act 3. See you soon, hero, or should I say... Demi-God?",
+      "Теперь я вернусь в будущее, чтобы завершить Акт 3. До скорой встречи, герой... Или мне сказать — полубог?"
+    ],
+    [
+      "I'll pay",
+      "Я заплачу"
+    ],
+    [
+      "I'll report you",
+      "Я донесу на тебя"
+    ],
+    [
+      "I'll speak",
+      "Я поговорю"
+    ],
+    [
+      "I'll talk to him",
+      "Я поговорю с ним"
+    ],
+    [
+      "I'll talk to him!",
+      "Я поговорю с ним!"
+    ],
+    [
+      "I'll teach you not to mess with someone else's wife.",
+      "Я научу тебя не связываться с чужими жёнами."
+    ],
+    [
+      "I'll tell Mom!",
+      "Я всё расскажу маме!"
+    ],
+    [
+      "I'll tell you anyway…",
+      "Всё равно тебе расскажу..."
+    ],
+    [
+      "I'll think about it",
+      "Я подумаю"
+    ],
+    [
+      "I'll try harder next time!",
+      "В следующий раз я постараюсь лучше!"
+    ],
+    [
+      "I'll try to talk to the blacksmith and see what he can do. We've had an affair in the past.",
+      "Я попробую поговорить с кузнецом и узнать, что он может сделать. В прошлом у нас был роман."
+    ],
+    [
+      "I'll wait here, I'm over the limit.",
+      "Я подожду здесь, я уже превысил лимит."
+    ],
+    [
+      "I'll whip him then.",
+      "Тогда я его высеку."
+    ],
+    [
+      "I'm a Valkyrie, once married to this universe's most powerful God. Once his only, that changed when he fancied an entire harem for himself.",
+      "Я валькирия, когда-то была замужем за самым могущественным богом этой вселенной. Раньше я была у него единственной, но всё изменилось, когда он захотел целый гарем."
+    ],
+    [
+      "I'm a dragon slayer",
+      "Я убийца драконов"
+    ],
+    [
+      "I'm a hero",
+      "Я герой"
+    ],
+    [
+      "I'm a lonely, needy guy, you know what I mean?",
+      "Я одинокий парень, которому не хватает внимания. Понимаешь, о чём я?"
+    ],
+    [
+      "I'm all for the hairy types",
+      "Мне нравятся волосатые."
+    ],
+    [
+      "I'm almost asleep, you can come visit me now",
+      "Я почти заснул, можешь прийти навестить меня."
+    ],
+    [
+      "I'm at your service! Just a heads-up: I need to break the news to the padre about my career change.",
+      "К вашим услугам! Только предупреждаю: мне ещё нужно сообщить священнику о смене профессии."
+    ],
+    [
+      "I'm aware of a thing that could be of aid, but I require a single promise from you...",
+      "Я знаю кое-что, что может помочь, но мне нужно получить от тебя одно обещание..."
+    ],
+    [
+      "I'm aware you're hiding that ancient scroll. Hand it over.",
+      "Я знаю, что ты прячешь древний свиток. Отдай его."
+    ],
+    [
+      "I'm back from my journey. I can see that the attacks have increased, I had to dodge several kobolds in order to get here. ",
+      "Я вернулся из путешествия. Вижу, нападений стало больше: по пути сюда мне пришлось уворачиваться от нескольких кобольдов. "
+    ],
+    [
+      "I'm bored already! Can we fight?",
+      "Мне уже скучно! Может, подерёмся?"
+    ],
+    [
+      "I'm busy",
+      "Я занят"
+    ],
+    [
+      "I'm caught in a loop, you know? I crave excitement like clashing swords or discovering uncharted territory.",
+      "Я будто застрял в бесконечном цикле, понимаешь? Мне не хватает острых ощущений — схваток на мечах или открытий неизведанных земель."
+    ],
+    [
+      "I'm counting on you! The king is giving a reward to anyone who saves her!",
+      "Я рассчитываю на тебя! Король наградит каждого, кто её спасёт!"
+    ],
+    [
+      "I'm done, I'm heading home. All I need now is a bath, care to join me?",
+      "Я закончил, отправляюсь домой. Теперь мне нужна только ванна. Не хочешь присоединиться?"
+    ],
+    [
+      "I'm down",
+      "Я за"
+    ],
+    [
+      "I'm dreaming of starting a family, craving your contribution. Shall we build a life together?",
+      "Я мечтаю создать семью и хочу, чтобы ты мне в этом помог. Может, построим совместную жизнь?"
+    ],
+    [
+      "I'm dying of thirst. Maybe some blood will quench it. I can pay for it too!",
+      "Я умираю от жажды. Может, немного крови утолит её. Я могу за неё заплатить!"
+    ],
+    [
+      "I'm dying!!??! God will only save me if we have a bigger church full of gold!",
+      "Я умираю!!??! Бог спасёт меня, только если мы построим церковь побольше и наполним её золотом!"
+    ],
+    [
+      "I'm dying!?!! God will only save me if we have a bigger church full of gold!",
+      "Я умираю!?!! Бог спасёт меня, только если мы построим церковь побольше и наполним её золотом!"
+    ],
+    [
+      "I'm eating Cheetos balls.",
+      "Я ем шарики «Читос»."
+    ],
+    [
+      "I'm ever so grateful and blessed by you! But the deep-sea treasures still play hard to get.",
+      "Я бесконечно благодарен тебе за помощь! Но сокровища морских глубин всё ещё не хотят даваться в руки."
+    ],
+    [
+      "I'm finally finished! I even GET EMOTIONAL when I look at it!",
+      "Наконец-то я закончил! Я даже РАСПЛАКИВАЮСЬ, когда смотрю на это!"
+    ],
+    [
+      "I'm free again thanks to you. But I still feel empty and trapped inside. My will to live is gone...",
+      "Благодаря тебе я снова свободен. Но внутри я всё ещё чувствую пустоту и словно нахожусь в ловушке. У меня пропало желание жить..."
+    ],
+    [
+      "I'm gay",
+      "Я гей"
+    ],
+    [
+      "I'm glad to hear that. Now I have to leave, 2025 is at war!...and Grimar's kingdom needs you!",
+      "Рад это слышать. А теперь мне пора: в 2025 году идёт война!... И королевству Гримар нужен ты!"
+    ],
+    [
+      "I'm glad to hear this. I'm going now, see you soon!",
+      "Рад это слышать. А теперь я пойду. До скорой встречи!"
+    ],
+    [
+      "I'm going to steal again, I mean... work hard!",
+      "Я снова собираюсь воровать, то есть... усердно работать!"
+    ],
+    [
+      "I'm going to the Festival too, I love cheering.",
+      "Я тоже иду на фестиваль, обожаю болеть за участников."
+    ],
+    [
+      "I'm gonna end up starving like this. Wait... what?",
+      "Так я в итоге умру с голоду. Погоди... что?"
+    ],
+    [
+      "I'm gonna watch",
+      "Я буду смотреть"
+    ],
+    [
+      "I'm good",
+      "У меня всё хорошо"
+    ],
+    [
+      "I'm happy already",
+      "Я и так счастлив"
     ]
   ]
 }
