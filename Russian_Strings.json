@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 1155,
+  "translated_entries": 1205,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -4624,6 +4624,206 @@
     [
       "Dont buy, save money",
       "Не покупай, копи деньги"
+    ],
+    [
+      "Dont fight him",
+      "Не сражайся с ним"
+    ],
+    [
+      "Dont look to him",
+      "Не смотри на него"
+    ],
+    [
+      "Dont trust",
+      "Не доверяй"
+    ],
+    [
+      "Dont trust him!",
+      "Не доверяй ему!"
+    ],
+    [
+      "Dont truuust!",
+      "Не дове-ряй!"
+    ],
+    [
+      "Don’t stop now; I need to know my true father to find peace.",
+      "Не останавливайся! Мне нужно узнать, кто мой настоящий отец, чтобы обрести покой."
+    ],
+    [
+      "Doooont trust, i know this guy",
+      "Не-е-е доверяй, я знаю этого типа."
+    ],
+    [
+      "Dori me",
+      "Дори ме"
+    ],
+    [
+      "Double Maximum Life",
+      "Удвоение максимального здоровья"
+    ],
+    [
+      "Dragon",
+      "Дракон"
+    ],
+    [
+      "Dragon Helmet",
+      "Шлем дракона"
+    ],
+    [
+      "Dragon Radar",
+      "Радар дракона"
+    ],
+    [
+      "Dragon Scale",
+      "Чешуя дракона"
+    ],
+    [
+      "Dragon Shit?",
+      "Драконье дерьмо?"
+    ],
+    [
+      "Dragon Sphere 1",
+      "Сфера дракона 1"
+    ],
+    [
+      "Dragon Sphere 2",
+      "Сфера дракона 2"
+    ],
+    [
+      "Dragon Sphere 3",
+      "Сфера дракона 3"
+    ],
+    [
+      "Dragon Sphere 4",
+      "Сфера дракона 4"
+    ],
+    [
+      "Dragon Sphere 5",
+      "Сфера дракона 5"
+    ],
+    [
+      "Dragon Sphere 6",
+      "Сфера дракона 6"
+    ],
+    [
+      "Dragon Sphere 7",
+      "Сфера дракона 7"
+    ],
+    [
+      "Dragon hunting",
+      "Охота на драконов"
+    ],
+    [
+      "Dragon on the loose",
+      "Дракон на свободе"
+    ],
+    [
+      "Dragon radar",
+      "Радар дракона"
+    ],
+    [
+      "Dragon v1",
+      "Дракон v1"
+    ],
+    [
+      "Dragon v2",
+      "Дракон v2"
+    ],
+    [
+      "Dragon v3",
+      "Дракон v3"
+    ],
+    [
+      "Dragon's Frozen Lands, eh? Heard whispers but haven't ventured. Hit up the Wanderer; he's tread that path previously.",
+      "Ледяные земли дракона, говоришь? Слышал о них, но сам туда не ходил. Обратись к Страннику — он уже бывал в тех краях."
+    ],
+    [
+      "Dragon's hole? They're so big it's basically a studio apartment.",
+      "Драконья нора? Они такие огромные, что это практически квартира-студия."
+    ],
+    [
+      "Drain full of filth",
+      "Сток, забитый грязью"
+    ],
+    [
+      "Dream Therapy",
+      "Терапия сновидений"
+    ],
+    [
+      "Drink",
+      "Выпить"
+    ],
+    [
+      "Drink drink drink drink!",
+      "Пей, пей, пей, пей!"
+    ],
+    [
+      "Drooling over bananas: weird or what?",
+      "Пускать слюни при виде бананов — это странно или как?"
+    ],
+    [
+      "Drop chance",
+      "Шанс выпадения"
+    ],
+    [
+      "Drunk",
+      "Пьяный"
+    ],
+    [
+      "Drunk Man",
+      "Пьяница"
+    ],
+    [
+      "Duel a Knight",
+      "Вызвать рыцаря на дуэль"
+    ],
+    [
+      "Duelist",
+      "Дуэлянт"
+    ],
+    [
+      "Dumb as a rock or what?",
+      "Ты что, тупой как пробка?"
+    ],
+    [
+      "Durak",
+      "Дурак"
+    ],
+    [
+      "Dusty book",
+      "Пыльная книга"
+    ],
+    [
+      "Dwarf",
+      "Гном"
+    ],
+    [
+      "Dwarf Paladin",
+      "Гном-паладин"
+    ],
+    [
+      "Dwarf Troll",
+      "Гном-тролль"
+    ],
+    [
+      "Dwarf Warrior",
+      "Гном-воин"
+    ],
+    [
+      "Dwarven Portal",
+      "Портал гномов"
+    ],
+    [
+      "EFFECT",
+      "ЭФФЕКТ"
+    ],
+    [
+      "END OF ACT 1 (1/2)",
+      "КОНЕЦ АКТА 1 (1/2)"
+    ],
+    [
+      "END OF ACT 1 (1/3)",
+      "КОНЕЦ АКТА 1 (1/3)"
     ]
   ]
 }
