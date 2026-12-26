@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 4308,
+  "translated_entries": 4358,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -17236,6 +17236,206 @@
     [
       "There, we're good to go for the reading.",
       "Вот и всё, теперь можно приступать к чтению."
+    ],
+    [
+      "There, you must be feeling much better already.",
+      "Вот, теперь тебе уже должно быть гораздо лучше."
+    ],
+    [
+      "There’s no such thing as fortune.",
+      "Не существует такой вещи, как удача."
+    ],
+    [
+      "These kobolds will never attack the Kingdom again!",
+      "Эти кобольды больше никогда не нападут на королевство!"
+    ],
+    [
+      "These points will determine whether you are a GOOD or BAD person. You will also unlock new events and characters according to your KARMA.",
+      "Эти очки определят, ХОРОШИЙ ты человек или ПЛОХОЙ. В зависимости от твоей КАРМЫ также будут открываться новые события и персонажи."
+    ],
+    [
+      "They actually hired me to venture inside a dragon, can you imagine?",
+      "Они действительно наняли меня, чтобы я проник внутрь дракона. Можешь себе представить?"
+    ],
+    [
+      "They are coming! Get ready!",
+      "Они идут! Приготовься!"
+    ],
+    [
+      "They are good at everything they do! (If only he would give me a chance, he would see!)",
+      "У них всё получается! (Вот бы он только дал мне шанс — тогда бы понял!)"
+    ],
+    [
+      "They are very appetizing!",
+      "Они очень аппетитные!"
+    ],
+    [
+      "They are... all... dead, everyone! When I got there... that moo..moons... ter staring at me...",
+      "Они... все... мертвы, все до единого! Когда я пришёл... тот мон... монстр... смотрел прямо на меня..."
+    ],
+    [
+      "They brought me back as the Priest, but no one mentioned this place is crawling with robbers and mercs!",
+      "Меня вернули к жизни в роли священника, но никто не предупредил, что здесь полно грабителей и наёмников!"
+    ],
+    [
+      "They didn't seem to be trustworthy anyway.",
+      "В любом случае они не внушали доверия."
+    ],
+    [
+      "They don't know what happened to them!",
+      "Они даже не понимают, что с ними случилось!"
+    ],
+    [
+      "They even got a dry-shod setup with a bridge",
+      "Они даже соорудили сухой переход с мостом."
+    ],
+    [
+      "They say he was an ordinary human, just like us. But they captured him to make experiments, and ended up turning him into a giant.",
+      "Говорят, он был обычным человеком, как и мы. Но его схватили для экспериментов и в итоге превратили в великана."
+    ],
+    [
+      "They're overwhelmingly strong; don't blame yourself. But I refuse to let you perish and let everything fall apart!",
+      "Они невероятно сильны, не вини себя. Но я не позволю тебе погибнуть и всему рухнуть!"
+    ],
+    [
+      "They're so cute",
+      "Они такие милые"
+    ],
+    [
+      "Thief with Substance",
+      "Вор под веществом"
+    ],
+    [
+      "Thieves Group",
+      "Группа воров"
+    ],
+    [
+      "Thieves who used to rob seniors like me now prefer to rob knights like you who have more money.",
+      "Воры, которые раньше грабили стариков вроде меня, теперь предпочитают обирать рыцарей вроде тебя — у вас больше денег."
+    ],
+    [
+      "Think about it! If God created us, then we came from Him. If we came from Him, then we are Him.",
+      "Подумай сам! Если Бог создал нас, значит, мы произошли от Него. А если мы произошли от Него, значит, мы и есть Он."
+    ],
+    [
+      "Think they'll call off the execution if it rains?",
+      "Как думаешь, отменят казнь, если пойдёт дождь?"
+    ],
+    [
+      "Third-person narrative, omniscient and comedic: You, in a medieval RPG world, have just miserably failed the mission",
+      "Повествование от третьего лица, всеведущее и комедийное: ты, оказавшись в мире средневековой RPG, только что с треском провалил задание."
+    ],
+    [
+      "Third-person narrative, omniscient and comedic: You, in a medieval RPG world, have just successfully completed the mission.",
+      "Повествование от третьего лица, всеведущее и комедийное: ты, оказавшись в мире средневековой RPG, только что успешно выполнил задание."
+    ],
+    [
+      "This Christmas, Santa's sack is full!",
+      "В это Рождество мешок Санта-Клауса полон!"
+    ],
+    [
+      "This bathtub definitely fits more than one person. Maybe a bathtub picnic with friends?",
+      "В этой ванне точно поместится больше одного человека. Может, устроим в ней пикник с друзьями?"
+    ],
+    [
+      "This beautiful boar trusts you, now it will take you wherever you want.",
+      "Этот прекрасный кабан доверяет тебе. Теперь он отвезёт тебя куда пожелаешь."
+    ],
+    [
+      "This bench provides a unique experience.",
+      "Эта скамейка подарит уникальные ощущения."
+    ],
+    [
+      "This book says that we carrots, from the vegetable family, are rich in vitamins.",
+      "В этой книге сказано, что мы, морковь, относящаяся к семейству овощей, богаты витаминами."
+    ],
+    [
+      "This book….I can't stop reading it. You want me to read a chapter for you?",
+      "Эта книга... Я не могу оторваться от чтения. Хочешь, я прочитаю тебе главу?"
+    ],
+    [
+      "This brew's packing poison potent enough to floor a minotaur! Catch ya in the afterlife!",
+      "В этом напитке столько яда, что он способен свалить минотавра! До встречи в загробном мире!"
+    ],
+    [
+      "This chubby guy is not unfamiliar to me",
+      "Этот пухлячок мне знаком."
+    ],
+    [
+      "This creature instills fear wherever it goes, it is the embodiment of terror and mystery.",
+      "Это существо вселяет страх повсюду, где появляется. Оно — воплощение ужаса и тайны."
+    ],
+    [
+      "This dragon scale symbolizes that you successfully tamed dragon.",
+      "Эта чешуя дракона подтверждает, что ты успешно приручил дракона."
+    ],
+    [
+      "This heart belongs to an animal. Do you know which species?",
+      "Это сердце принадлежит животному. Знаешь, какому виду?"
+    ],
+    [
+      "This is it, the moment of truth. What’s the password?",
+      "Вот он, момент истины. Какой пароль?"
+    ],
+    [
+      "This is my breaking point, I can't go on.",
+      "Это мой предел, я больше не могу."
+    ],
+    [
+      "This is my email in case you want to get in touch: contact@babystonestudios.com",
+      "Вот моя электронная почта, если захочешь связаться со мной: contact@babystonestudios.com"
+    ],
+    [
+      "This is my last seed of the Gods.",
+      "Это моё последнее семя богов."
+    ],
+    [
+      "This is not a valid sentence.",
+      "Это некорректное предложение."
+    ],
+    [
+      "This is proof that you killed the giant. No one will doubt you!",
+      "Это доказательство того, что ты убил великана. Теперь никто не усомнится в тебе!"
+    ],
+    [
+      "This is surreal, feels like time froze for a bit, as if we were in limbo...",
+      "Это нереально... Такое чувство, будто время на мгновение остановилось и мы оказались в подвешенном состоянии..."
+    ],
+    [
+      "This is the first time Junior is going to a festival. He is so excited, he has never been inside an arena before.",
+      "Джуниор впервые идёт на фестиваль. Он так взволнован — раньше он никогда не бывал на арене."
+    ],
+    [
+      "This is too much, how much farther do we have to go? I regret ever setting foot here.",
+      "Это уже слишком! Сколько ещё идти? Жалею, что вообще сюда сунулся."
+    ],
+    [
+      "This is unbelievable! Payback is so close now!",
+      "Невероятно! Месть уже так близка!"
+    ],
+    [
+      "This is your final warning. Surrender immediately, and I might just let you live. Your thoughts?",
+      "Это твоё последнее предупреждение. Немедленно сдавайся, и, возможно, я оставлю тебя в живых. Что скажешь?"
+    ],
+    [
+      "This isn't what it looks like...",
+      "Всё не так, как кажется..."
+    ],
+    [
+      "This language is under development and still needs to undergo many revisions. It's important to be aware that there may be errors in translation and agreement. Are you sure you want to switch to this language?",
+      "Этот язык находится в разработке и ещё нуждается во многих исправлениях. Учти, что в переводе и согласовании могут встречаться ошибки. Ты уверен, что хочешь переключиться на этот язык?"
+    ],
+    [
+      "This magic is too potent for you to decode. Feeling drained after several attempts, you shrug and decide it's time to hit the road.",
+      "Эта магия слишком сильна, чтобы ты смог её расшифровать. Измотанный несколькими попытками, ты пожимаешь плечами и решаешь отправиться дальше."
+    ],
+    [
+      "This makes no sense. Please try again with a different phrase.",
+      "Это не имеет смысла. Попробуй ещё раз, используя другую фразу."
+    ],
+    [
+      "This one is my kind of person",
+      "Вот это человек по мне."
     ]
   ]
 }
