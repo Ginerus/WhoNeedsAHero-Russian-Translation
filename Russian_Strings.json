@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 2604,
+  "translated_entries": 2654,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -10420,6 +10420,206 @@
     [
       "Is it already Friday?",
       "Уже пятница?"
+    ],
+    [
+      "Is it getting hot in here, or is it just me? I'm all sweaty.",
+      "Здесь становится жарко или мне кажется? Я весь вспотел."
+    ],
+    [
+      "Is it just me or a Giant stole all your gold? If you can get me some souls, I can increase my power and kill it for you.",
+      "Мне кажется или великан украл всё твоё золото? Если добудешь мне несколько душ, я смогу усилиться и убить его за тебя."
+    ],
+    [
+      "Is it really bad? Maybe I should mix more things up.",
+      "Неужели всё так плохо? Может, мне стоит смешать ещё кое-что."
+    ],
+    [
+      "Is it true that a beautiful woman poops little strawberries?",
+      "Правда ли, что красивые женщины какают маленькими клубничками?"
+    ],
+    [
+      "Is it true that you killed the Giant's older brother?",
+      "Правда, что ты убил старшего брата великана?"
+    ],
+    [
+      "Is it true that you killed the Giant? ",
+      "Правда, что ты убил великана? "
+    ],
+    [
+      "Is she beautiful?",
+      "Она красивая?"
+    ],
+    [
+      "Is that a Golden Ruby? How'd you get it? You must be my siren that I longed for. Please marry me and we will be happy ever after.",
+      "Это золотой рубин? Где ты его достал? Должно быть, ты та самая сирена, о которой я мечтал. Выходи за меня, и мы будем счастливы до конца наших дней."
+    ],
+    [
+      "Is that a sword in your pocket?",
+      "Это у тебя в кармане меч?"
+    ],
+    [
+      "Is that drunk man pestering you? I can expel him from the city If you want.",
+      "Этот пьяница тебя достаёт? Если хочешь, я могу выгнать его из города."
+    ],
+    [
+      "Is that your real name? hahahhaa",
+      "Это твоё настоящее имя? Ха-ха-ха-ха!"
+    ],
+    [
+      "Is the festival about to kick off?",
+      "Фестиваль уже скоро начнётся?"
+    ],
+    [
+      "Is this for real? You've managed to team up with the God of Abundance?",
+      "Это правда? Тебе удалось объединиться с Богом Изобилия?"
+    ],
+    [
+      "Is this fruit so important that you'd start a war against the dwarf trolls? We are dozens! Hell, thousands even!",
+      "Неужели этот фрукт настолько важен, что ты готов начать войну с гномами-троллями? Нас десятки! Да что там, тысячи!"
+    ],
+    [
+      "Is this letter for me? Could you read it to me? I don’t have a pocket to keep it.",
+      "Это письмо мне? Не мог бы ты прочитать его вслух? У меня нет кармана, чтобы его хранить."
+    ],
+    [
+      "Is this pink potion a love potion? If it is, it should be used with care and wisdom.",
+      "Это розовое зелье — приворотное? Если да, пользоваться им нужно осторожно и с умом."
+    ],
+    [
+      "Is this the library?",
+      "Это библиотека?"
+    ],
+    [
+      "Is this the so-called god?",
+      "Это и есть так называемый бог?"
+    ],
+    [
+      "Is this what human kingdoms usually entail? Chaos all around? Deceit in one corner, poisonings in another, heads rolling everywhere, slayings, finger in the rear…",
+      "Так обычно и выглядят человеческие королевства? Вокруг один хаос: где-то обман, где-то отравления, повсюду летят головы, убийства, пальцы в заднице..."
+    ],
+    [
+      "Isn't a wall there? They say it was built to protect us from white walkers who live on the other side.",
+      "Разве там нет стены? Говорят, её построили, чтобы защитить нас от белых ходоков, живущих по ту сторону."
+    ],
+    [
+      "Isn't he beautiful? I always knew I was going to capture one!",
+      "Разве он не красавец? Я всегда знал, что однажды поймаю такого!"
+    ],
+    [
+      "Isn't it the pig of a princess?",
+      "Разве это не свинья принцессы?"
+    ],
+    [
+      "Isn't that Helga's blouse? She must be taking a shower nearby... Or could it be the guard?... Dangerous...",
+      "Разве это не блузка Хельги? Должно быть, она принимает душ где-то поблизости... Или это стражник?.. Опасно..."
+    ],
+    [
+      "Isn't that Helga's kid?",
+      "Разве это не ребёнок Хельги?"
+    ],
+    [
+      "Isn't that with you a dragon scale?",
+      "Разве у тебя не чешуя дракона?"
+    ],
+    [
+      "Isn't there a desert in that direction?",
+      "Разве в той стороне не пустыня?"
+    ],
+    [
+      "It amounts to 7.302. Can you handle it? I swear by sunrise, I'll make it right... and it won't just be in gold.",
+      "Итого 7302. Справишься? Клянусь, к рассвету я всё улажу... и расплачусь не только золотом."
+    ],
+    [
+      "It belongs to the merchant",
+      "Это принадлежит торговцу"
+    ],
+    [
+      "It has been canceled",
+      "Это отменено"
+    ],
+    [
+      "It is a pleasure to meet you! And please be careful, some monsters have been acting weird lately.",
+      "Рад знакомству! И, пожалуйста, будь осторожен: в последнее время некоторые монстры ведут себя странно."
+    ],
+    [
+      "It is a very sad moment, I know. Let's pray for him.",
+      "Знаю, это очень печальный момент. Давай помолимся за него."
+    ],
+    [
+      "It is very generous of you! You are the one who should sit on the King's throne!",
+      "С твоей стороны это очень щедро! Именно ты должен занять королевский трон!"
+    ],
+    [
+      "It is what it is",
+      "Что есть, то есть"
+    ],
+    [
+      "It is your turn to shine, you will become famous in all Kingdoms. What do you say? Think carefully before deciding.",
+      "Настал твой звёздный час — ты прославишься во всех королевствах. Что скажешь? Хорошенько подумай, прежде чем решиться."
+    ],
+    [
+      "It looks like an umbilical cord",
+      "Похоже на пуповину."
+    ],
+    [
+      "It looks like it worked, I just teleported some gold coins into your pocket!",
+      "Похоже, получилось! Я только что телепортировал несколько золотых монет тебе в карман!"
+    ],
+    [
+      "It looks like it's mealtime!",
+      "Похоже, пора обедать!"
+    ],
+    [
+      "It looks like you finally found out who was behind the attacks. It was about time, right? Even my grandma would have found it sooner.",
+      "Похоже, ты наконец выяснил, кто стоял за нападениями. Давно пора, верно? Даже моя бабушка разобралась бы быстрее."
+    ],
+    [
+      "It looks like you have a treasure map with you. Would you like me to look for the treasure for you?",
+      "Похоже, у тебя есть карта сокровищ. Хочешь, я поищу сокровище за тебя?"
+    ],
+    [
+      "It makes me very sad. I hope I can reward you someday. Here, I can let you have these coins at least.",
+      "Мне очень грустно. Надеюсь, однажды я смогу тебя вознаградить. Пока хотя бы забирай эти монеты."
+    ],
+    [
+      "It makes me very sad. I hope I can reward you someday. Here, take these coins at least.",
+      "Мне очень грустно. Надеюсь, однажды я смогу тебя вознаградить. Вот, хотя бы возьми эти монеты."
+    ],
+    [
+      "It makes sense...Here, stay with her, I don't want anyone to see me! Now you have an inventory.",
+      "Понятно... Вот, останься с ней. Не хочу, чтобы меня кто-нибудь увидел! Теперь у тебя есть инвентарь."
+    ],
+    [
+      "It must fetch a pretty penny on the black market.",
+      "На чёрном рынке за это, должно быть, можно выручить немало денег."
+    ],
+    [
+      "It represents how many times you have died. I just hope you're not reading this description right now...",
+      "Это показывает, сколько раз ты умирал. Надеюсь только, что прямо сейчас ты не читаешь это описание..."
+    ],
+    [
+      "It seems I have no choice but to reveal my hidden skill.",
+      "Похоже, мне ничего не остаётся, кроме как раскрыть своё тайное умение."
+    ],
+    [
+      "It seems like the Demon King is on vacation and will take a while to come back. So, we've decided to elect a Queen to take care of the underworld while he's away.",
+      "Похоже, Король демонов отправился в отпуск и вернётся нескоро. Поэтому мы решили выбрать королеву, которая будет управлять подземным миром в его отсутствие."
+    ],
+    [
+      "It seems that I need to practice more, I just teleported some of your coins.",
+      "Похоже, мне нужно ещё потренироваться: я случайно телепортировал несколько твоих монет."
+    ],
+    [
+      "It seems that he used some forbidden magic and ended up turning into a vase. This life potion is for you, for believing in me. See you.",
+      "Похоже, он использовал запретную магию и в итоге превратился в вазу. Это зелье жизни тебе — за то, что поверил в меня. До встречи."
+    ],
+    [
+      "It seems that in the end, we are not that different, right?",
+      "Похоже, в конце концов мы не так уж сильно отличаемся друг от друга, верно?"
+    ],
+    [
+      "It seems that our paths crossed again...it can only be fate...........Just kidding, I knew you would be here, after all I came from the future.",
+      "Похоже, наши пути снова пересеклись... Это, должно быть, судьба........... Да шучу я! Я знал, что ты будешь здесь, ведь я прибыл из будущего."
     ]
   ]
 }
