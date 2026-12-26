@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 2155,
+  "translated_entries": 2205,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -8624,6 +8624,206 @@
     [
       "I love a smooth booty.",
       "Обожаю гладкие попки."
+    ],
+    [
+      "I love barbecue",
+      "Я обожаю барбекю"
+    ],
+    [
+      "I love delicate men",
+      "Мне нравятся утончённые мужчины"
+    ],
+    [
+      "I love dwarfs",
+      "Я люблю гномов"
+    ],
+    [
+      "I love elf girls",
+      "Я люблю девушек-эльфиек"
+    ],
+    [
+      "I love feeling the wind against my skin.",
+      "Мне нравится ощущать ветер на своей коже."
+    ],
+    [
+      "I love her...actually I love all the girls in the kingdom.",
+      "Я люблю её... Хотя, вообще-то, я люблю всех девушек в королевстве."
+    ],
+    [
+      "I love hitting the beach",
+      "Обожаю ходить на пляж"
+    ],
+    [
+      "I love melons",
+      "Я обожаю дыни"
+    ],
+    [
+      "I love pie",
+      "Я люблю пироги"
+    ],
+    [
+      "I love plushies",
+      "Я обожаю плюшевые игрушки"
+    ],
+    [
+      "I love you! *Boing Boing* Take my milk!",
+      "Я люблю тебя! *Прыг-прыг* Возьми моё молоко!"
+    ],
+    [
+      "I love you! take my babys!",
+      "Я люблю тебя! Забирай моих деток!"
+    ],
+    [
+      "I made these elven cakes for you, they just came out of the oven.",
+      "Я испекла для тебя эти эльфийские пирожные. Они только что из духовки."
+    ],
+    [
+      "I managed to unlock the diary, how did you know the password? Here's a snippet from it:",
+      "Мне удалось открыть дневник. Откуда ты знал пароль? Вот отрывок из него:"
+    ],
+    [
+      "I may seem harmless, but my venom is lethal!",
+      "Я могу казаться безобидным, но мой яд смертелен!"
+    ],
+    [
+      "I meditate every day",
+      "Я медитирую каждый день"
+    ],
+    [
+      "I meditate every day.",
+      "Я медитирую каждый день."
+    ],
+    [
+      "I need a beer",
+      "Мне нужно пиво"
+    ],
+    [
+      "I need a brew",
+      "Мне нужно выпить"
+    ],
+    [
+      "I need a partner to increase my earnings. I could enchant travelers with magical tunes while you swipe their stuff. How's that sound?",
+      "Мне нужен напарник, чтобы увеличить доход. Я буду зачаровывать путников волшебными мелодиями, пока ты обчищаешь их карманы. Как тебе идея?"
+    ],
+    [
+      "I need some intel",
+      "Мне нужна информация"
+    ],
+    [
+      "I need someone reliable to help me conquer other universes. What do you say?",
+      "Мне нужен надёжный помощник, чтобы покорить другие вселенные. Что скажешь?"
+    ],
+    [
+      "I need something to sharpen my scythe on, some of your followers should suffice.",
+      "Мне нужно что-нибудь, чтобы наточить косу. Нескольких твоих последователей должно хватить."
+    ],
+    [
+      "I need therapy",
+      "Мне нужна терапия"
+    ],
+    [
+      "I need therapy.",
+      "Мне нужна терапия."
+    ],
+    [
+      "I need to bathe with coarse salt",
+      "Мне нужно принять ванну с крупной солью"
+    ],
+    [
+      "I need to find her, I can't live without her.",
+      "Я должен найти её. Я не могу без неё жить."
+    ],
+    [
+      "I need to go now, but you can find me in the city sewers, our secret hideout to rule the world.",
+      "Мне пора идти, но ты найдёшь меня в городской канализации — в нашем тайном убежище, откуда мы будем править миром."
+    ],
+    [
+      "I need to practice a new move that I just learned. Maybe you want to help me for some gold coins?",
+      "Мне нужно потренировать новый приём, которому я только что научился. Может, поможешь мне за несколько золотых монет?"
+    ],
+    [
+      "I need to practice knife throwing. Maybe you want to help me for some gold coins?",
+      "Мне нужно потренироваться в метании ножей. Может, поможешь мне за несколько золотых монет?"
+    ],
+    [
+      "I need to take goods to the neighboring city, could you ask someone in your group to escort me? I can pay for the service.",
+      "Мне нужно доставить товары в соседний город. Не мог бы ты попросить кого-нибудь из своей группы сопроводить меня? Я заплачу за услугу."
+    ],
+    [
+      "I never saw a drunk dwarf!",
+      "Я никогда не видел пьяного гнома!"
+    ],
+    [
+      "I never saw a half orc",
+      "Я никогда не видел полуорка."
+    ],
+    [
+      "I never told you this story before, but 10 years ago my son went on an adventure and never came back.",
+      "Я никогда не рассказывал тебе эту историю, но десять лет назад мой сын отправился в приключение и не вернулся."
+    ],
+    [
+      "I noticed you speaking with Death, the unemployed one, again. Is he bothering you?",
+      "Я заметил, что ты снова разговаривал со Смертью, той самой безработной. Она тебя не беспокоит?"
+    ],
+    [
+      "I once broke 14 tiles at once with just one hit!",
+      "Однажды я разбил 14 досок одним ударом!"
+    ],
+    [
+      "I only hope that this Slime doesn't come to life and start walking around.",
+      "Надеюсь только, что этот слизень не оживёт и не начнёт разгуливать повсюду."
+    ],
+    [
+      "I only hope you won't regret it later when I sell to someone else!",
+      "Надеюсь, позже ты не пожалеешь об этом, когда я продам товар кому-нибудь другому!"
+    ],
+    [
+      "I poured my heart and soul into crafting them.",
+      "Я вложил в их создание всю душу."
+    ],
+    [
+      "I prefer cats",
+      "Я предпочитаю кошек"
+    ],
+    [
+      "I read some old books and discovered that it is possible to create an Elixir of Long Life. But for this one I will need to carry out tests on human beings.",
+      "Я прочитал несколько старых книг и узнал, что можно создать Эликсир долголетия. Но для этого мне придётся проводить испытания на людях."
+    ],
+    [
+      "I read some old books and discovered that it is possible to transmute metals into gold. But to continue my research I will need some gold coins.",
+      "Я прочитал несколько старых книг и узнал, что можно превращать металлы в золото. Но для продолжения исследований мне понадобятся золотые монеты."
+    ],
+    [
+      "I read to fall asleep",
+      "Я читаю, чтобы заснуть"
+    ],
+    [
+      "I really didn't want one anyway!",
+      "Да мне он и не особо-то нужен был!"
+    ],
+    [
+      "I really thought I'd die locked up in this room...but at least I'd get to see all my relatives again.",
+      "Я и правда думал, что умру взаперти в этой комнате... Зато хотя бы снова увидел бы всех своих родственников."
+    ],
+    [
+      "I said I was going to do something bad! I kidnapped 50 of your followers. If you pay me 300 gold coins I can release them.",
+      "Я же говорил, что собираюсь сделать что-то плохое! Я похитил 50 твоих последователей. Если заплатишь мне 300 золотых монет, я их отпущу."
+    ],
+    [
+      "I saw her chopping up human meat behind the bar",
+      "Я видел, как она рубила человеческое мясо за барной стойкой."
+    ],
+    [
+      "I saw him",
+      "Я видел его"
+    ],
+    [
+      "I saw my cousin grazing near the woods. Very strange indeed.... Usually, at this time, he takes the princess to go shopping.",
+      "Я видел, как мой кузен пасся возле леса. Очень странно... Обычно в это время он возит принцессу за покупками."
+    ],
+    [
+      "I saw that guard on dark souls",
+      "Я видел этого стражника в Dark Souls."
     ]
   ]
 }
