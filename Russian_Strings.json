@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 1255,
+  "translated_entries": 1305,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -5024,6 +5024,206 @@
     [
       "Entry is yours but unnecessary. As an enlightened soul, happiness is already yours, making the Tower of Happiness redundant. Onwards you go, joyful and satisfied.",
       "Ты можешь войти, но в этом нет необходимости. Как просветлённая душа, ты уже обрёл счастье, поэтому Башня Счастья тебе ни к чему. Ты отправляешься дальше — радостный и довольный."
+    ],
+    [
+      "Equals to <color=red>{...}</color> in-game days.",
+      "Равно <color=red>{...}</color> игровым дням."
+    ],
+    [
+      "Eu fui passear no parqueI went for a walk in the park.",
+      "Я пошёл прогуляться в парк."
+    ],
+    [
+      "Even I, who am a first-class mage, couldn't close it.",
+      "Даже я, маг высшего класса, не смог закрыть его."
+    ],
+    [
+      "Even though I got promoted to the Queen's slave, they still make me do the dirty work.",
+      "Хотя меня и повысили до личного раба королевы, мне всё равно поручают самую грязную работу."
+    ],
+    [
+      "Ever given therapy a thought?",
+      "Ты когда-нибудь задумывался о терапии?"
+    ],
+    [
+      "Ever heard of Hierarchy? We the Gods are the apex of evolution.",
+      "Слышал о иерархии? Мы, боги, — вершина эволюции."
+    ],
+    [
+      "Ever heard of the fearless sucker?",
+      "Слышал о бесстрашном простаке?"
+    ],
+    [
+      "Ever seen a soap sword?",
+      "Ты когда-нибудь видел мыльный меч?"
+    ],
+    [
+      "Ever since the King brought in an alchemist for some wild experiments, dude's been holed up in the throne room for ages.",
+      "С тех пор как король пригласил алхимика для безумных экспериментов, тот уже целую вечность не выходит из тронного зала."
+    ],
+    [
+      "Ever thought about making your brain gold? Think about how much it would be worth down the line.",
+      "Ты когда-нибудь думал превратить свой мозг в золото? Представь, сколько он будет стоить."
+    ],
+    [
+      "Ever thought of checking out heaven? I could ask my Dad.",
+      "Не думал заглянуть в рай? Я могу попросить об этом своего папу."
+    ],
+    [
+      "Ever thought that you're all bony and skeletal on the inside too?",
+      "Ты когда-нибудь задумывался, что внутри ты тоже весь костлявый, словно скелет?"
+    ],
+    [
+      "Ever tried elf sap?",
+      "Пробовал эльфийский сок?"
+    ],
+    [
+      "Ever wonder what elves love to drink?",
+      "Тебе когда-нибудь было интересно, что любят пить эльфы?"
+    ],
+    [
+      "Ever wonder what we elves love to drink?",
+      "Тебе когда-нибудь было интересно, что мы, эльфы, любим пить?"
+    ],
+    [
+      "Ever wondered how the farmer is still alive? He died a while ago from a snake bite.",
+      "Тебе не интересно, как фермер до сих пор жив? Вообще-то он уже давно умер от укуса змеи."
+    ],
+    [
+      "Everyone has a price... wanna know mine?",
+      "У каждого есть своя цена... Хочешь узнать мою?"
+    ],
+    [
+      "Everyone who goes will receive plenty of food and money! It's the famous bread and circuses.",
+      "Каждый, кто пойдёт, получит вдоволь еды и денег! Знаменитые хлеб и зрелища."
+    ],
+    [
+      "Everyone who tried to cross burned to death, writhing in agony, begging for mercy! It's the worst death imaginable.",
+      "Все, кто пытался перейти, сгорали заживо, корчась от боли и умоляя о пощаде! Это самая страшная смерть, какую только можно представить."
+    ],
+    [
+      "Everything is ready! Would you like to make your first fight?",
+      "Всё готово! Хочешь провести свой первый бой?"
+    ],
+    [
+      "Everything is so dark and sad, where did all the colors go? -3 STRENGTH temporarily.",
+      "Всё такое мрачное и печальное... Куда делись все краски? Временно: -3 к СИЛЕ."
+    ],
+    [
+      "Everything's going to be fine with the kingdom, right?",
+      "С королевством ведь всё будет хорошо, правда?"
+    ],
+    [
+      "Eve’s waiting for me, but this path seems endless.",
+      "Ева ждёт меня, но этот путь, кажется, бесконечен."
+    ],
+    [
+      "Ew, so hairy",
+      "Фу, какой волосатый."
+    ],
+    [
+      "Ex-Drunk Man",
+      "Бывший пьяница"
+    ],
+    [
+      "Exactly! I love to see them dying and begging for mercy. Maybe you should apply to join the assassin's clan too.",
+      "Именно! Обожаю смотреть, как они умирают и молят о пощаде. Может, тебе тоже стоит вступить в клан ассасинов."
+    ],
+    [
+      "Exactly! Just yesterday I bought 3 balls of wool. One of each color, they are so much fun! Here, get these coins to buy one for you too.",
+      "Вот именно! Буквально вчера я купил три клубка шерсти — каждый своего цвета. Это так весело! На, возьми монеты и купи себе такой же."
+    ],
+    [
+      "Excellent! I'll kick things off right away.",
+      "Отлично! Немедленно приступаю."
+    ],
+    [
+      "Excuse me",
+      "Извините"
+    ],
+    [
+      "Executioner",
+      "Палач"
+    ],
+    [
+      "Exhaustion",
+      "Истощение"
+    ],
+    [
+      "Experiment",
+      "Эксперимент"
+    ],
+    [
+      "Explore the merchant's offerings by accessing the main menu and clicking on the 'SHOP' button",
+      "Ознакомься с товарами торговца: открой главное меню и нажми кнопку «МАГАЗИН»."
+    ],
+    [
+      "Extend your hand, we would like to share with you all the money we have earned from our hard work!",
+      "Протяни руку: мы хотим поделиться с тобой всеми деньгами, которые заработали тяжёлым трудом!"
+    ],
+    [
+      "Extremely Aggressive Kobold",
+      "Чрезвычайно агрессивный кобольд"
+    ],
+    [
+      "F",
+      "F"
+    ],
+    [
+      "FAILURE",
+      "ПРОВАЛ"
+    ],
+    [
+      "FAKE",
+      "ПОДДЕЛКА"
+    ],
+    [
+      "FAKE HEROES GALORE",
+      "ПОВСЮДУ ЛЖЕГЕРОИ"
+    ],
+    [
+      "FAME",
+      "СЛАВА"
+    ],
+    [
+      "FAR FROM A HERO, HE'S JUST A SHAM",
+      "ДО ГЕРОЯ ЕМУ ДАЛЕКО — ОН ПРОСТО САМОЗВАНЕЦ"
+    ],
+    [
+      "FF",
+      "FF"
+    ],
+    [
+      "FIND SR. EDWARD AND EARN THE \"LOUVA-MOBILE\" TO UNLOCK THIS SECTION OF THE STORE",
+      "НАЙДИ СЭРА ЭДВАРДА И ПОЛУЧИ «ЛУВА-МОБИЛЬ», ЧТОБЫ ОТКРЫТЬ ЭТОТ РАЗДЕЛ МАГАЗИНА"
+    ],
+    [
+      "FINISH",
+      "ЗАВЕРШИТЬ"
+    ],
+    [
+      "FINISH HER",
+      "ПОКОНЧИ С НЕЙ"
+    ],
+    [
+      "FLASHBACK! I had this cute pup, Noah, back when I was alive. He'd always grip my sword for me.",
+      "ВОСПОМИНАНИЕ! Когда я был жив, у меня был милый пёсик по имени Ноа. Он всегда держал для меня мой меч."
+    ],
+    [
+      "FLYING CLOUD",
+      "ЛЕТЯЩЕЕ ОБЛАКО"
+    ],
+    [
+      "FOCUS",
+      "СОСРЕДОТОЧЬСЯ"
+    ],
+    [
+      "FOCUS DONT LOOK TO THEM",
+      "СОСРЕДОТОЧЬСЯ, НЕ СМОТРИ НА НИХ"
+    ],
+    [
+      "FOCUS YOU NEED THE RADAR",
+      "СОСРЕДОТОЧЬСЯ, ТЕБЕ НУЖЕН РАДАР"
     ]
   ]
 }
