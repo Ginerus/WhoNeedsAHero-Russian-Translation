@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 5698,
+  "translated_entries": 5748,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -22796,6 +22796,206 @@
     [
       "never give up",
       "Никогда не сдавайся"
+    ],
+    [
+      "never trust dwarf troll",
+      "Никогда не доверяй гному-троллю."
+    ],
+    [
+      "nice armor",
+      "Красивая броня"
+    ],
+    [
+      "nice balls",
+      "Отличные яйца"
+    ],
+    [
+      "nice beard",
+      "Красивая борода"
+    ],
+    [
+      "nice guyy",
+      "Хороший парень"
+    ],
+    [
+      "nice staff",
+      "Хороший посох"
+    ],
+    [
+      "nice staff hahaha",
+      "Хороший посох, ахаха"
+    ],
+    [
+      "nice weapon",
+      "Хорошее оружие"
+    ],
+    [
+      "nine",
+      "Девять"
+    ],
+    [
+      "nipples",
+      "Соски"
+    ],
+    [
+      "no am not",
+      "Нет, не я"
+    ],
+    [
+      "no hero gets an easy pass",
+      "Ни одному герою не достаётся лёгкая победа."
+    ],
+    [
+      "no vacations for me",
+      "Мне отпуск не светит."
+    ],
+    [
+      "no way",
+      "Ни за что"
+    ],
+    [
+      "no way man",
+      "Да ну, чувак"
+    ],
+    [
+      "noone can stop them",
+      "Никто не может их остановить."
+    ],
+    [
+      "noone deserve this",
+      "Никто этого не заслуживает."
+    ],
+    [
+      "nooooooooice",
+      "О-о-о-тлично"
+    ],
+    [
+      "now it’s too late",
+      "Теперь уже слишком поздно."
+    ],
+    [
+      "of course",
+      "Конечно"
+    ],
+    [
+      "of course not",
+      "Конечно нет"
+    ],
+    [
+      "oh God, such a tiny sword",
+      "О боже, какой крошечный меч."
+    ],
+    [
+      "oh fuck me",
+      "Ох, трахни меня"
+    ],
+    [
+      "oh god",
+      "О боже"
+    ],
+    [
+      "oh jesus",
+      "О Иисусе"
+    ],
+    [
+      "oh la la",
+      "О-ля-ля"
+    ],
+    [
+      "oh look, the bulge!",
+      "О, смотри, выпуклость!"
+    ],
+    [
+      "oh my god",
+      "О боже мой"
+    ],
+    [
+      "oh really?",
+      "Да ну?"
+    ],
+    [
+      "oh that’s fine by me. I’ll keep it for myself",
+      "О, меня это вполне устраивает. Тогда оставлю это себе."
+    ],
+    [
+      "oh yeah!",
+      "О да!"
+    ],
+    [
+      "ohhh fuck",
+      "Ох, чёрт"
+    ],
+    [
+      "omfg",
+      "О БОЖЕ"
+    ],
+    [
+      "omg",
+      "О боже"
+    ],
+    [
+      "omg ruuuun",
+      "О БОЖЕ, БЕГИИИ!"
+    ],
+    [
+      "one day you are the hunter the next you are the hunt",
+      "Сегодня ты охотник, а завтра — добыча."
+    ],
+    [
+      "one for me too",
+      "И мне тоже одну"
+    ],
+    [
+      "one punch",
+      "Один удар"
+    ],
+    [
+      "only a kitty could adopt me",
+      "Только котёнок мог бы меня усыновить."
+    ],
+    [
+      "only good stuffs",
+      "Только хорошие вещи"
+    ],
+    [
+      "oooohh ITS WAR THEN!",
+      "О-о-о, ЗНАЧИТ, ЭТО ВОЙНА!"
+    ],
+    [
+      "ooooomgg!!",
+      "О-о-о боже!!"
+    ],
+    [
+      "orcock",
+      "Оркок"
+    ],
+    [
+      "order another one",
+      "Заказать ещё одну"
+    ],
+    [
+      "our hero!",
+      "Наш герой!"
+    ],
+    [
+      "owl's not playing around",
+      "Сова не шутит."
+    ],
+    [
+      "owwwwwwwwwwwwwwn",
+      "О-о-о-о-о-о-о-о-о"
+    ],
+    [
+      "people are saying that’s a treasure around the kingdom",
+      "По всему королевству говорят, что это сокровище."
+    ],
+    [
+      "pepega",
+      "Pepega"
+    ],
+    [
+      "pepehands",
+      "PepeHands"
     ]
   ]
 }
