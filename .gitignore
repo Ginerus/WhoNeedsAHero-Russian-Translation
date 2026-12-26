@@ -12,3 +12,5 @@ OriginalFiles/**/secretkey.txt
 # Temporary files
 *.tmp
 *.log
+
+OriginalFiles/*
