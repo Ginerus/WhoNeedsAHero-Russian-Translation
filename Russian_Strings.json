@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 174,
+  "translated_entries": 222,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -700,6 +700,198 @@
     [
       "800 gold coins and you're in. Things are rough without the King around.",
       "800 золотых монет — и ты в деле. Без короля здесь совсем туго."
+    ],
+    [
+      "89, -46",
+      "89, -46"
+    ],
+    [
+      "9000?",
+      "9000?"
+    ],
+    [
+      "<color=#59ca33>+150%</color> MOVE SPEED",
+      "<color=#59ca33>+150%</color> К СКОРОСТИ ПЕРЕДВИЖЕНИЯ"
+    ],
+    [
+      "<color=#9bdc2e>FREE</color> Version!",
+      "<color=#9bdc2e>БЕСПЛАТНАЯ</color> версия!"
+    ],
+    [
+      "<color=#BF876B>No one wants to get close to you and they spit in your face when you walk the streets. This motivates you to never give up.</color> (<color=#96D437>+1 LIFE</color> \npermanently)",
+      "<color=#BF876B>Никто не хочет подходить к тебе, а на улице тебе плюют в лицо. Это лишь подстёгивает тебя никогда не сдаваться.</color> (<color=#96D437>+1 К ЖИЗНИ</color> \nнавсегда)"
+    ],
+    [
+      "<color=#BF876B>People now look into your eyes and you are seen as a common folk.</color> (Reduces the cost of followers by <color=#96D437>10%</color> to speed up House expansion.)",
+      "<color=#BF876B>Теперь люди смотрят тебе в глаза и считают тебя простолюдином.</color> (Снижает стоимость последователей на <color=#96D437>10%</color>, ускоряя расширение дома.)"
+    ],
+    [
+      "<color=#BF876B>Who cares about dignity? What's important is being strong enough to protect those we love!</color> (<color=#96D437>+2 STRENGTH</color> \npermanently and <color=#96D437>+5 FAME</color> per day.)",
+      "<color=#BF876B>Кому нужна гордость? Главное — быть достаточно сильным, чтобы защитить тех, кого мы любим!</color> (<color=#96D437>+2 К СИЛЕ</color> \nнавсегда и <color=#96D437>+5 СЛАВЫ</color> каждый день.)"
+    ],
+    [
+      "<color=#BF876B>You go hungry and your diet consists of water and rat bones. To trick your hunger, you spend part of the day sucking.</color> (Increases gold received from defeated monsters by <color=#96D437>50%</color>.)",
+      "<color=#BF876B>Ты голодаешь, и твой рацион состоит из воды и крысиных костей. Чтобы обмануть голод, часть дня ты проводишь за... сосанием.</color> (Увеличивает количество золота, получаемого за побеждённых монстров, на <color=#96D437>50%</color>.)"
+    ],
+    [
+      "<color=#BF876B>You're a noble with privileges within the kingdom.</color> (All items sold by the merchant and the witch are <color=#96D437>10%</color> cheaper.)",
+      "<color=#BF876B>Ты дворянин и пользуешься привилегиями в королевстве.</color> (Все товары торговца и ведьмы стоят на <color=#96D437>10%</color> дешевле.)"
+    ],
+    [
+      "<color=#BF876B>You're respected by everyone, but some still doubt you.</color> (Reduces the cost of followers and coins for House expansion by <color=#96D437>10%</color> and House expansion time by <color=#96D437>50%.</color>)",
+      "<color=#BF876B>Все тебя уважают, хотя некоторые всё ещё сомневаются в тебе.</color> (Снижает стоимость последователей и монет для расширения дома на <color=#96D437>10%</color>, а время расширения дома — на <color=#96D437>50%.</color>)"
+    ],
+    [
+      "<color=#BF876B>You're so fucked up that even merchants take pity on you.</color> (All items sold by the merchant are <color=#96D437>10%</color> cheaper.)",
+      "<color=#BF876B>Ты настолько жалок, что даже торговцы тебя жалеют.</color> (Все товары торговца стоят на <color=#96D437>10%</color> дешевле.)"
+    ],
+    [
+      "<color=#BF876B>You're the people's hero, everyone bows down wherever you go. Your name has even become a religion among them.</color> (Increases character speed by <color=#96D437>25%</color> and potion effect by <color=#96D437>50%.</color>)",
+      "<color=#BF876B>Ты народный герой: куда бы ты ни пришёл, все кланяются тебе. Твоё имя даже стало для них религией.</color> (Увеличивает скорость персонажа на <color=#96D437>25%</color>, а эффективность зелий — на <color=#96D437>50%.</color>)"
+    ],
+    [
+      "<color=#FDBB1E>Gifts</color> fall from the sky starting from <color=#FDBB1E>level 17</color>.",
+      "<color=#FDBB1E>Подарки</color> начинают падать с неба начиная с <color=#FDBB1E>17-го уровня</color>."
+    ],
+    [
+      "To <color=#FDBB1E>change weapons</color>, unlock your house and use the <color=#FDBB1E>furniture</color>: Change Sword.",
+      "Чтобы <color=#FDBB1E>сменить оружие</color>, открой свой дом и воспользуйся предметом <color=#FDBB1E>мебели</color> «Смена меча»."
+    ],
+    [
+      "<color=#bd0600>??????????</color>",
+      "<color=#bd0600>??????????</color>"
+    ],
+    [
+      "<color=#e2064e>THANK YOU, HERO!</color> We're confident you'll have a blast! <color=#e2064e><3</color>",
+      "<color=#e2064e>СПАСИБО, ГЕРОЙ!</color> Уверены, ты отлично проведёшь время! <color=#e2064e><3</color>"
+    ],
+    [
+      "<color=green> Feed the sword to be able to use it on your journey.</color>",
+      "<color=green>Накорми меч, чтобы использовать его в путешествии.</color>"
+    ],
+    [
+      "<color=green>Defeat your enemies and turn them into your shadow army. Earn 50 Followers per defeated enemy.</color>",
+      "<color=green>Побеждай врагов и превращай их в свою теневую армию. Получай 50 последователей за каждого поверженного противника.</color>"
+    ],
+    [
+      "<color=green>Gain a permanent +1 in Health Points for every foe defeated using the <b>SPECIAL SKILL!</b></color>",
+      "<color=green>Получай постоянный бонус +1 к здоровью за каждого врага, побеждённого с помощью <b>ОСОБОГО УМЕНИЯ!</b></color>"
+    ],
+    [
+      "<color=green>Gain a permanent +1 in strength for every foe defeated using the <b>SPECIAL SKILL!</b></color>",
+      "<color=green>Получай постоянный бонус +1 к силе за каждого врага, побеждённого с помощью <b>ОСОБОГО УМЕНИЯ!</b></color>"
+    ],
+    [
+      "<color=green>NEXT UPDATE: Feed the sword to be able to use it on your journey.</color>",
+      "<color=green>СЛЕДУЮЩЕЕ ОБНОВЛЕНИЕ: накорми меч, чтобы использовать его в путешествии.</color>"
+    ],
+    [
+      "<color=green>Summons a giant wave that has a 30% chance of obtaining a treasure chest with 1000 gold coins.</color>",
+      "<color=green>Призывает гигантскую волну. С вероятностью 30% она принесёт сундук с 1000 золотых монет.</color>"
+    ],
+    [
+      "<color=red>{...}</color> daily events.",
+      "Ежедневные события <color=red>{...}</color>."
+    ],
+    [
+      "?",
+      "?"
+    ],
+    [
+      "??",
+      "??"
+    ],
+    [
+      "??/",
+      "??/"
+    ],
+    [
+      "???",
+      "???"
+    ],
+    [
+      "??? ??? ???",
+      "??? ??? ???"
+    ],
+    [
+      "????",
+      "????"
+    ],
+    [
+      "???? (Was that supposed to be a rat?? Looks like someone set it on fire and put it out with a stick.)",
+      "???? (Это что, крыса?? Похоже, кто-то поджёг её, а потом потушил палкой.)"
+    ],
+    [
+      "???? why just why",
+      "???? почему, ну почему"
+    ],
+    [
+      "?????",
+      "?????"
+    ],
+    [
+      "????? Ancient Dragon",
+      "????? Древний дракон"
+    ],
+    [
+      "??????",
+      "??????"
+    ],
+    [
+      "?????? who is he?",
+      "?????? кто он?"
+    ],
+    [
+      "???????",
+      "???????"
+    ],
+    [
+      "????????",
+      "????????"
+    ],
+    [
+      "?????????",
+      "?????????"
+    ],
+    [
+      "???????????",
+      "???????????"
+    ],
+    [
+      "????????????",
+      "????????????"
+    ],
+    [
+      "?????????????",
+      "?????????????"
+    ],
+    [
+      "??????????????",
+      "??????????????"
+    ],
+    [
+      "???????????????",
+      "???????????????"
+    ],
+    [
+      "A DEAD RAT? WTF",
+      "МЁРТВАЯ КРЫСА? ЧТО ЗА ЧЁРТ"
+    ],
+    [
+      "A Dragon way richer than you!",
+      "Дракон, который куда богаче тебя!"
+    ],
+    [
+      "A G-string of mine, but I've got no use for it now.",
+      "Мои стринги, но теперь они мне уже ни к чему."
+    ],
+    [
+      "A GOOD GOBLIN IS A DEAD GOBLIN",
+      "ХОРОШИЙ ГОБЛИН — МЁРТВЫЙ ГОБЛИН"
+    ],
+    [
+      "A God",
+      "Бог"
     ]
   ]
 }
