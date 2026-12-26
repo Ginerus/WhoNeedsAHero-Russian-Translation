@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 755,
+  "translated_entries": 805,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -3024,6 +3024,206 @@
     [
       "But sadly, we're down a few rubies.",
       "Но, к сожалению, нам не хватает нескольких рубинов."
+    ],
+    [
+      "But since I’m a nice giant, I’ll let you choose. Give me all your money and you will not be crushed.",
+      "Но я добрый великан, поэтому дам тебе выбор. Отдай мне все свои деньги — и я тебя не раздавлю."
+    ],
+    [
+      "But since you're here, the Legendary Amulet to defeat the Reincarnation Chalice must be in your possession.",
+      "Раз уж ты здесь, легендарный амулет, способный одолеть Чашу Перерождения, должен быть у тебя."
+    ],
+    [
+      "But the meat must arrive whole! Here's your payment.",
+      "Но мясо должно быть доставлено целиком! Вот твоя плата."
+    ],
+    [
+      "But there's a piece only I can get...",
+      "Но есть одна деталь, которую могу достать только я..."
+    ],
+    [
+      "But there's two of us; which one of us gets the 'wife' title?",
+      "Но нас двое. Кому из нас достанется звание «жены»?"
+    ],
+    [
+      "But this time, the event will feature a monster never defeated before, more than 102,168,464,000 warriors have already died at his hands.",
+      "Но на этот раз на турнире появится монстр, которого ещё никто не побеждал. От его руки уже погибло более 102 168 464 000 воинов."
+    ],
+    [
+      "But trust is a double-edged sword, so to cement our trust and friendship, I have one final task for you.",
+      "Но доверие — обоюдоострый меч. Чтобы скрепить нашу дружбу и доверие, у меня есть для тебя последнее задание."
+    ],
+    [
+      "But we're flat broke.",
+      "Но мы совершенно на мели."
+    ],
+    [
+      "But we're just an old lady in some new clothes.",
+      "Но мы всего лишь старушка в новой одежде."
+    ],
+    [
+      "But what if they attack again?  ",
+      "Но что, если они нападут снова?  "
+    ],
+    [
+      "But you and me together, we're gonna get even with those selfish Gods!",
+      "Но мы с тобой вместе поквитаемся с этими эгоистичными богами!"
+    ],
+    [
+      "But you asked for tea, you jerk.",
+      "Но ты же сам попросил чаю, придурок."
+    ],
+    [
+      "But you better be ready, because the strength of these heroes is something you've never seen before. Will you join?",
+      "Но тебе лучше подготовиться: силы этих героев ты ещё никогда не видел. Присоединишься?"
+    ],
+    [
+      "But you can keep it; I prefer not to carry that much valuable stuff. Here, take all my gold.",
+      "Но можешь оставить его себе: я не люблю таскать с собой столько ценностей. Вот, забирай всё моё золото."
+    ],
+    [
+      "But you knew where I was......... MY BACKPACK! Here you can have it, I don't want anyone to see me! Now you have an inventory.",
+      "Но ты знал, где я был... МОЙ РЮКЗАК! Забирай, не хочу, чтобы меня кто-нибудь увидел! Теперь у тебя есть инвентарь."
+    ],
+    [
+      "But you should, I'll probably have to pick you up sooner than expected.",
+      "А тебе стоит. Похоже, мне придётся забрать тебя раньше, чем ожидалось."
+    ],
+    [
+      "But you should, it is your kingdom that is in danger, not mine.",
+      "А тебе стоит: в опасности твоё королевство, а не моё."
+    ],
+    [
+      "But you should...",
+      "Но тебе стоит..."
+    ],
+    [
+      "But you, my hot adventurer, you're something else. Be a real pity to see such a tasty catch turn bland like the others, right?",
+      "Но ты, мой горячий искатель приключений, совсем другое дело. Было бы жаль, если бы такая аппетитная добыча стала такой же пресной, как остальные, правда?"
+    ],
+    [
+      "But, it turns out, he only managed to steal a blank sheet.",
+      "Но, как выяснилось, ему удалось украсть лишь чистый лист бумаги."
+    ],
+    [
+      "But, little catch, no more sleep for the eater.",
+      "Но есть одна загвоздка, дружок: Пожирателю больше не до сна."
+    ],
+    [
+      "But, my advice? Only use them discreetly, perhaps when you're tucked in for the night.",
+      "Но мой совет: пользуйся ими осторожно и незаметно, например, когда уже ляжешь спать."
+    ],
+    [
+      "Butler",
+      "Дворецкий"
+    ],
+    [
+      "Buy",
+      "Купить"
+    ],
+    [
+      "Buy a beer, she deserve!",
+      "Купи ей пива, она заслужила!"
+    ],
+    [
+      "Buy a potion",
+      "Купить зелье"
+    ],
+    [
+      "Buy a potion you’ll need",
+      "Купи зелье, которое тебе понадобится"
+    ],
+    [
+      "Buy quickly *****, I'm almost dying.",
+      "Покупай скорее, *****, я почти умираю."
+    ],
+    [
+      "Buy something",
+      "Что-нибудь купить"
+    ],
+    [
+      "By finding out who was behind the attack on the Kingdom (Act 1/2) and completing the Hero Tournament (Act 2/2). You have COMPLETED THE STORY OF THE INFINITE MODE!!!",
+      "Выяснив, кто стоял за нападением на королевство (часть 1/2), и завершив Турнир героев (часть 2/2), ты ПРОШЁЛ СЮЖЕТ БЕСКОНЕЧНОГО РЕЖИМА!!!"
+    ],
+    [
+      "By the grace of the gods, you have been blessed! Behold, a <color=#452720>Starter Pack</color> to help you on your journey.",
+      "Милостью богов ты получил благословение! Вот <color=#452720>Стартовый набор</color>, который поможет тебе в путешествии."
+    ],
+    [
+      "Bye",
+      "Пока"
+    ],
+    [
+      "Bye! See you soon in the dwarf world!!",
+      "Пока! Скоро увидимся в мире гномов!!"
+    ],
+    [
+      "C'mon, it's worth a lot more than just 2 coins.",
+      "Да ладно, это стоит гораздо больше двух монет."
+    ],
+    [
+      "CABRON",
+      "КОЗЁЛ"
+    ],
+    [
+      "CALL HIM OVER",
+      "ПОЗОВИ ЕГО"
+    ],
+    [
+      "CALL THE GUARDS",
+      "ПОЗВАТЬ СТРАЖУ"
+    ],
+    [
+      "CAN'T YOU SEE? YOU'RE IN MY WAY! You better do something about it!",
+      "ТЫ ЧТО, НЕ ВИДИШЬ? ТЫ МНЕ МЕШАЕШЬ! Лучше бы тебе с этим что-нибудь сделать!"
+    ],
+    [
+      "CAPE COLOR:",
+      "ЦВЕТ ПЛАЩА:"
+    ],
+    [
+      "CERBERUS",
+      "ЦЕРБЕР"
+    ],
+    [
+      "CHARLOTTE",
+      "ШАРЛОТТА"
+    ],
+    [
+      "CHAT GPT-4 MODE!",
+      "РЕЖИМ CHATGPT-4!"
+    ],
+    [
+      "CHEER UP ADVENTURER! Difficulties are just opportunities for you to grow! IF LIFE GIVES YOU A SWORD, USE IT TO CUT YOUR PROBLEMS IN HALF!",
+      "НЕ ПАДАЙ ДУХОМ, ИСКАТЕЛЬ ПРИКЛЮЧЕНИЙ! Трудности — лишь возможности стать сильнее! ЕСЛИ ЖИЗНЬ ДАЁТ ТЕБЕ МЕЧ, РАЗРУБИ ИМ СВОИ ПРОБЛЕМЫ ПОПОЛАМ!"
+    ],
+    [
+      "CHIMERA",
+      "ХИМЕРА"
+    ],
+    [
+      "CHOOSE A CARD",
+      "ВЫБЕРИ КАРТУ"
+    ],
+    [
+      "CHOOSE WISH",
+      "ВЫБРАТЬ ЖЕЛАНИЕ"
+    ],
+    [
+      "CHRISTMAS EVENT",
+      "РОЖДЕСТВЕНСКОЕ СОБЫТИЕ"
+    ],
+    [
+      "CHRISTMAS PROMOTION!",
+      "РОЖДЕСТВЕНСКАЯ АКЦИЯ!"
+    ],
+    [
+      "CLAIM",
+      "ЗАБРАТЬ"
+    ],
+    [
+      "CLOSE",
+      "ЗАКРЫТЬ"
     ]
   ]
 }
