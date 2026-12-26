@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 422,
+  "translated_entries": 472,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -1692,6 +1692,206 @@
     [
       "Another horde of monsters is coming towards us! We need to find out who is controlling these monsters, otherwise these attacks will never end. I count on you!",
       "На нас надвигается ещё одна орда монстров! Нужно выяснить, кто ими управляет, иначе эти нападения никогда не прекратятся. Я рассчитываю на тебя!"
+    ],
+    [
+      "Answer as a spiritualist.",
+      "Ответь как спиритуалист."
+    ],
+    [
+      "Answer as if you were a psychopath.",
+      "Ответь так, будто ты психопат."
+    ],
+    [
+      "Answer as if you were afraid of something.",
+      "Ответь так, будто чего-то боишься."
+    ],
+    [
+      "Answer as if you were dumb and didn't know anything.",
+      "Ответь так, будто ты глуп и ничего не знаешь."
+    ],
+    [
+      "Answer as if you were hungry.",
+      "Ответь так, будто ты голоден."
+    ],
+    [
+      "Answer as if you were suspicious.",
+      "Ответь так, будто ты что-то подозреваешь."
+    ],
+    [
+      "Answer everything wrong.",
+      "Отвечай на всё неправильно."
+    ],
+    [
+      "Answer in a very pessimistic way.",
+      "Отвечай крайне пессимистично."
+    ],
+    [
+      "Answer in an optimistic way.",
+      "Отвечай оптимистично."
+    ],
+    [
+      "Answer ironically.",
+      "Отвечай иронично."
+    ],
+    [
+      "Answer like a boring guy.",
+      "Отвечай как скучный тип."
+    ],
+    [
+      "Answer like a gangster.",
+      "Отвечай как гангстер."
+    ],
+    [
+      "Answer sadistically.",
+      "Отвечай садистски."
+    ],
+    [
+      "Answer with a rural accent.",
+      "Отвечай с деревенским говором."
+    ],
+    [
+      "Anvil",
+      "Наковальня"
+    ],
+    [
+      "Any book on lasting more than a minute?",
+      "Есть книги о том, как продержаться дольше минуты?"
+    ],
+    [
+      "Any chance you've come across my sister?",
+      "Ты случайно не встречал мою сестру?"
+    ],
+    [
+      "Any luck finding her? Remember, we're twins with not just the same looks but the same scent.",
+      "Есть успехи в поисках? Помни, мы близнецы: у нас не только одинаковая внешность, но и одинаковый запах."
+    ],
+    [
+      "Any luck finding him? And what about those soaps I mentioned?",
+      "Удалось его найти? И как насчёт мыла, о котором я говорил?"
+    ],
+    [
+      "Any luck?",
+      "Есть новости?"
+    ],
+    [
+      "Any takers for team body fuzz?",
+      "Кто-нибудь хочет вступить в команду волосатых?"
+    ],
+    [
+      "Any truth to it?",
+      "В этом есть хоть доля правды?"
+    ],
+    [
+      "Anyone else sporting a furry back?",
+      "Есть тут ещё кто-нибудь с волосатой спиной?"
+    ],
+    [
+      "Anyone here played Hero Hero Clicker?",
+      "Кто-нибудь здесь играл в Hero Hero Clicker?"
+    ],
+    [
+      "Anyone saw a giant?",
+      "Кто-нибудь видел великана?"
+    ],
+    [
+      "Anyway, I don't have any sin but you must have, wanna confess your sin?",
+      "В любом случае, у меня грехов нет, а у тебя наверняка найдутся. Не хочешь покаяться?"
+    ],
+    [
+      "Anyway, do you need me to do something for you? A few gold coins and I'll do whatever you want.",
+      "Кстати, тебе нужно, чтобы я что-нибудь для тебя сделал? За несколько золотых монет я выполню любой приказ."
+    ],
+    [
+      "Anyway, let's focus. We've got bigger fish to fry than my life as a Valkyrie.",
+      "Ладно, вернёмся к делу. У нас заботы поважнее моей жизни валькирии."
+    ],
+    [
+      "Aphrodite's Vaginal Secretion",
+      "Вагинальный секрет Афродиты"
+    ],
+    [
+      "Aphrodite's vaginal secretion. Legend says it heals any wound and potentially increases strength.",
+      "Вагинальный секрет Афродиты. По легенде, он исцеляет любые раны и, возможно, увеличивает силу."
+    ],
+    [
+      "Apologize",
+      "Извиниться"
+    ],
+    [
+      "Apparently, it didn't do wonders for you...",
+      "Похоже, чуда с тобой не произошло..."
+    ],
+    [
+      "Approaching the chest, you find two dwarves in a competition to determine who claims the treasure. The contest is straightforward: The largest sword wins. You enter the competition, but your sword is smaller than the dwarves'. Disappointed, you leave, but they graciously award you a participation medal.",
+      "Подойдя к сундуку, ты обнаруживаешь двух гномов, которые соревнуются за право забрать сокровище. Правила просты: побеждает обладатель самого большого меча. Ты участвуешь в состязании, но твой меч оказывается меньше, чем у гномов. Разочарованный, ты уходишь, однако они великодушно вручают тебе медаль за участие."
+    ],
+    [
+      "Aquarium Mermaid",
+      "Русалка из аквариума"
+    ],
+    [
+      "Are all adventurers beautiful and strong like you?",
+      "Все искатели приключений такие же красивые и сильные, как ты?"
+    ],
+    [
+      "Are they really your family? You find two numbers behind the photo (32, -16). It appears to be some kind of geographic coordinates. Maybe they're pointing to a treasure?",
+      "Они и правда твоя семья? На обратной стороне фотографии ты находишь два числа (32, -16). Похоже, это географические координаты. Может быть, они указывают на сокровище?"
+    ],
+    [
+      "Are they strong?",
+      "Они сильные?"
+    ],
+    [
+      "Are we counting the under-the-bed literature?",
+      "А литературу, спрятанную под кроватью, тоже считаем?"
+    ],
+    [
+      "Are you alright?? I warned you, the Gods are too strong!",
+      "Ты в порядке?? Я же предупреждал: боги слишком сильны!"
+    ],
+    [
+      "Are you also deaf?",
+      "Ты тоже глухой?"
+    ],
+    [
+      "Are you also here to watch the Tournament???",
+      "Ты тоже пришёл посмотреть на турнир???"
+    ],
+    [
+      "Are you an angel?",
+      "Ты ангел?"
+    ],
+    [
+      "Are you blind?",
+      "Ты слепой?"
+    ],
+    [
+      "Are you crazy? Yetis don't exist, it's just an urban legend.",
+      "Ты с ума сошёл? Йети не существует, это всего лишь городская легенда."
+    ],
+    [
+      "Are you deaf?",
+      "Ты глухой?"
+    ],
+    [
+      "Are you drunk?",
+      "Ты пьян?"
+    ],
+    [
+      "Are you dumb or a dolt? 500 coins is enough. Even though you're a weakling, you're still the best candidate to be the Ultimate Hero.",
+      "Ты тупой или просто дурак? 500 монет вполне хватит. Пусть ты и слабак, но всё равно лучший кандидат на звание Абсолютного героя."
+    ],
+    [
+      "Are you familiar with an undead by any chance?",
+      "Ты случайно не знаком с каким-нибудь нежитью?"
+    ],
+    [
+      "Are you feeling down?",
+      "Тебе грустно?"
+    ],
+    [
+      "Are you fucking kidding me?",
+      "Ты, чёрт возьми, издеваешься?"
     ]
   ]
 }
