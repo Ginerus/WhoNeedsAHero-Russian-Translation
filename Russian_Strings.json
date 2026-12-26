@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 3881,
+  "translated_entries": 3931,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -15528,6 +15528,206 @@
     [
       "Skull and Candles",
       "Череп и свечи"
+    ],
+    [
+      "Slaughter",
+      "Резня"
+    ],
+    [
+      "Sleep",
+      "Спать"
+    ],
+    [
+      "Sleep like a god! <color=green>(Heal 10% of your life per day)</color>",
+      "Спи как бог! <color=green>(Восстанавливает 10% здоровья в день)</color>"
+    ],
+    [
+      "Slime Potion",
+      "Зелье слизи"
+    ],
+    [
+      "Slime Statue",
+      "Статуя слизня"
+    ],
+    [
+      "Sludge Bathtub",
+      "Ванна с илом"
+    ],
+    [
+      "Smaaaash! Smaaaash all of them!",
+      "КРУШИ-И-И! РАЗНЕСИ ИХ ВСЕХ!"
+    ],
+    [
+      "Small Bookshelf",
+      "Маленький книжный шкаф"
+    ],
+    [
+      "Small Dining Table",
+      "Маленький обеденный стол"
+    ],
+    [
+      "Small Life Potion",
+      "Маленькое зелье жизни"
+    ],
+    [
+      "Small Rug",
+      "Маленький ковёр"
+    ],
+    [
+      "Small Strength Potion",
+      "Маленькое зелье силы"
+    ],
+    [
+      "Small Wardrobe",
+      "Маленький шкаф"
+    ],
+    [
+      "Small pieces of fried chicken",
+      "Небольшие кусочки жареной курицы"
+    ],
+    [
+      "Smart choice, no one stands a chance against the great Mister Satan.",
+      "Мудрое решение. Никому не сравниться с великим Мистером Сатаной."
+    ],
+    [
+      "Smart decision, there's not a soul who can defeat the legendary Mister Natan!",
+      "Мудрое решение. Нет ни одной души, способной победить легендарного Мистера Натана!"
+    ],
+    [
+      "Smile",
+      "Улыбнись"
+    ],
+    [
+      "Snatch that boar cap right off",
+      "Сорви эту шапку прямо с кабана"
+    ],
+    [
+      "Sneaky peek Juliet....just don't loook too much.",
+      "Подгляди за Джульеттой... Только не засматривайся слишком сильно."
+    ],
+    [
+      "Snot on the floor",
+      "Сопли на полу"
+    ],
+    [
+      "So I'm going to do something really bad then, wait and see!",
+      "Значит, я собираюсь сделать кое-что очень плохое. Вот увидишь!"
+    ],
+    [
+      "So bored... How 'bout a coin toss? Heads, you get a gold stash; tails, I nab souls from your crew.",
+      "Так скучно... Может, подбросим монетку? Орёл — ты получишь золото, решка — я заберу души твоих товарищей."
+    ],
+    [
+      "So expensive",
+      "Так дорого"
+    ],
+    [
+      "So fluffy and adorable!",
+      "Такой пушистый и очаровательный!"
+    ],
+    [
+      "So honest yet so foolish at the same time.",
+      "Такой честный и в то же время такой глупый."
+    ],
+    [
+      "So hot",
+      "Так жарко"
+    ],
+    [
+      "So how do you have a finger of a giant? I'll tell his brother that it was you!",
+      "И как же у тебя оказался палец великана? Я скажу его брату, что это сделал ты!"
+    ],
+    [
+      "So how do you have a finger of a giant? I've already told his sister it was you.",
+      "И как же у тебя оказался палец великана? Я уже сказал его сестре, что это сделал ты."
+    ],
+    [
+      "So if you can take out the guards, I'll give you the Dragon Radar, what do you say?",
+      "Значит, если ты расправишься со стражниками, я отдам тебе радар дракона. Что скажешь?"
+    ],
+    [
+      "So it was you who killed my little brother?",
+      "Так это ты убил моего младшего брата?"
+    ],
+    [
+      "So it's come to this? Unfairly executed, erasing all my years of hard work and studies?",
+      "Значит, всё к этому и пришло? Меня несправедливо казнят, перечеркнув все годы упорного труда и учёбы?"
+    ],
+    [
+      "So let me at least warn you, he is extremely violent.",
+      "Тогда позволь хотя бы предупредить: он чрезвычайно жесток."
+    ],
+    [
+      "So mean...We like it.",
+      "Так грубо... Нам нравится."
+    ],
+    [
+      "So my mother was a human! Thank you very much for that information!",
+      "Значит, моя мать была человеком! Большое спасибо за эту информацию!"
+    ],
+    [
+      "So my mother was a mare! Thank you very much for that information!",
+      "Значит, моя мать была кобылой! Большое спасибо за эту информацию!"
+    ],
+    [
+      "So noob",
+      "Ну и нуб"
+    ],
+    [
+      "So serious",
+      "Так серьёзно"
+    ],
+    [
+      "So start looking for one, they might have some insights.",
+      "Тогда начинай искать. Возможно, они что-нибудь знают."
+    ],
+    [
+      "So tell me, who do you wish to destroy?",
+      "Так скажи мне, кого ты хочешь уничтожить?"
+    ],
+    [
+      "So that makes you a hero RANK F! You're the weakest I've ever seen, I wish you good luck.",
+      "Значит, теперь ты герой РАНГА F! Ты самый слабый из всех, кого я видел. Желаю удачи."
+    ],
+    [
+      "So was this God's plan all along?",
+      "Так значит, всё это время таков был план Бога?"
+    ],
+    [
+      "So you must be here for the right Magic Totem? If you can help us, King Triton is trying to destroy it at this very moment.",
+      "Значит, ты пришёл за нужным магическим тотемом? Если сможешь нам помочь, знай: прямо сейчас Король Тритон пытается его уничтожить."
+    ],
+    [
+      "So you're as crazy as she is.",
+      "Значит, ты такой же сумасшедший, как и она."
+    ],
+    [
+      "So you're here for the princess-sweepstakes too, huh?",
+      "Так ты тоже пришёл побороться за принцессу, да?"
+    ],
+    [
+      "So young to die... but everyone has to go someday. You need to come with me now... but maybe we can work something out!",
+      "Так молод, а уже умирать... Но однажды уходят все. Тебе пора идти со мной... Хотя, возможно, мы сможем о чём-нибудь договориться!"
+    ],
+    [
+      "So, I was awaiting a green-haired lady behind the bar when, believe it or not, this man thought it was a good idea to use a manhole cover as his personal toilet…",
+      "Итак, я ждал за барной стойкой женщину с зелёными волосами, когда, представь себе, этот мужчина решил использовать канализационный люк в качестве личного туалета..."
+    ],
+    [
+      "So, I've got legs now. What's the typical human routine?",
+      "Итак, теперь у меня есть ноги. Каков обычный распорядок жизни человека?"
+    ],
+    [
+      "So, goats are drawn to major energy vibes, and you're totally radiating power…",
+      "Итак, козлов притягивает мощная энергетика, а от тебя прямо-таки исходит сила..."
+    ],
+    [
+      "So, it wasn't just in our heads, we were taken out during the festival and you brought us back!",
+      "Значит, нам всё это не привиделось! Нас убили во время фестиваля, а ты вернул нас к жизни!"
+    ],
+    [
+      "So, now what? Paying off karmic debt isn’t as easy as shopping, you know.",
+      "И что теперь? Расплатиться с кармическими долгами не так просто, как сходить за покупками, знаешь ли."
     ]
   ]
 }
