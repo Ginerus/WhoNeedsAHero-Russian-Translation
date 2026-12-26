@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 24,
+  "translated_entries": 74,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -100,6 +100,206 @@
     [
       "Your name traveled all over the world... they even christened a continent with your name. Your name became a new religion. Unfortunately the king of Grimar fell into a coma after being stung by a giant wasp, which transmitted a virus called Coruna. Everyone was saddened, but they knew that there was an even better candidate to be the new king of Grimar!",
       "Твоё имя облетело весь мир... В твою честь даже назвали целый континент. Твоё имя стало новой религией. К сожалению, король Гримара впал в кому после укуса гигантской осы, которая передала ему вирус под названием «Корона». Все скорбели, но знали, что есть куда более достойный кандидат на престол Гримара!"
+    ],
+    [
+      "(It feels like I'm alone in the open sea.... just me and my dark thoughts.)",
+      "(Кажется, я один посреди открытого моря... Только я и мои мрачные мысли.)"
+    ],
+    [
+      "(It looks exhausted, maybe the princess should lose some weight)",
+      "(Похоже, он совсем выбился из сил. Может, принцессе стоит немного похудеть?)"
+    ],
+    [
+      "(It looks like someone else is helping to protect the kingdom. It must be someone very strong.)",
+      "(Похоже, кто-то ещё помогает защищать королевство. Должно быть, это очень сильный боец.)"
+    ],
+    [
+      "(It looks like someone is going to spend the night here, but they left. Maybe they'll be back soon)",
+      "(Похоже, кто-то собирался провести здесь ночь, но ушёл. Может быть, скоро вернётся.)"
+    ],
+    [
+      "(It looks like someone just killed that mouse, who was it?)",
+      "(Похоже, кто-то только что убил эту мышь. Кто бы это мог быть?)"
+    ],
+    [
+      "(It might not be the castle entrance... but discovering the castle is a start.)",
+      "(Возможно, это не вход в замок... Но хотя бы сам замок удалось найти.)"
+    ],
+    [
+      "(It seems that the soul eater has already taken its first victim. At least he did not eat the gold coins.)",
+      "(Похоже, Пожиратель душ уже забрал свою первую жертву. Хорошо хоть золотые монеты он не съел.)"
+    ],
+    [
+      "(It seems that this little creature is lost and frightened. Perhaps I should help her?)",
+      "(Похоже, это маленькое создание заблудилось и напугано. Может, стоит ей помочь?)"
+    ],
+    [
+      "(It seems to be one of the magic totems that I need to destroy.)",
+      "(Похоже, это один из магических тотемов, которые мне нужно уничтожить.)"
+    ],
+    [
+      "(It seems to be the princess' horse, she must be around!)",
+      "(Похоже, это лошадь принцессы. Значит, она должна быть где-то поблизости!)"
+    ],
+    [
+      "(It seems to be the second magic totem I need to destroy.)",
+      "(Похоже, это второй магический тотем, который мне нужно уничтожить.)"
+    ],
+    [
+      "(It seems to be the third magic totem I need to destroy.)",
+      "(Похоже, это третий магический тотем, который мне нужно уничтожить.)"
+    ],
+    [
+      "(It's an empty scroll. What's next?)",
+      "(Пустой свиток. И что теперь?)"
+    ],
+    [
+      "(It's getting hot in here...)",
+      "(Здесь становится жарковато...)"
+    ],
+    [
+      "(It's so hot in here, am I gonna start being on fire?)",
+      "(Здесь так жарко, что я сейчас загорюсь?)"
+    ],
+    [
+      "(Left or right?)",
+      "(Налево или направо?)"
+    ],
+    [
+      "(Let's leave it to fate.)",
+      "(Пусть всё решит судьба.)"
+    ],
+    [
+      "(Looks like I'm lost again...)",
+      "(Похоже, я снова заблудился...)"
+    ],
+    [
+      "(Looks like someone's conjured up an illusion)",
+      "(Похоже, кто-то создал иллюзию.)"
+    ],
+    [
+      "(Looks like the wanted poster the guard was talking about)",
+      "(Похоже, это тот самый плакат с розыском, о котором говорил стражник.)"
+    ],
+    [
+      "(Maybe I should go back.)",
+      "(Может, мне стоит вернуться.)"
+    ],
+    [
+      "(Must be the signs he mentioned, what did he say again?)",
+      "(Наверное, это те указатели, о которых он говорил. Что он там ещё сказал?)"
+    ],
+    [
+      "(My intuition tells me I'm in danger)",
+      "(Интуиция подсказывает, что мне грозит опасность.)"
+    ],
+    [
+      "(Oh creator, if you're listening, please don't let me die like a popsicle.)",
+      "(О Создатель, если ты меня слышишь, пожалуйста, не дай мне умереть сосулькой.)"
+    ],
+    [
+      "(Oh my god! Isn't that Father's body? Or half of it, at least?)",
+      "(Боже мой! Да это же тело отца! Ну, или хотя бы его половина...)"
+    ],
+    [
+      "(Oh, now we're talking—looks fancy. Must be one of those high-end, rare chests.)",
+      "(О, вот это уже другое дело! Выглядит богато. Наверняка один из тех редких сундуков высшего класса.)"
+    ],
+    [
+      "(Perhaps it's time to hit the books—never hurts to be a bit wiser, right?)",
+      "(Пожалуй, пора засесть за книги. Немного поумнеть ещё никому не вредило, верно?)"
+    ],
+    [
+      "(Relax, I'll arrive on time, haste is the enemy of perfection)",
+      "(Спокойно, я успею вовремя. Спешка — враг совершенства.)"
+    ],
+    [
+      "(Seems to be a murder note, is it for me? That assassin was hired to kill me ...)",
+      "(Похоже на записку об убийстве. Она обо мне? Того ассасина наняли, чтобы прикончить меня...)"
+    ],
+    [
+      "(Should I dive in head-first or take a more feet-first approach?)",
+      "(Нырнуть головой вперёд или сначала сунуть ноги?)"
+    ],
+    [
+      "(Thank you, Creator, whoever you might be out there.)",
+      "(Спасибо тебе, Создатель, кто бы ты ни был.)"
+    ],
+    [
+      "(That scent... something burning?)",
+      "(Этот запах... Что-то горит?)"
+    ],
+    [
+      "(That's rather suspicious…)",
+      "(Это весьма подозрительно...)"
+    ],
+    [
+      "(The final resting place was recently disturbed. The culprit is likely nearby.)",
+      "(Покой усопшего недавно потревожили. Виновник, скорее всего, где-то поблизости.)"
+    ],
+    [
+      "(The line's empty, is that a bad sign?)",
+      "(Очередь пустая. Это плохой знак?)"
+    ],
+    [
+      "(There goes 100 grams of protein, so sad!)",
+      "(Вот и пропали 100 граммов белка. Какая жалость!)"
+    ],
+    [
+      "(This book looks dangerous, I better not touch it.)",
+      "(Эта книга выглядит опасной. Лучше её не трогать.)"
+    ],
+    [
+      "(This coffin appears to bear the cursed mark of the toothless Serpent)",
+      "(Похоже, на этом гробу стоит проклятая метка беззубого Змея.)"
+    ],
+    [
+      "(This face looks familiar…)",
+      "(Это лицо кажется знакомым...)"
+    ],
+    [
+      "(This feeling, it's a pressure I've felt before).",
+      "(Это чувство... Такое давление я уже ощущал.)"
+    ],
+    [
+      "(This sign points the way to the Festival Arena, maybe if I change the direction to the other side, people will get lost).",
+      "(Этот указатель ведёт к арене фестиваля. Может, если развернуть его в другую сторону, люди заблудятся.)"
+    ],
+    [
+      "(Time to get in through the window, there's even a small bridge laid out.)",
+      "(Пора проникнуть внутрь через окно. Тут даже мостик предусмотрительно устроили.)"
+    ],
+    [
+      "(Violence is my trade...And business is booming.)",
+      "(Насилие — моя профессия... И дела идут в гору.)"
+    ],
+    [
+      "(WTF?? is he trying to tell me where the totems are? Alright then)",
+      "(ЧТО ЗА?! Он пытается показать мне, где находятся тотемы? Ну ладно.)"
+    ],
+    [
+      "(Was I a baby rock in a past life?)",
+      "(Неужели в прошлой жизни я был камешком-младенцем?)"
+    ],
+    [
+      "(We are all God's children)",
+      "(Мы все дети Божьи.)"
+    ],
+    [
+      "(What just happened? I feel...lucky!)",
+      "(Что это сейчас было? Я чувствую... что мне повезло!)"
+    ],
+    [
+      "(What now? The mud is too soft and the sign has toppled over..)",
+      "(И что теперь? Грязь слишком мягкая, и указатель повалился...)"
+    ],
+    [
+      "(What the heck…)",
+      "(Какого чёрта...)"
+    ],
+    [
+      "(What's that smell of death? I know that smell...)",
+      "(Что это за запах смерти? Я знаю этот запах...)"
     ]
   ]
 }
