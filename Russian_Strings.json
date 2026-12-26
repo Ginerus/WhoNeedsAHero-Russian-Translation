@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 3681,
+  "translated_entries": 3731,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -14728,6 +14728,206 @@
     [
       "Recover the stolen crown",
       "Вернуть украденную корону"
+    ],
+    [
+      "Recruit him!",
+      "Завербуй его!"
+    ],
+    [
+      "Recruit the pirate Zoro",
+      "Завербовать пирата Зоро"
+    ],
+    [
+      "Red",
+      "Красный"
+    ],
+    [
+      "Red Dragon",
+      "Красный дракон"
+    ],
+    [
+      "Refrigerator",
+      "Холодильник"
+    ],
+    [
+      "Regrettably, you are constrained by a limiting belief and can only advance. You shut your eyes and embrace your destiny; by chance, merely a few bricks topple onto your head.",
+      "К сожалению, тебя сковывает ограничивающее убеждение, и ты можешь лишь двигаться вперёд. Ты закрываешь глаза и принимаешь свою судьбу. По счастливой случайности тебе на голову падает всего несколько кирпичей."
+    ],
+    [
+      "Regular Sword",
+      "Обычный меч"
+    ],
+    [
+      "Relax! Your gold's in the safest hands.",
+      "Расслабься! Твоё золото в самых надёжных руках."
+    ],
+    [
+      "Release",
+      "Освободить"
+    ],
+    [
+      "Release at level 120",
+      "Освободить на 120-м уровне"
+    ],
+    [
+      "Release her",
+      "Отпусти её"
+    ],
+    [
+      "Relic",
+      "Реликвия"
+    ],
+    [
+      "Remember my \"no turning back\" speech? But hey, here's some money. Go treat yourself. Who knows? It might inspire some wisdom.",
+      "Помнишь мою речь о том, что пути назад нет? Но ладно, вот немного денег. Побалуй себя. Кто знает, может, это натолкнёт тебя на мудрую мысль."
+    ],
+    [
+      "Remove ADS",
+      "Убрать рекламу"
+    ],
+    [
+      "Remove ADS and help the developer to buy cat food. (Video Reward still works.)",
+      "Убери рекламу и помоги разработчику купить корм для кота. (Награда за просмотр видео по-прежнему работает.)"
+    ],
+    [
+      "Reply to this dialogue humorously, as if watching someone live-stream a medieval RPG, max 10 words.",
+      "Ответь на этот диалог с юмором, словно смотришь прямую трансляцию средневековой RPG. Не более 10 слов."
+    ],
+    [
+      "Rescue",
+      "Спасти"
+    ],
+    [
+      "Rescue the prince turned into a frog",
+      "Спасти принца, превращённого в лягушку"
+    ],
+    [
+      "Rest",
+      "Отдыхать"
+    ],
+    [
+      "Rest assured, I am not behind the attacks that have been taking place in the city.",
+      "Можешь не сомневаться: я не имею отношения к нападениям, происходящим в городе."
+    ],
+    [
+      "Rest in peace!",
+      "Покойся с миром!"
+    ],
+    [
+      "Rest in peace, Juliet",
+      "Покойся с миром, Джульетта."
+    ],
+    [
+      "Rest is for the living.",
+      "Отдыхать могут только живые."
+    ],
+    [
+      "Restart",
+      "Перезапустить"
+    ],
+    [
+      "Resurrected Priest",
+      "Воскрешённый священник"
+    ],
+    [
+      "Retirement hasn’t dulled my skills; I can still pack a punch. Grab this Amulet and beat it.",
+      "Пенсия не лишила меня сноровки — я всё ещё могу крепко врезать. Забирай этот амулет и проваливай."
+    ],
+    [
+      "Reunited Stone Family",
+      "Воссоединившееся семейство Камней"
+    ],
+    [
+      "Rich Noble",
+      "Богатый дворянин"
+    ],
+    [
+      "Ride",
+      "Ехать верхом"
+    ],
+    [
+      "Riding",
+      "Верховая езда"
+    ],
+    [
+      "Riding high on your newfound power trip, you crown yourself the ultimate God. However, to make it official, you need to conquer the 10 universes and become their conqueror. Off you go on what's supposedly your final hoorah! But let's be real – there's always room for one more adventure, especially when you've got universe-building in your back pocket.",
+      "Окрылённый обретённой силой, ты провозглашаешь себя Верховным богом. Но чтобы это стало официальным, тебе нужно покорить десять вселенных и стать их властелином. И вот ты отправляешься в своё якобы последнее приключение! Но будем честны: для ещё одного приключения всегда найдётся место, особенно если ты умеешь создавать вселенные."
+    ],
+    [
+      "Right",
+      "Право"
+    ],
+    [
+      "Right, you had that rotten mermaid milk, so a drop of your blood will do the trick.",
+      "Верно, ты выпил то испорченное молоко русалки, так что достаточно будет капли твоей крови."
+    ],
+    [
+      "Ripped Carpet",
+      "Порванный ковёр"
+    ],
+    [
+      "Ripped Orc and Drunken Man's Wife",
+      "Накачанный орк и жена пьяницы"
+    ],
+    [
+      "Ripped but still very comfortable.",
+      "Порванный, но всё ещё очень удобный."
+    ],
+    [
+      "RoFLmao",
+      "РОФЛМАО"
+    ],
+    [
+      "RoWOW",
+      "РОВОУ"
+    ],
+    [
+      "Roflmao",
+      "Рофлмао"
+    ],
+    [
+      "Roland Paul Junior",
+      "Роланд Пол-младший"
+    ],
+    [
+      "Room's right up there, but first, how 'bout we talk business?",
+      "Комната прямо наверху, но сначала, может, обсудим одно дело?"
+    ],
+    [
+      "Rotting corpse",
+      "Разлагающийся труп"
+    ],
+    [
+      "Round Bathtub",
+      "Круглая ванна"
+    ],
+    [
+      "Round Mirror",
+      "Круглое зеркало"
+    ],
+    [
+      "Royal Bed of the King",
+      "Королевская кровать"
+    ],
+    [
+      "Royal Knight",
+      "Королевский рыцарь"
+    ],
+    [
+      "Rub",
+      "Потереть"
+    ],
+    [
+      "Rubies",
+      "Рубины"
+    ],
+    [
+      "Rumor has it, there's an off-limits fruit in troll territory that can heal all ailments.",
+      "Ходят слухи, что на территории троллей растёт запретный плод, способный исцелить от любых недугов."
+    ],
+    [
+      "Run",
+      "Бежать"
     ]
   ]
 }
