@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 4798,
+  "translated_entries": 4848,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -19196,6 +19196,206 @@
     [
       "Why not? I even brought my new soap, only used it once.",
       "Почему бы и нет? Я даже принёс своё новое мыло, которым пользовался всего один раз."
+    ],
+    [
+      "Why not? I need to keep myself busy to keep the anxiety attacks at bay.",
+      "Почему бы и нет? Мне нужно чем-то себя занять, чтобы не допустить приступов тревоги."
+    ],
+    [
+      "Why not? I'll take you to the sky!",
+      "Почему бы и нет? Я отнесу тебя в небеса!"
+    ],
+    [
+      "Why not? I'm an angel, I won't hurt you",
+      "Почему бы и нет? Я ангел, я не причиню тебе вреда."
+    ],
+    [
+      "Why not? It's the kingdom of heaven.",
+      "Почему бы и нет? Это же Царство Небесное."
+    ],
+    [
+      "Why not? The people believe that you're the hero who will save the kingdom.",
+      "Почему бы и нет? Народ верит, что ты герой, который спасёт королевство."
+    ],
+    [
+      "Why not? We are at the top of the food chain!",
+      "Почему бы и нет? Мы на вершине пищевой цепи!"
+    ],
+    [
+      "Why not? You broke my heart...I shall return to the bottom of the sea, goodbye.",
+      "Почему бы и нет? Ты разбил мне сердце... Я вернусь на морское дно. Прощай."
+    ],
+    [
+      "Why settle for one when I can have both?",
+      "Зачем выбирать что-то одно, если можно получить и то и другое?"
+    ],
+    [
+      "Why the heck not? Gotta stay occupied, I've been freaking out lately.",
+      "А почему бы и нет? Нужно чем-то себя занять, в последнее время я совсем на нервах."
+    ],
+    [
+      "Why the heck not? It's honest work…",
+      "А почему бы и нет? Работа честная..."
+    ],
+    [
+      "Why'd you let it go? You're off our anniversary guest list...",
+      "Зачем ты его отпустил? Тебя вычёркивают из списка гостей на нашу годовщину..."
+    ],
+    [
+      "Why're you wanderin' the streets after dark? It's sketchy out here.",
+      "Почему ты бродишь по улицам после наступления темноты? Здесь опасно."
+    ],
+    [
+      "Why?",
+      "Почему?"
+    ],
+    [
+      "Why? After everything we've been through together.",
+      "Почему? После всего, что мы вместе пережили."
+    ],
+    [
+      "Why? Why am I here? It must be some misunderstood between god and devil, right? I’M A PRIEST!",
+      "Почему? Почему я здесь? Должно быть, Бог и дьявол что-то перепутали, верно? Я ЖЕ СВЯЩЕННИК!"
+    ],
+    [
+      "Will I ever catch a mermaid?",
+      "Смогу ли я когда-нибудь поймать русалку?"
+    ],
+    [
+      "Will I go to Heaven?",
+      "Попаду ли я в Рай?"
+    ],
+    [
+      "Will these burns on my body ever go away?",
+      "Исчезнут ли когда-нибудь ожоги на моём теле?"
+    ],
+    [
+      "Will you marry me?",
+      "Ты выйдешь за меня замуж?"
+    ],
+    [
+      "Win an archery tournament.",
+      "Победить в турнире по стрельбе из лука."
+    ],
+    [
+      "Win an arm wrestling match",
+      "Победить в соревновании по армрестлингу"
+    ],
+    [
+      "Win the Demon King's cooking contest",
+      "Победить в кулинарном конкурсе Короля демонов"
+    ],
+    [
+      "Wind Breeze",
+      "Лёгкий ветерок"
+    ],
+    [
+      "Wine Bowl",
+      "Чаша для вина"
+    ],
+    [
+      "Wine Box",
+      "Коробка вина"
+    ],
+    [
+      "Wine made with feet! A delicacy!",
+      "Вино, приготовленное ногами! Настоящий деликатес!"
+    ],
+    [
+      "Wise Elder",
+      "Мудрый старейшина"
+    ],
+    [
+      "Wise choice, adventurer. See you.",
+      "Мудрый выбор, искатель приключений. До встречи."
+    ],
+    [
+      "Wise choice.",
+      "Мудрый выбор."
+    ],
+    [
+      "Wise choice. Even though you're a weakling, you're still the best candidate to be the Ultimate Hero.",
+      "Мудрый выбор. Хоть ты и слабак, всё равно ты лучший кандидат на звание Верховного героя."
+    ],
+    [
+      "Wise choice. Now keep walking and don't look up.",
+      "Мудрое решение. А теперь продолжай идти и не поднимай голову."
+    ],
+    [
+      "Wise decision, Mister Natan is unbeatable after all!",
+      "Мудрое решение. Мистер Натан ведь непобедим!"
+    ],
+    [
+      "Wise decision, the invincible Mister Satan has never been defeated!",
+      "Мудрое решение. Непобедимый Мистер Сатана ещё ни разу не проигрывал!"
+    ],
+    [
+      "Wishing Well",
+      "Колодец желаний"
+    ],
+    [
+      "Wishing to live out my days alongside you. Am I asking for too much?",
+      "Я хочу провести остаток жизни рядом с тобой. Неужели я прошу слишком многого?"
+    ],
+    [
+      "With God's grace! I absolve you of all your sins!",
+      "Божьей милостью! Я отпускаю тебе все грехи!"
+    ],
+    [
+      "With humans being this small, seeing is a difficult task. Thought you had a piece of dragon scale.",
+      "Люди такие маленькие, что разглядеть их непросто. Я думал, у тебя есть кусочек драконьей чешуи."
+    ],
+    [
+      "With me",
+      "Со мной"
+    ],
+    [
+      "With my elven ears I can hear up to 500m away, would you like to know what they are saying about you?",
+      "Мои эльфийские уши позволяют слышать на расстоянии до 500 метров. Хочешь узнать, что они говорят о тебе?"
+    ],
+    [
+      "With the New Order, quitting is against the law.",
+      "При Новом ордене увольняться запрещено законом."
+    ],
+    [
+      "With the blessing of Satan! I absolve you of all your sins!",
+      "Благословением Сатаны! Я отпускаю тебе все грехи!"
+    ],
+    [
+      "With the death of the two Gods, the other Gods decided to hold a meeting to decide the future of Earth.",
+      "После смерти двух богов остальные решили собраться, чтобы определить будущее Земли."
+    ],
+    [
+      "With this amulet, you can take on the Gods, shattering their Red Barrier that renders them immortal.",
+      "С этим амулетом ты сможешь сразиться с богами и разрушить их Красный барьер, делающий их бессмертными."
+    ],
+    [
+      "Without even going for an anesthesia, you implant a third eye in your forehead. Now you can see a Failure Card in your card choices.",
+      "Даже не используя анестезию, ты вживляешь третий глаз себе в лоб. Теперь среди доступных карт ты можешь увидеть Карту неудачи."
+    ],
+    [
+      "Wo-would you like to driink one with me? Toooday..ic!... I'm paying!",
+      "Н-не хочешь выпить со мной? Сего-о-одня... ик!... Я угощаю!"
+    ],
+    [
+      "Won with {0} attack!",
+      "Победа с атакой {0}!"
+    ],
+    [
+      "Wonder if I'll catch something rare here?",
+      "Интересно, удастся ли мне поймать здесь что-нибудь редкое?"
+    ],
+    [
+      "Wonder what's inside?",
+      "Интересно, что внутри?"
+    ],
+    [
+      "Wondering if I should just bite the bullet and suck everything out. Maybe",
+      "Думаю, не стоит ли просто решиться и высосать всё до последней капли. Может быть..."
+    ],
+    [
+      "Wood stove",
+      "Дровяная печь"
     ]
   ]
 }
