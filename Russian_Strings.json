@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 5098,
+  "translated_entries": 5148,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -20396,6 +20396,206 @@
     [
       "You try to take the boar's hammer, but it just stares back. The hammer is much heavier than you thought, not budging an inch. Cut to: you making a mess of yourself, and the boar's now gotta pay someone to deal with your debacle. Time for a walk of shame.",
       "Ты пытаешься взять молот кабана, но тот лишь смотрит на тебя. Молот оказывается гораздо тяжелее, чем ты думал, и даже не сдвигается с места. В итоге ты устраиваешь настоящий бардак, а кабану теперь приходится платить кому-то за устранение последствий твоего фиаско. Пора уходить с позором."
+    ],
+    [
+      "You try to use the little magic knowledge that you have, the only thing you can decrypt is: \"go fuck yourself.\" This is probably the wrong translation.",
+      "Ты пытаешься применить свои скромные познания в магии, но единственное, что тебе удаётся расшифровать, — «иди на хрен». Похоже, перевод неверный."
+    ],
+    [
+      "You try to use the little magic knowledge that you have, the only thing you can decrypt is: “go fuck yourself.” This is probably the wrong translation.",
+      "Ты пытаешься применить свои скромные познания в магии, но единственное, что тебе удаётся расшифровать, — «иди на хрен». Похоже, перевод неверный."
+    ],
+    [
+      "You tryna bribe me? Good thing my dignity's long gone...",
+      "Ты пытаешься меня подкупить? Хорошо, что достоинства у меня уже давно нет..."
+    ],
+    [
+      "You want to know where I found her?",
+      "Хочешь узнать, где я её нашёл?"
+    ],
+    [
+      "You what?",
+      "Что ты сказал?"
+    ],
+    [
+      "You will be able to fight monsters to entertain people and in return get a lot of coins and fame back. What do you say?",
+      "Ты сможешь сражаться с монстрами на потеху публике и получать за это много монет и славы. Что скажешь?"
+    ],
+    [
+      "You will have your revenge, don't worry!",
+      "Ты отомстишь, не волнуйся!"
+    ],
+    [
+      "You will never get a better offer...",
+      "Лучшего предложения тебе не видать..."
+    ],
+    [
+      "You will not believe it, while I was hunting a silver boar a 32-headed dragon attacked me and stole all my traps.",
+      "Не поверишь: пока я охотился на серебряного кабана, на меня напал 32-головый дракон и украл все мои ловушки."
+    ],
+    [
+      "You will not regret it...",
+      "Ты не пожалеешь..."
+    ],
+    [
+      "You won't believe it, I just saw a golden flying mammoth, flying over the mountains.",
+      "Не поверишь, я только что видел золотого летающего мамонта, парящего над горами."
+    ],
+    [
+      "You won't believe it, but I just sold a magic scroll to a talking Vase.",
+      "Не поверишь, но я только что продал магический свиток говорящей вазе."
+    ],
+    [
+      "You won't believe it, but that buff orc who stole my ex-wife is still alive, and now he's going for the princess's hand too.",
+      "Не поверишь, но тот качок-орк, который увёл мою бывшую жену, всё ещё жив. И теперь он ещё и добивается руки принцессы."
+    ],
+    [
+      "You won't know",
+      "Ты не узнаешь"
+    ],
+    [
+      "You won't regret it!",
+      "Ты не пожалеешь!"
+    ],
+    [
+      "You won? You're the right one for me, no doubt. (My revenge won't take long now…)",
+      "Ты победил? Не сомневаюсь, ты именно тот, кто мне нужен. (Моя месть уже близко...)"
+    ],
+    [
+      "You wouldn’t happen to be another thrill-seeker aiming to tread where the Serpent slithers, would you?",
+      "Ты случайно не ещё один искатель острых ощущений, мечтающий пройти там, где ползает Змей?"
+    ],
+    [
+      "You! You are tasked with executing the prisoner ahead. The queen is calling me and I need to go.",
+      "Ты! Тебе поручено казнить заключённого впереди. Меня зовёт королева, и мне нужно идти."
+    ],
+    [
+      "You'd be worth a fortune!",
+      "Ты стоил бы целое состояние!"
+    ],
+    [
+      "You'll live, for now",
+      "Пока поживёшь."
+    ],
+    [
+      "You'll need a sky bison on your team. When they're all grown up, they've got this sixth sense for heavenly gateways.",
+      "Тебе понадобится небесный бизон в команде. Когда они вырастают, у них появляется особое чутьё на небесные врата."
+    ],
+    [
+      "You'll regret it!",
+      "Ты пожалеешь об этом!"
+    ],
+    [
+      "You're a lifesaver—thanks a bunch!",
+      "Ты меня спас — огромное спасибо!"
+    ],
+    [
+      "You're a smart guy, it's nice to have you as a friend.",
+      "Ты умный парень, приятно иметь такого друга."
+    ],
+    [
+      "You're about to be in for a surprise",
+      "Тебя ждёт сюрприз."
+    ],
+    [
+      "You're after the queen? She's heading back to the city; pick up the pace and you could meet her.",
+      "Ты ищешь королеву? Она возвращается в город. Прибавь шагу — возможно, успеешь её перехватить."
+    ],
+    [
+      "You're already broke... Let me help you...",
+      "Ты и так на мели... Позволь мне помочь..."
+    ],
+    [
+      "You're already savvy with tight spots and holes. With a strand of hair, you pick the lock and free the elf. Now, the elves owe you one.",
+      "Ты уже знаешь толк в узких местах и отверстиях. С помощью волоска ты вскрываешь замок и освобождаешь эльфа. Теперь эльфы у тебя в долгу."
+    ],
+    [
+      "You're an illusion",
+      "Ты — иллюзия"
+    ],
+    [
+      "You're asking me? After all, you were the one who decided to let me live.",
+      "Ты спрашиваешь меня? Ведь именно ты решил оставить меня в живых."
+    ],
+    [
+      "You're asking me? Remember, you're the reason I'm still here.",
+      "Ты спрашиваешь меня? Не забывай, что я всё ещё здесь только благодаря тебе."
+    ],
+    [
+      "You're bleeding and hallucinating, forced to drink your own blood to avoid passing out. -5 HEALTH per day.",
+      "Ты истекаешь кровью и бредишь, вынужден пить собственную кровь, чтобы не потерять сознание. -5 к ЗДОРОВЬЮ в день."
+    ],
+    [
+      "You're fibbing, I got a sixth sense for grown-up lies.",
+      "Ты врёшь. У меня шестое чувство на взрослую ложь."
+    ],
+    [
+      "You're going to participate in the tournament of heroes, aren't you?",
+      "Ты ведь собираешься участвовать в Турнире героев, верно?"
+    ],
+    [
+      "You're heartless, man...",
+      "Да у тебя совсем нет сердца, приятель..."
+    ],
+    [
+      "You're here for my head too?",
+      "Ты тоже пришёл за моей головой?"
+    ],
+    [
+      "You're just as bonkers as the rest of 'em, you creep!",
+      "Ты такой же чокнутый, как и все остальные, урод!"
+    ],
+    [
+      "You're lying, they don't exist.",
+      "Ты лжёшь, их не существует."
+    ],
+    [
+      "You're married",
+      "Ты женат"
+    ],
+    [
+      "You're not afraid to die? Alright then, 500 coins will do.",
+      "Не боишься умереть? Ладно, тогда хватит 500 монет."
+    ],
+    [
+      "You're not going to tell me you're after the location of the Ancient Scroll, too?",
+      "Только не говори, что ты тоже ищешь местонахождение Древнего свитка?"
+    ],
+    [
+      "You're not hungry?",
+      "Ты не голоден?"
+    ],
+    [
+      "You're not in a hurry?",
+      "Ты никуда не спешишь?"
+    ],
+    [
+      "You're not pinning this on me again, right?",
+      "Ты ведь не собираешься снова свалить всё на меня, правда?"
+    ],
+    [
+      "You're not the one to blame; you're actually a hero in my eyes.",
+      "Ты не виноват. В моих глазах ты настоящий герой."
+    ],
+    [
+      "You're not very smart, are you? Perhaps you should read some books.",
+      "Ты не слишком умён, да? Может, тебе стоит почитать книги."
+    ],
+    [
+      "You're probably wonderin' why I'm wearin' just a nightgown, huh?",
+      "Наверное, тебе интересно, почему на мне только ночная рубашка, а?"
+    ],
+    [
+      "You're quite the brainiac! Down to the final question. What about...7x5x2x0?",
+      "Да ты настоящий гений! Остался последний вопрос. А сколько будет... 7 × 5 × 2 × 0?"
+    ],
+    [
+      "You're right, I ain't into gossip either.",
+      "Ты прав, я тоже не люблю сплетни."
+    ],
+    [
+      "You're right, we shouldn't be playing with black magic.",
+      "Ты прав, нам не стоит играть с чёрной магией."
     ]
   ]
 }
