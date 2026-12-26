@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 4557,
+  "translated_entries": 4601,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -18232,6 +18232,182 @@
     [
       "Watch a video and help out my Creator. If not, you're toast, and it's back to square one.",
       "Посмотри видео и помоги моему Создателю. Иначе тебе конец, и всё придётся начинать сначала."
+    ],
+    [
+      "Watch a video and help the Dev who created me.. Otherwise, it's game over and you're going to have to start a new game.",
+      "Посмотри видео и помоги разработчику, который меня создал... Иначе игра окончена, и тебе придётся начать заново."
+    ],
+    [
+      "Watch a video to activate your Dwarf's supreme instinct. It will have maximum attack speed for 2 minutes.",
+      "Посмотри видео, чтобы пробудить высший инстинкт своего гнома. В течение 2 минут у него будет максимальная скорость атаки."
+    ],
+    [
+      "Watch it, his minions are lurkin', keep your voice down.",
+      "Осторожно, его приспешники прячутся поблизости. Говори потише."
+    ],
+    [
+      "Watch out, he's dangerous",
+      "Осторожно, он опасен."
+    ],
+    [
+      "Watch out, she's probably not what she seems",
+      "Осторожно, она, вероятно, не та, за кого себя выдаёт."
+    ],
+    [
+      "Watch out, though. Crafty rats have a thing for nibbling the left ball ever so gently.",
+      "Но будь осторожен. Хитрые крысы обожают нежно покусывать левое яйцо."
+    ],
+    [
+      "Watch out; word is he's sharp with a blade!",
+      "Берегись: говорят, он отлично владеет клинком!"
+    ],
+    [
+      "Water",
+      "Вода"
+    ],
+    [
+      "Wavy",
+      "Волнистый"
+    ],
+    [
+      "We are retrieving your progress, please wait... Once everything is correct, the game will close automatically and you will be able to open it again shortly.",
+      "Мы восстанавливаем твой прогресс, пожалуйста, подожди... Когда всё будет готово, игра автоматически закроется, и вскоре ты сможешь открыть её снова."
+    ],
+    [
+      "We burned 'em in the hellfire…",
+      "Мы сожгли их в адском пламени..."
+    ],
+    [
+      "We can go and watch the fights then. I'm finishing up a boat, give me one more day and some gold coins it will be ready.",
+      "Тогда можем пойти посмотреть бои. Я заканчиваю строить лодку. Дай мне ещё один день и немного золотых монет — и она будет готова."
+    ],
+    [
+      "We can just write it on your back.",
+      "Мы можем просто написать это у тебя на спине."
+    ],
+    [
+      "We care about your privacy and the security of your data.\n\n\nWe collect demographic data to provide you with a better experience and determine ads that are relevant to you.\n\n\nCan we continue to collect this information?",
+      "Мы заботимся о вашей конфиденциальности и безопасности ваших данных.\n\n\nМы собираем демографические данные, чтобы сделать ваше взаимодействие с игрой удобнее и показывать вам релевантную рекламу.\n\n\nМожем ли мы продолжить сбор этой информации?"
+    ],
+    [
+      "We could watch together if you want. Mom's gonna step in and wipe everyone off the map!",
+      "Если хочешь, можем посмотреть вместе. Мамочка вмешается и сотрёт всех с лица земли!"
+    ],
+    [
+      "We don't like to see, we like to feel. (Feel it coming in!)",
+      "Мы любим не смотреть, а ощущать. (Чувствуешь, как оно приближается!)"
+    ],
+    [
+      "We done it! And it's all thanks to your help! Can't hog the whole paycheck—let's split it.",
+      "Мы справились! И всё благодаря твоей помощи! Нельзя же забирать всю зарплату себе — давай поделим."
+    ],
+    [
+      "We finally found Jimmy! We were walking and then suddenly he fell out of the sky, right in front of us. It's a miracle!",
+      "Мы наконец нашли Джимми! Мы шли по дороге, и вдруг он упал прямо перед нами с неба. Это чудо!"
+    ],
+    [
+      "We have a situation over here... The Juggermon hero killed all the other heroes and now there's only both of you left...",
+      "У нас тут проблема... Герой Джаггермон убил всех остальных героев, и теперь остались только вы двое..."
+    ],
+    [
+      "We know you've got it; we've been tailing you!",
+      "Мы знаем, что это у тебя. Мы следили за тобой!"
+    ],
+    [
+      "We like mom better.",
+      "Нам больше нравится мамочка."
+    ],
+    [
+      "We like to think of it as a special meet-up, you know? We don't want to raise suspicions.",
+      "Мы предпочитаем называть это особой встречей, понимаешь? Не хотим вызывать подозрений."
+    ],
+    [
+      "We need a blindfold.",
+      "Нам нужна повязка на глаза."
+    ],
+    [
+      "We need a new Church! Please help us with money and people to work! I'm dying, God will only save me if we have a bigger church full of gold!",
+      "Нам нужна новая церковь! Пожалуйста, помоги деньгами и рабочими! Я умираю, и Бог спасёт меня, только если у нас будет церковь побольше, полная золота!"
+    ],
+    [
+      "We need to crack it open before she decides to change the password! Got any clues?",
+      "Нужно вскрыть его, пока она не решила сменить пароль! Есть какие-нибудь подсказки?"
+    ],
+    [
+      "We need to find her RIGHT NOW !! The portal is almost open! HOLY JESUS!!! I'm counting on you!",
+      "Нам нужно найти её ПРЯМО СЕЙЧАС!! Портал почти открыт! ГОСПОДИ ИИСУСЕ!!! Я на тебя рассчитываю!"
+    ],
+    [
+      "We need to find her! A new order has risen in the kingdom, and all elves are being captured and tortured.",
+      "Нам нужно найти её! В королевстве возник новый орден, и всех эльфов хватают и пытают."
+    ],
+    [
+      "We need to find our big sister, we haven't seen her in a while. Looks like she even married an adventurer.",
+      "Нам нужно найти нашу старшую сестру, мы давно её не видели. Похоже, она даже вышла замуж за искателя приключений."
+    ],
+    [
+      "We need to sign you up first…",
+      "Для начала нам нужно тебя зарегистрировать..."
+    ],
+    [
+      "We need to stop them before this festival turns into a bloodbath. Quickly, we have no time to lose.",
+      "Нужно остановить их, пока фестиваль не превратился в кровавую бойню. Скорее, нельзя терять ни минуты."
+    ],
+    [
+      "We prefer to call it a \"Cult\" to keep it low-key. At the back of the church, there's a door leading to a room beneath the Castle.",
+      "Мы предпочитаем называть это «культом», чтобы не привлекать внимания. В задней части церкви есть дверь, ведущая в помещение под замком."
+    ],
+    [
+      "We should drink together sometime! What do you think?",
+      "Нам как-нибудь стоит выпить вместе! Что скажешь?"
+    ],
+    [
+      "We should go sailing together sometime, what you say? We just need to build a boat. What do you say?",
+      "Нам как-нибудь стоит вместе отправиться в плавание. Как тебе идея? Осталось только построить лодку. Ну что скажешь?"
+    ],
+    [
+      "We stronger. You weak.",
+      "Мы сильные. Ты слабый."
+    ],
+    [
+      "We tried to load an ad, but your device has low available RAM for that. Try restarting the game and closing as many apps as possible.",
+      "Мы попытались загрузить рекламу, но на устройстве недостаточно свободной оперативной памяти. Попробуй перезапустить игру и закрыть как можно больше приложений."
+    ],
+    [
+      "We were having a party in the underworld when an angel broke in and ruined everything! Come with me, we need help!",
+      "Мы устроили вечеринку в Подземном мире, когда ворвался ангел и всё испортил! Пойдём со мной, нам нужна помощь!"
+    ],
+    [
+      "We will need to buy some equipment for them, but nothing too expensive.",
+      "Нам придётся купить для них кое-какое снаряжение, но ничего слишком дорогого."
+    ],
+    [
+      "We'll decide as you wish.",
+      "Решим так, как ты пожелаешь."
+    ],
+    [
+      "We're all going to die! ",
+      "Мы все умрём! "
+    ],
+    [
+      "We're all going, it's going to be so much fun. Luckily, there was a sign on the way showing the right direction.",
+      "Мы все идём, будет так весело! К счастью, по дороге стоял указатель, показывающий верное направление."
+    ],
+    [
+      "We're already working on the final act (Act 3) and I'll do my best to update the game ASAP.",
+      "Мы уже работаем над финальным актом (Акт 3) и сделаем всё возможное, чтобы выпустить обновление как можно скорее."
+    ],
+    [
+      "We're also after the scroll, and our goal aligns with yours—to take down all the Gods.",
+      "Мы тоже охотимся за свитком, и наша цель совпадает с твоей — уничтожить всех богов."
+    ],
+    [
+      "We're leaving now. See you.",
+      "Мы уходим. До встречи."
+    ],
+    [
+      "We're not wearing panties...",
+      "На нас нет трусиков..."
     ]
   ]
 }
