@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 3252,
+  "translated_entries": 3302,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -13012,6 +13012,206 @@
     [
       "No way, he's offing the piglet squad!",
       "Да ладно, он прикончил целую стаю поросят!"
+    ],
+    [
+      "No worries",
+      "Не волнуйся"
+    ],
+    [
+      "No worries though. It appears the turtle trailing you succeeded in his defeat.",
+      "Но не переживай. Похоже, черепаха, которая шла за тобой, всё-таки потерпела поражение."
+    ],
+    [
+      "No worries, I always knew it was bound to happen.",
+      "Не волнуйся, я всегда знал, что так и случится."
+    ],
+    [
+      "No worries, I'm not the chatty type. Your secrets are safe with me.",
+      "Не волнуйся, я не болтун. Твои секреты в безопасности."
+    ],
+    [
+      "No worries, we got each other's back now, and we'll figure it out. Oh, and I'm Saori, by the way.",
+      "Не волнуйся, теперь мы прикрываем друг друга и обязательно что-нибудь придумаем. Кстати, меня зовут Саори."
+    ],
+    [
+      "No worries; the black market's under my influence. I'll let you know once I have it.",
+      "Не волнуйся, чёрный рынок у меня под контролем. Я сообщу тебе, как только достану это."
+    ],
+    [
+      "No. The Kingdom of God is already within you.",
+      "Нет. Царство Божие уже внутри тебя."
+    ],
+    [
+      "No? (Did he figure out our perfect disguise?)",
+      "Нет? (Неужели он раскусил нашу идеальную маскировку?)"
+    ],
+    [
+      "No? But I'm feeling a chill here.",
+      "Нет? Но мне здесь что-то холодно."
+    ],
+    [
+      "Noah, the faithful companion.",
+      "Ноа, верный спутник."
+    ],
+    [
+      "Noble wooden floor to divide the rooms in your house.",
+      "Благородный деревянный пол для разделения комнат в твоём доме."
+    ],
+    [
+      "Nobody believes me!",
+      "Мне никто не верит!"
+    ],
+    [
+      "Nobody knows how to answer that question, but maybe you do. Was my father a human or a horse?",
+      "Никто не знает ответа на этот вопрос, но, может быть, ты знаешь. Мой отец был человеком или лошадью?"
+    ],
+    [
+      "Noice",
+      "Ништяк"
+    ],
+    [
+      "None",
+      "Ничего"
+    ],
+    [
+      "Nonetheless, it's the only path forward. Best of luck.",
+      "Тем не менее это единственный путь вперёд. Удачи."
+    ],
+    [
+      "North",
+      "Север"
+    ],
+    [
+      "Nose pinched, you approach that mess to brainstorm a master strategy. Looking closely, you brain kicks into overdrive, working out a mathematical formula for a back-flipping leap over the poop, retrieving what was inside with your sword's tip. The math was just kid's stuff: \"Hypotenuse squared, minus the cosine of 30, plus the square root of 92\". Your flip was textbook perfection, a feat so fabulous you instantly knew you would be never be able to replicate it. And jackpot! You found a piece of the Devourer's armor.",
+      "Зажав нос, ты подходишь к этой куче, чтобы придумать гениальный план. Присмотревшись, ты заставляешь мозг работать на полную мощность и выводишь математическую формулу для сальто назад через кучу дерьма, чтобы достать то, что лежит внутри, кончиком меча. Математика — проще простого: «Квадрат гипотенузы минус косинус 30 плюс квадратный корень из 92». Сальто получилось идеальным, настолько невероятным, что ты сразу понял: повторить его никогда не удастся. И джекпот! Ты нашёл часть брони Пожирателя."
+    ],
+    [
+      "Not a bracelet, buddy, it's a key! Cool, right? If you have this key, then the legend must be true!",
+      "Это не браслет, приятель, а ключ! Круто, правда? Если этот ключ у тебя, значит, легенда должна быть правдой!"
+    ],
+    [
+      "Not all heroes wear capes",
+      "Не все герои носят плащи"
+    ],
+    [
+      "Not even a piece of advice?",
+      "Даже совета не дашь?"
+    ],
+    [
+      "Not even the gods will be able to save you now!",
+      "Теперь тебя не спасут даже боги!"
+    ],
+    [
+      "Not everyone is prepared to follow the path of light.",
+      "Не каждый готов следовать по пути света."
+    ],
+    [
+      "Not exactly what I was picturing",
+      "Не совсем то, что я себе представлял."
+    ],
+    [
+      "Not feeling anything",
+      "Ничего не чувствую"
+    ],
+    [
+      "Not for long.",
+      "Ненадолго."
+    ],
+    [
+      "Not going",
+      "Не пойду"
+    ],
+    [
+      "Not gonna lie, I'd skip too. But, reviving fees? A steep 2000 coins. Blame the new management – me!",
+      "Не буду врать, я бы тоже пропустил. Но воскрешение стоит недёшево — целых 2000 монет. Вините новое руководство — то есть меня!"
+    ],
+    [
+      "Not happening",
+      "Этого не будет"
+    ],
+    [
+      "Not like they told me to hush up or anything, just sayin'.",
+      "Не то чтобы мне велели молчать или что-то в этом роде, просто говорю."
+    ],
+    [
+      "Not one to spread tales, but they've sealed off sewer paths. But, I've got the inside scoop on a hidden way in. A coin or two, and it's yours.",
+      "Я не любитель сплетен, но входы в канализацию перекрыли. Зато мне известно об одном тайном проходе. Пара монет — и я расскажу."
+    ],
+    [
+      "Not only does it crush skulls, but it also grinds hopes. Heavy, deadly, and relentless.+2 de Força",
+      "Он не только дробит черепа, но и уничтожает надежды. Тяжёлый, смертоносный и беспощадный. +2 к силе."
+    ],
+    [
+      "Not recommended to light inside a wooden house.",
+      "Не рекомендуется зажигать внутри деревянного дома."
+    ],
+    [
+      "Not the sharpest as well",
+      "Он тоже не самый сообразительный."
+    ],
+    [
+      "Nothing",
+      "Ничего"
+    ],
+    [
+      "Nothing beats a fireplace and a good wine to think about your ex-wife.",
+      "Нет ничего лучше камина и хорошего вина, чтобы поразмышлять о бывшей жене."
+    ],
+    [
+      "Nothing better than a fish bone to clean your teeth.",
+      "Нет ничего лучше рыбьей кости, чтобы почистить зубы."
+    ],
+    [
+      "Nothing like getting naked and taking a dip to rejuvenate the mind and body. <color=green>(+2 LIFE permanently.)</color>",
+      "Нет ничего лучше, чем раздеться и искупаться, чтобы освежить тело и разум. <color=green>(Навсегда: +2 к ЖИЗНИ.)</color>"
+    ],
+    [
+      "Nothing to describe. Just admire this work of art... A round of applause for our dear Helga. <color=green>(+1 FAME per day)</color>",
+      "Тут нечего описывать. Просто полюбуйся этим произведением искусства... Аплодисменты нашей дорогой Хельге. <color=green>(+1 к СЛАВЕ в день)</color>"
+    ],
+    [
+      "Notice the ring in my grasp?",
+      "Заметил кольцо у меня в руке?"
+    ],
+    [
+      "Novice",
+      "Новичок"
+    ],
+    [
+      "Now I can't sleep...",
+      "Теперь я не могу уснуть..."
+    ],
+    [
+      "Now I need to marry a Dwarf to keep our species going.",
+      "Теперь мне нужно жениться на гноме, чтобы наш вид продолжал существовать."
+    ],
+    [
+      "Now do you want an advice for your life? An old friend taught me.",
+      "Хочешь совет на всю жизнь? Меня ему научил старый друг."
+    ],
+    [
+      "Now for the second test question: What is the opposite of death?",
+      "А теперь второй вопрос теста: что является противоположностью смерти?"
+    ],
+    [
+      "Now if you'll excuse me, I'm going to start my drinking session…",
+      "А теперь, если позволишь, я приступлю к своей попойке..."
+    ],
+    [
+      "Now it's true, this time the Orc King is really being controlled. Nobody can stop him. Please you need to help us!",
+      "Теперь всё ясно: на этот раз Королём орков действительно кто-то управляет. Никто не может его остановить. Пожалуйста, помоги нам!"
+    ],
+    [
+      "Now it's your turn to give me some milk!",
+      "Теперь твоя очередь дать мне молока!"
+    ],
+    [
+      "Now more convinced of the chalice's power, you seize the moment to down its contents – a life-like, viscous liquid. As you drink it, the liquid courses through every part of your body, touching even your soul.",
+      "Теперь, ещё сильнее уверовав в силу чаши, ты решаешь выпить её содержимое — густую, похожую на живую жидкость. Когда ты пьёшь её, она разливается по всему телу, проникая даже в душу."
+    ],
+    [
+      "Now smile...",
+      "А теперь улыбнись..."
     ]
   ]
 }
