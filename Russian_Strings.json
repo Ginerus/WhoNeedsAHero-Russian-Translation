@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 4358,
+  "translated_entries": 4408,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -17436,6 +17436,206 @@
     [
       "This one is my kind of person",
       "Вот это человек по мне."
+    ],
+    [
+      "This symbolizes our bond. Catch you around, I'm here whenever you need. Farewell.",
+      "Это символизирует нашу связь. До встречи! Я всегда рядом, если понадоблюсь. Прощай."
+    ],
+    [
+      "This time I'll let it go, I hope it won't happen again.",
+      "На этот раз я тебя отпущу. Надеюсь, это больше не повторится."
+    ],
+    [
+      "This time one of them stole a very rare bracelet that belonged to my great-grandfather.",
+      "На этот раз один из них украл очень редкий браслет, который принадлежал моему прадеду."
+    ],
+    [
+      "This treasure? It's a five-carriage situation. Slow and steady payouts – keeps the gossips quiet.",
+      "Это сокровище? Тут добра на пять повозок. Выплаты будут постепенными и неторопливыми — так сплетники не поднимут шум."
+    ],
+    [
+      "This world's getting crazier and crazier, don't you think?",
+      "Этот мир становится всё безумнее и безумнее, тебе не кажется?"
+    ],
+    [
+      "Thought I bit the dust? Nope, but I'm broke 'cause of you.",
+      "Думал, я сдох? Нет, но из-за тебя я остался без гроша."
+    ],
+    [
+      "Thought I'd have to unleash my final form, but turns out, it was a walk in the park.",
+      "Я думал, придётся раскрыть свою истинную форму, но оказалось, что это проще простого."
+    ],
+    [
+      "Thought about my proposal? There's no time to think, we gotta act!",
+      "Ты подумал над моим предложением? Некогда размышлять, нужно действовать!"
+    ],
+    [
+      "Thought it over and it's best we delay your hiring, no hard feelings, I swear.",
+      "Я всё обдумал и решил, что лучше отложить твой найм. Ничего личного, клянусь."
+    ],
+    [
+      "Through mistakes you will achieve victory.",
+      "Через ошибки ты придёшь к победе."
+    ],
+    [
+      "Throw into the Heights!",
+      "Подбросить высоко!"
+    ],
+    [
+      "Time Traveler",
+      "Путешественник во времени"
+    ],
+    [
+      "Time remaining:",
+      "Оставшееся время:"
+    ],
+    [
+      "Time to build:",
+      "Время строительства:"
+    ],
+    [
+      "Time to clip his wings",
+      "Пора подрезать ему крылья"
+    ],
+    [
+      "Time to dive back into the day-to-day and cherish each second. Hero, you're our rock, and our thoughts and support are forever with you.",
+      "Пора вернуться к повседневной жизни и ценить каждую секунду. Герой, ты наша опора, и наши мысли и поддержка всегда с тобой."
+    ],
+    [
+      "Time to resume our lives and savor every second. Our gratitude, hero, we're forever in your corner, sending love and prayers.",
+      "Пора возвращаться к жизни и наслаждаться каждой секундой. Мы благодарны тебе, герой, и всегда будем на твоей стороне, посылая любовь и молитвы."
+    ],
+    [
+      "Time to slice 'n' dice!",
+      "Пора кромсать и рубить!"
+    ],
+    [
+      "Tiny crawler",
+      "Крошечный ползун"
+    ],
+    [
+      "Tired of the trip, you decide to take a nap. Luckily, no one showed up.",
+      "Устав от путешествия, ты решаешь вздремнуть. К счастью, никто не появился."
+    ],
+    [
+      "To access ChatGPT-4, sign in to your Google Play Games/Game Center. Attempt to sign in now?",
+      "Чтобы получить доступ к ChatGPT-4, войди в аккаунт Google Play Games или Game Center. Попробовать войти сейчас?"
+    ],
+    [
+      "To avoid a rain of eggs, you flee through the back of the castle, disguised as a maid. Because, if you can't beat them, join them and dress like them!",
+      "Чтобы избежать града яиц, ты сбегаешь через задний выход замка, переодевшись служанкой. Ведь если не можешь победить их, присоединяйся к ним и одевайся как они!"
+    ],
+    [
+      "To be honest, I think she's right. I used to do that when I was younger.",
+      "Честно говоря, думаю, она права. Когда я был моложе, я тоже так делал."
+    ],
+    [
+      "To be honest, I thought I'd have to use my light sword to brighten your hole.",
+      "Честно говоря, я думал, что придётся использовать мой меч света, чтобы осветить твою дырочку."
+    ],
+    [
+      "To have something you never had, you need to do something you never did.",
+      "Чтобы получить то, чего у тебя никогда не было, нужно сделать то, чего ты никогда не делал."
+    ],
+    [
+      "To our heroes, charging for this game mode isn't our preference, requires vast computational power to craft stories, and we must cover these costs. We bear these costs and are diligently working to adjust the pricing, aiming for wider accessibility",
+      "Дорогие герои, мы не хотели бы брать плату за этот игровой режим, однако создание историй требует огромных вычислительных мощностей, и нам необходимо покрывать эти расходы. Мы берём эти затраты на себя и усердно работаем над пересмотром цен, чтобы сделать режим доступнее."
+    ],
+    [
+      "To quit or not to quit...",
+      "Уйти или остаться..."
+    ],
+    [
+      "To steer clear from engaging in any forbidden or nefarious magic.",
+      "Избегать использования любой запретной или зловредной магии."
+    ],
+    [
+      "To store all your things and keep the environment organized. And there's still space to hide if someone invades your house.",
+      "Чтобы хранить все свои вещи и поддерживать порядок. А ещё здесь останется место, где можно спрятаться, если кто-нибудь ворвётся в твой дом."
+    ],
+    [
+      "To unlock the GPT-4 Mode, advance to level 10 in the Standard Game Mode.",
+      "Чтобы открыть режим GPT-4, достигни 10-го уровня в стандартном игровом режиме."
+    ],
+    [
+      "To unlock the Mine, you need to invite a Dwarf to your party.",
+      "Чтобы открыть шахту, пригласи гнома в свою группу."
+    ],
+    [
+      "To unlock this quest, reach hero ranking {cur_rank}",
+      "Чтобы открыть это задание, достигни ранга героя {cur_rank}."
+    ],
+    [
+      "Today I want to fill my ass with beeer",
+      "Сегодня я хочу набить свою задницу пииивом."
+    ],
+    [
+      "Today I will get drunk!",
+      "Сегодня я напьюсь!"
+    ],
+    [
+      "Today is International Stone Day, will you give me a gift?",
+      "Сегодня Международный день камня. Подаришь мне что-нибудь?"
+    ],
+    [
+      "Today's special was a two heads for the price of one.",
+      "Сегодня у нас особое предложение: две головы по цене одной."
+    ],
+    [
+      "Todoriko",
+      "Тодорико"
+    ],
+    [
+      "Toilet",
+      "Туалет"
+    ],
+    [
+      "Tomb",
+      "Гробница"
+    ],
+    [
+      "Tombstone",
+      "Надгробие"
+    ],
+    [
+      "Too suspicious... Easy come, easy go.",
+      "Слишком подозрительно... Легко пришло — легко ушло."
+    ],
+    [
+      "Too young to die... but everyone needs to one day. You need to come with me now... buuuuut if you like, we can make a deal!",
+      "Слишком молод, чтобы умирать... Но однажды это случится со всеми. Тебе пора идти со мной... НООО, если хочешь, мы можем договориться!"
+    ],
+    [
+      "Took a castle break for some nighttime training. The butler said it was a smarter move, fewer dangers or something.",
+      "Я ненадолго выбрался из замка для ночной тренировки. Дворецкий сказал, что так разумнее: вроде бы меньше опасностей."
+    ],
+    [
+      "Took a personal trip to the treasure room and did the math. We're set for life!",
+      "Я лично наведался в сокровищницу и всё подсчитал. Теперь нам хватит на всю жизнь!"
+    ],
+    [
+      "Torn Sofa",
+      "Порванный диван"
+    ],
+    [
+      "Torture",
+      "Пытка"
+    ],
+    [
+      "Toss me some coin, and I'll bring him here for a brawl. What do you think?",
+      "Подкинь мне немного монет, и я приведу его сюда на драку. Как тебе идея?"
+    ],
+    [
+      "Tough as a stick! It doesn't look very comfortable, but maybe you like sitting on something hard.",
+      "Твёрдый, как палка! Выглядит не очень удобно, но, может, тебе нравится сидеть на чём-нибудь жёстком."
+    ],
+    [
+      "Tough times, but there's nothing so bad that it can't get worse...",
+      "Тяжёлые времена, но нет ничего настолько плохого, что не могло бы стать ещё хуже..."
+    ],
+    [
+      "Tournament of Heroes Organizer",
+      "Организатор Турнира героев"
     ]
   ]
 }
