@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 4507,
+  "translated_entries": 4557,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -18032,6 +18032,206 @@
     [
       "WEAPONS",
       "ОРУЖИЕ"
+    ],
+    [
+      "WEEKLY",
+      "ЕЖЕНЕДЕЛЬНО"
+    ],
+    [
+      "WHAT HAPPENED?",
+      "ЧТО СЛУЧИЛОСЬ?"
+    ],
+    [
+      "WHAT T F",
+      "КАКОГО ЧЁРТА"
+    ],
+    [
+      "WHAT?",
+      "ЧТО?"
+    ],
+    [
+      "WHAT? A PHONY? How was I duped like this? I'm the master of combat!",
+      "ЧТО? Самозванец? Как меня могли так одурачить? Я же мастер боевых искусств!"
+    ],
+    [
+      "WHERE WERE YOU? I HAVE SOMETHING URGENT TO TELL YOU!",
+      "ГДЕ ТЫ БЫЛ? МНЕ НУЖНО СРОЧНО ТЕБЕ КОЕ-ЧТО СООБЩИТЬ!"
+    ],
+    [
+      "WHERE'S THE CENTAUR?",
+      "ГДЕ КЕНТАВР?"
+    ],
+    [
+      "WHO DID THAT?",
+      "КТО ЭТО СДЕЛАЛ?"
+    ],
+    [
+      "WHO NEEDS A HERO I NEED A HERO",
+      "КОМУ НУЖЕН ГЕРОЙ? МНЕ НУЖЕН ГЕРОЙ!"
+    ],
+    [
+      "WIIIIIIIINGS",
+      "КРЫЫЫЫЫЛЬЯ"
+    ],
+    [
+      "WILD BOAR",
+      "ДИКИЙ КАБАН"
+    ],
+    [
+      "WINDOW",
+      "ОКНО"
+    ],
+    [
+      "WINDOW WAY or no way",
+      "ЧЕРЕЗ ОКНО ИЛИ НИКАК"
+    ],
+    [
+      "WOOF",
+      "ГАВ"
+    ],
+    [
+      "WOOF WOOF!",
+      "ГАВ-ГАВ!"
+    ],
+    [
+      "WOOOOOOOOOOOOOOOOOOW!!!!!!!!!!!!!!!!!! LLOLOLOLOLOLOLOLLOOLO! AUUUUUUUUUUUUUU!!!!!!",
+      "УУУУУУУУУУУУУУУУУУУУУУУУУУУУУУУУУУУУУУУУУУУУУУУУУУ!!!!!!!!! АХАХАХАХАХАХАХА! АУУУУУУУУУУУУУУУУУУУУУ!!!!!!"
+    ],
+    [
+      "WOORORORORORORO! WOORORORORORORO! ",
+      "ВУРУРУРУРУРУ! ВУРУРУРУРУРУ! "
+    ],
+    [
+      "WOORORRORORORORORO! WORORORORORORORORO!",
+      "ВУРУРРОРРОРОРОРО! ВОРОРОРОРОРОРОРО!"
+    ],
+    [
+      "WOW",
+      "ВАУ"
+    ],
+    [
+      "WOW well-toned angel",
+      "ВАУ, КАКОЙ ПОДТЯНУТЫЙ АНГЕЛ"
+    ],
+    [
+      "WRITE YOUR NEW NAME BELOW",
+      "ВПИШИ СВОЁ НОВОЕ ИМЯ НИЖЕ"
+    ],
+    [
+      "WRONG ANSWER!",
+      "НЕПРАВИЛЬНЫЙ ОТВЕТ!"
+    ],
+    [
+      "WTF",
+      "ЧТО ЗА ЧЁРТ"
+    ],
+    [
+      "WTF? Oh jesus what I did?",
+      "Какого чёрта? О боже, что я натворил?"
+    ],
+    [
+      "WWWWWWWHAAAAAAT",
+      "ЧТТТТТТТТТТОООООО"
+    ],
+    [
+      "Wait a minute, you're not pledging your word, are you?",
+      "Погоди-ка, ты ведь не собираешься давать клятву, правда?"
+    ],
+    [
+      "Wait, but I'm the one who killed all of them...",
+      "Погоди, но ведь это я их всех убил..."
+    ],
+    [
+      "Wait, it's not broken? Maybe we're just not that tech-savvy? Any idea about what's going on?",
+      "Погоди, оно не сломано? Может, мы просто не очень разбираемся в технике? Есть идеи, что происходит?"
+    ],
+    [
+      "Walking",
+      "Ходьба"
+    ],
+    [
+      "Wanderer",
+      "Странник"
+    ],
+    [
+      "Wanna join the race? Just sacrifice a hundred folks and chug a ton of milk.",
+      "Хочешь участвовать в гонке? Просто принеси в жертву сотню человек и выпей целую тонну молока."
+    ],
+    [
+      "Wanna see my underwear collection?",
+      "Хочешь посмотреть на мою коллекцию нижнего белья?"
+    ],
+    [
+      "Wanna try",
+      "Хочешь попробовать"
+    ],
+    [
+      "Wanna try again?",
+      "Хочешь попробовать ещё раз?"
+    ],
+    [
+      "Wanna try again??",
+      "Хочешь попробовать ещё раз??"
+    ],
+    [
+      "Wanna try again???",
+      "Хочешь попробовать ещё раз???"
+    ],
+    [
+      "Wanna try my fresh donut? Straight outta the oven.",
+      "Хочешь попробовать мой свежий пончик? Прямо из духовки."
+    ],
+    [
+      "Want to start a family with me? Right here, right now!",
+      "Хочешь создать со мной семью? Прямо здесь и сейчас!"
+    ],
+    [
+      "Wanted Poster",
+      "Розыскной плакат"
+    ],
+    [
+      "War only brings pain... here, take this fruit. We've got plenty of trees with this fruit in our backyard.",
+      "Война приносит лишь боль... Вот, возьми этот фрукт. У нас на заднем дворе полно таких деревьев."
+    ],
+    [
+      "Warm mermaid milk. Temporarily increases strength by +3 and heals heartaches.",
+      "Тёплое молоко русалки. Временно увеличивает силу на +3 и исцеляет душевные раны."
+    ],
+    [
+      "Warrior Mushrooms",
+      "Грибы-воины"
+    ],
+    [
+      "Was expecting something more... woolly mammoth-boarish",
+      "Я ожидал чего-то более... похожего на шерстистого мамонта-кабана."
+    ],
+    [
+      "Was just in a dragon belly; rumor had it there's a mermaid hangout spot. Had to check!",
+      "Я только что выбрался из брюха дракона. Говорили, что здесь есть место, где собираются русалки. Нужно было проверить!"
+    ],
+    [
+      "Was that my cell door? I'm outta here ASAP, might take a sec though.",
+      "Это что, дверь моей камеры? Я немедленно отсюда сваливаю, хотя это может занять немного времени."
+    ],
+    [
+      "Wash the angel's sword",
+      "Помыть меч ангела"
+    ],
+    [
+      "Wash the king's underwear",
+      "Постирать нижнее бельё короля"
+    ],
+    [
+      "Wasn't to my taste",
+      "Мне не понравилось"
+    ],
+    [
+      "Watch",
+      "Смотреть"
+    ],
+    [
+      "Watch a video and help out my Creator. If not, you're toast, and it's back to square one.",
+      "Посмотри видео и помоги моему Создателю. Иначе тебе конец, и всё придётся начинать сначала."
     ]
   ]
 }
