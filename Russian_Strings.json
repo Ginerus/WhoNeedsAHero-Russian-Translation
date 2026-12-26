@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 2654,
+  "translated_entries": 2704,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -10620,6 +10620,206 @@
     [
       "It seems that our paths crossed again...it can only be fate...........Just kidding, I knew you would be here, after all I came from the future.",
       "Похоже, наши пути снова пересеклись... Это, должно быть, судьба........... Да шучу я! Я знал, что ты будешь здесь, ведь я прибыл из будущего."
+    ],
+    [
+      "It seems that the God of Abundance is going to appear for the first time and give money and food to everyone.",
+      "Похоже, Бог Изобилия впервые появится и раздаст всем деньги и еду."
+    ],
+    [
+      "It seems that the monsters are being controlled by someone with a lot of magic power, we need to find out who is behind these attacks as soon as possible!",
+      "Похоже, монстрами управляет кто-то, обладающий огромной магической силой. Нам нужно как можно скорее выяснить, кто стоит за этими нападениями!"
+    ],
+    [
+      "It seems that we also need to work on this side.",
+      "Похоже, нам тоже нужно поработать над этой стороной."
+    ],
+    [
+      "It seems that whoever was controlling the monsters finally decided to appear. Quickly, we need to stop him!",
+      "Похоже, тот, кто управлял монстрами, наконец решил показаться. Скорее, мы должны его остановить!"
+    ],
+    [
+      "It seems the Future Traveller guy is trying to open a portal to the world of gold-plated dwarves..",
+      "Похоже, тот путешественник из будущего пытается открыть портал в мир позолоченных гномов.."
+    ],
+    [
+      "It seems to me that a Mage is behind these attacks. Who else could have such magical power?",
+      "Мне кажется, за этими нападениями стоит маг. Кто ещё может обладать такой магической силой?"
+    ],
+    [
+      "It used to be the home of 37 cats.",
+      "Раньше здесь жили 37 кошек."
+    ],
+    [
+      "It used to be the home of 4 cats.",
+      "Раньше здесь жили 4 кошки."
+    ],
+    [
+      "It was a dream",
+      "Это был сон"
+    ],
+    [
+      "It was a pleasure doing business with you.",
+      "Было приятно иметь с тобой дело."
+    ],
+    [
+      "It was a pleasure to meet you!",
+      "Рад был познакомиться!"
+    ],
+    [
+      "It was her",
+      "Это была она"
+    ],
+    [
+      "It was impossible for you to defeat that Angel, after all you are not a pure-blooded demon. But don't worry, I took care of him.",
+      "Тебе было не одолеть того ангела, ведь ты не чистокровный демон. Но не волнуйся, я с ним разобрался."
+    ],
+    [
+      "It was impossible for you to defeat the Demon King anyway, after all you are not a pure-blooded angel. But don't worry, I took care of him.",
+      "Тебе всё равно было не одолеть Короля демонов, ведь ты не чистокровный ангел. Но не волнуйся, я с ним разобрался."
+    ],
+    [
+      "It was kinda simple actually, I only needed 4 giant fingers, 1 philosopher's stone, 1 princess over 200 pounds and a family of Stones.",
+      "На самом деле всё было довольно просто: мне понадобились всего 4 пальца великана, 1 философский камень, 1 принцесса весом более 90 килограммов и целое семейство Камней."
+    ],
+    [
+      "It was real",
+      "Это было на самом деле"
+    ],
+    [
+      "It went smoother than I thought, and not a single soul was sacrificed in the process.",
+      "Всё прошло легче, чем я ожидал, и ни одной души не пришлось приносить в жертву."
+    ],
+    [
+      "It's CELL, you blockhead",
+      "Это СЕЛЛ, тупица!"
+    ],
+    [
+      "It's a deal! .. gulp... gulp...gulp... Take 'em out, and maybe there's a lil' bonus in it for ya.",
+      "По рукам! .. Глоть... глоть... глоть... Разберись с ними, и, может, получишь небольшой бонус."
+    ],
+    [
+      "It's a human?",
+      "Это человек?"
+    ],
+    [
+      "It's a pleasure",
+      "Очень приятно"
+    ],
+    [
+      "It's a rug, not much to say. Just that it is rectangular and red.",
+      "Это ковёр, тут особо нечего сказать. Просто он прямоугольный и красный."
+    ],
+    [
+      "It's a rug, not much to say. Just that it is rectangular and white.",
+      "Это ковёр, тут особо нечего сказать. Просто он прямоугольный и белый."
+    ],
+    [
+      "It's a rug, not much to say. Just that it is round and red.",
+      "Это ковёр, тут особо нечего сказать. Просто он круглый и красный."
+    ],
+    [
+      "It's a secret library",
+      "Это тайная библиотека"
+    ],
+    [
+      "It's a therapy where provide the customers nice dreams! You should try someday...",
+      "Это терапия, во время которой клиентам дарят приятные сны! Тебе стоит как-нибудь попробовать..."
+    ],
+    [
+      "It's a very lucrative business! Here, let me prove it to you. Take this.",
+      "Это очень прибыльное дело! Вот, позволь мне это доказать. Держи."
+    ],
+    [
+      "It's all an illusion",
+      "Это всё иллюзия"
+    ],
+    [
+      "It's all covered in crap, but maybe I should pick it up and sell it for a high price.",
+      "Всё покрыто дерьмом, но, может, стоит поднять это и продать за большие деньги."
+    ],
+    [
+      "It's all destroyed, looks dangerous",
+      "Всё разрушено, выглядит опасно."
+    ],
+    [
+      "It's always good to do business with you! Now I just need to escape from here before the guards arrive.",
+      "Всегда приятно иметь с тобой дело! Теперь мне осталось только сбежать отсюда, пока не появились стражники."
+    ],
+    [
+      "It's always good to do business with you! See you.",
+      "Всегда приятно иметь с тобой дело! До встречи."
+    ],
+    [
+      "It's always good to have a bit of green in the house to give a natural feel.",
+      "Всегда приятно добавить немного зелени в дом, чтобы создать ощущение близости к природе."
+    ],
+    [
+      "It's always good to have a potion stored away. Better safe than sorry",
+      "Полезно всегда иметь запасное зелье. Бережёного бог бережёт."
+    ],
+    [
+      "It's been ages since I laughed this hard, I'll let you through.",
+      "Я уже целую вечность так не смеялся. Ладно, проходи."
+    ],
+    [
+      "It's better not to... they're pretty daring with adventurers. But be careful, you don't want to lose your sword, right?",
+      "Лучше не надо... Они довольно бесцеремонны с искателями приключений. Но будь осторожен: ты ведь не хочешь потерять свой меч, верно?"
+    ],
+    [
+      "It's circle of life, you know? I hope it makes sense to you, good luck on your journey.",
+      "Таков круговорот жизни, понимаешь? Надеюсь, тебе это понятно. Удачи в путешествии."
+    ],
+    [
+      "It's currant-flavored, so delish. Ohhh yeah",
+      "Со вкусом смородины, просто объедение. О-о-о да!"
+    ],
+    [
+      "It's done, thanks to you I found that clown. I think that makes you an assassin too. Here is your part of our agreement.",
+      "Готово! Благодаря тебе я нашёл того клоуна. Думаю, теперь ты тоже ассасин. Вот твоя доля по нашей сделке."
+    ],
+    [
+      "It's down in the drains",
+      "Это внизу, в канализации."
+    ],
+    [
+      "It's forbidden to hide your face inside the castle. Queen's orders.",
+      "В замке запрещено скрывать лицо. Таков приказ королевы."
+    ],
+    [
+      "It's free. This magic paper shows your location in real time, so you know if you're far away or not. Do you have a piece of paper for me to jot down the coordinates?",
+      "Это бесплатно. Эта волшебная бумага показывает твоё местоположение в реальном времени, чтобы ты знал, далеко ли находишься. У тебя найдётся листок, чтобы я записал координаты?"
+    ],
+    [
+      "It's from an angel. You should try it, it tastes like light.",
+      "Это от ангела. Попробуй — на вкус словно свет."
+    ],
+    [
+      "It's hornbeam-flavored. You seemed unsure, so I didn't know what tea to make.",
+      "Это чай со вкусом граба. Ты выглядел нерешительным, поэтому я не знал, какой чай приготовить."
+    ],
+    [
+      "It's just a fucking human",
+      "Это всего лишь чёртов человек"
+    ],
+    [
+      "It's just a video, what's the problem? But that's ok, 200 gold coins solves your problems. Until later.",
+      "Это всего лишь видео, в чём проблема? Но ладно, 200 золотых монет решат твои проблемы. До встречи."
+    ],
+    [
+      "It's just me going on a journey and when I come back something happened...",
+      "Я всего лишь отправился в путешествие, а когда вернулся, тут что-то произошло..."
+    ],
+    [
+      "It's just me or is it cold here? ",
+      "Мне одному кажется, что здесь холодно? "
+    ],
+    [
+      "It's like a giant animal closet. Change your mount whenever you want.",
+      "Это словно огромный зверинец. Меняй своего скакуна, когда захочешь."
+    ],
+    [
+      "It's me",
+      "Это я"
     ]
   ]
 }
