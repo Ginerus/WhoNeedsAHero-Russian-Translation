@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 1805,
+  "translated_entries": 1855,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -7224,6 +7224,206 @@
     [
       "Hey, it's me, Helga. Unfortunately, I got a nasty illness, so I'm prayin' daily for some divine healin'.",
       "Эй, это я, Хельга. К сожалению, я подхватила скверную болезнь, поэтому каждый день молюсь о божественном исцелении."
+    ],
+    [
+      "Hey, my old friend, long time no see, how are you? Bet you don't recognize me—I dyed my hair.",
+      "Эй, старый друг, сколько лет, сколько зим! Как ты? Держу пари, ты меня не узнаёшь — я покрасил волосы."
+    ],
+    [
+      "Hey, what's going on here? She’s innocent, you villain!",
+      "Эй, что здесь происходит? Она невиновна, мерзавец!"
+    ],
+    [
+      "Hey, what's the plan? With the Reincarnation Chalice in their hands, we stand no chance yet.",
+      "Эй, каков план? Пока Чаша Перерождения у них, нам с ними не справиться."
+    ],
+    [
+      "Hey, you helped me out before. I brought you something, just dont ask where it came from. Will you accpet my gift?",
+      "Эй, ты уже помогал мне раньше. Я принёс тебе кое-что. Только не спрашивай, откуда это. Примешь мой подарок?"
+    ],
+    [
+      "Hey, you there...",
+      "Эй, ты..."
+    ],
+    [
+      "He’s our hero!",
+      "Он наш герой!"
+    ],
+    [
+      "Hi",
+      "Привет"
+    ],
+    [
+      "Hi Hero, I understand that it's fun to use AutoClick, but it takes away the merit from players who are really competing to advance in the top score. Please, don't use it :(",
+      "Привет, герой! Я понимаю, что пользоваться AutoClick весело, но это обесценивает усилия игроков, которые по-настоящему соревнуются за место в верхней части рейтинга. Пожалуйста, не используй его :("
+    ],
+    [
+      "Hi again.",
+      "Снова привет."
+    ],
+    [
+      "Hi!",
+      "Привет!"
+    ],
+    [
+      "Hi, see you!",
+      "Привет, до встречи!"
+    ],
+    [
+      "Hi?",
+      "Алло?"
+    ],
+    [
+      "Hide",
+      "Спрятаться"
+    ],
+    [
+      "Hide! He's coming this way!",
+      "Прячься! Он идёт сюда!"
+    ],
+    [
+      "High five then, buddy! See you there!",
+      "Тогда дай пять, приятель! Увидимся там!"
+    ],
+    [
+      "High five! Mommy gonna be proud!",
+      "Дай пять! Мамочка будет гордиться!"
+    ],
+    [
+      "Hire!",
+      "Нанять!"
+    ],
+    [
+      "Hired Mercenary",
+      "Наёмник"
+    ],
+    [
+      "His mission was simple: eliminate you, steal your scroll, and present me with your head as a bedtime trophy.",
+      "Его задание было простым: прикончить тебя, украсть твой свиток и преподнести мне твою голову в качестве трофея на ночь."
+    ],
+    [
+      "Hit her up for a ten-spot",
+      "Попросить у неё десятку"
+    ],
+    [
+      "Hit him hard",
+      "Сильно ударить его"
+    ],
+    [
+      "Hmm, I see. So you leave me no choice… March on, my giant dwarf! Knock their friggin' lights out!",
+      "Хм, понятно. Значит, ты не оставляешь мне выбора... Вперёд, мой огромный гном! Разнеси их к чёртовой матери!"
+    ],
+    [
+      "Hmm, not quite the flavor I was expecting…",
+      "Хм, вкус оказался совсем не таким, как я ожидал..."
+    ],
+    [
+      "Hmm... had the impression you were hitched.",
+      "Хм... А я думал, ты женат."
+    ],
+    [
+      "Hmm... that means you've tied the knot, then.",
+      "Хм... Значит, ты уже связал себя узами брака."
+    ],
+    [
+      "Hmm...look at that...",
+      "Хм... Только посмотри..."
+    ],
+    [
+      "Hmmm it looks like you found some gold coins!",
+      "Хммм, похоже, ты нашёл золотые монеты!"
+    ],
+    [
+      "Hmmm...",
+      "Хммм..."
+    ],
+    [
+      "Hmmm... Guess you meant Hard Mode, huh? Cool, catch you later and good luck!",
+      "Хммм... Полагаю, ты имел в виду сложный режим, да? Ладно, до встречи и удачи!"
+    ],
+    [
+      "Hmmm....If you could choose between immortality and infinite money, which one would you choose?",
+      "Хммм... Если бы тебе пришлось выбирать между бессмертием и бесконечными деньгами, что бы ты выбрал?"
+    ],
+    [
+      "Hmmm...do you want to know what the Gods are plotting, right?",
+      "Хммм... Ты ведь хочешь узнать, что замышляют боги, верно?"
+    ],
+    [
+      "Hmmmm ok, I'll let her go. She tastes a little salty...",
+      "Хммм, ладно, я её отпущу. На вкус она немного солёная..."
+    ],
+    [
+      "Hmmmm, fresh meat! Should I pray before the meal?",
+      "Хммм, свежее мясо! Может, помолиться перед едой?"
+    ],
+    [
+      "Hmmmmm, get out of here.",
+      "Хмммм, убирайся отсюда."
+    ],
+    [
+      "Hmmmmm, sorry, I thought it was something else.",
+      "Хмммм, извини, я подумал, что это что-то другое."
+    ],
+    [
+      "Hmmmmmm! Alright then!",
+      "Хммммм! Ну ладно!"
+    ],
+    [
+      "Hmmmmmmm...",
+      "Хмммммм..."
+    ],
+    [
+      "Hmmmm… flying solo, I see.",
+      "Хммм... Смотрю, ты путешествуешь в одиночку."
+    ],
+    [
+      "Hmmmm… got a spouse, then?",
+      "Хммм... Значит, у тебя есть супруг или супруга?"
+    ],
+    [
+      "Hmmph. Okay, the truth is that Lord Godwin has already paid me in advance. Do you really think I would do this beauty for free? Come on..",
+      "Хмф. Ладно, правда в том, что лорд Годвин уже заплатил мне авансом. Неужели ты думаешь, что я стал бы делать такую красоту бесплатно? Ну же..."
+    ],
+    [
+      "Hmm… looks like this world's creator ain't lettin' you backtrack. Some kinda mind game, maybe?",
+      "Хмм... Похоже, создатель этого мира не позволяет тебе вернуться назад. Может, это какая-то игра разума?"
+    ],
+    [
+      "Hmph.. Do you really think you are a warrior?",
+      "Хмф... Ты и правда считаешь себя воином?"
+    ],
+    [
+      "Hmph...",
+      "Хмф..."
+    ],
+    [
+      "Hohoho! So I'm going to do something really reeeeally bad then, watch your back...!",
+      "Хо-хо-хо! Значит, я собираюсь сделать кое-что о-о-очень плохое. Берегись...!"
+    ],
+    [
+      "Hold off! Let me out, and your wishes, whether power or gold, are my command.",
+      "Погоди! Выпусти меня, и любое твоё желание — сила или золото — станет для меня приказом."
+    ],
+    [
+      "Hold on there, I’ve got a spouse!",
+      "Погоди-ка, у меня есть супруг(а)!"
+    ],
+    [
+      "Hold on! There's no need for words; your presence alone conveys the message.",
+      "Постой! Слова не нужны — одного твоего присутствия достаточно, чтобы всё понять."
+    ],
+    [
+      "Hold on, did we already split things up?",
+      "Погоди, мы уже всё поделили?"
+    ],
+    [
+      "Hold on, still feeling woozy. This fruit comes with a manual?",
+      "Погоди, у меня всё ещё кружится голова. К этому фрукту прилагается инструкция?"
+    ],
+    [
+      "Hold on, we'll have our revenge soon enough! First we need to check the dragon's radar and find out its location.",
+      "Погоди, мы ещё отомстим! Сначала нужно проверить радар дракона и выяснить, где он находится."
     ]
   ]
 }
