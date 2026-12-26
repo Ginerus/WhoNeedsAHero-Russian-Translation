@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 3831,
+  "translated_entries": 3881,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -15328,6 +15328,206 @@
     [
       "She preached the whole \"booze ain't good news\" thing.",
       "Она читала мне целую лекцию о том, что алкоголь до добра не доводит."
+    ],
+    [
+      "She says I'm the one, but the kid is not my son",
+      "Она говорит, что это мой ребёнок, но мальчик не мой сын."
+    ],
+    [
+      "She seems to not like you",
+      "Похоже, ты ей не нравишься."
+    ],
+    [
+      "She was the leader of the assassins' clan, but we fell in love and decided to leave.",
+      "Она была главой клана ассасинов, но мы влюбились друг в друга и решили уйти."
+    ],
+    [
+      "She went to the underworld, said she needed some minions to work at the castle.",
+      "Она отправилась в Подземный мир. Сказала, что ей нужны приспешники для работы в замке."
+    ],
+    [
+      "She's dangerous",
+      "Она опасна"
+    ],
+    [
+      "She's locked up in the dungeon right here in the castle.",
+      "Она заперта в темнице прямо здесь, в замке."
+    ],
+    [
+      "She's my wife",
+      "Она моя жена"
+    ],
+    [
+      "She's so stunning that anyone who lays eyes on her ends up both blinded and unhinged.",
+      "Она настолько ослепительна, что каждый, кто на неё взглянет, теряет и зрение, и рассудок."
+    ],
+    [
+      "She’s in love!",
+      "Она влюблена!"
+    ],
+    [
+      "Shirtless Ghoul",
+      "Вурдалак без рубашки"
+    ],
+    [
+      "Should I switch up my job or somethin'?",
+      "Может, мне сменить работу или что-то в этом роде?"
+    ],
+    [
+      "Should you accept, we'll unite as a single entity, and my existence will dissolve.",
+      "Если ты согласишься, мы сольёмся в единое целое, и моё существование прекратится."
+    ],
+    [
+      "Should've wiped you then and there! But no do-overs this time!! YOU'RE PIONEER VIEWER OF THIS MODE! BRACE YOURSELF!",
+      "Надо было прикончить тебя ещё тогда! Но на этот раз второго шанса не будет!! ТЫ ПЕРВЫЙ, КТО УВИДЕЛ ЭТОТ РЕЖИМ! ПРИГОТОВЬСЯ!"
+    ],
+    [
+      "Shouldn't you be studying or reading a book or something? Just kidding, lol.",
+      "Тебе разве не пора учиться, читать книгу или что-нибудь в этом роде? Да шучу я, лол."
+    ],
+    [
+      "Shouldn't you save me?",
+      "Разве ты не должен меня спасти?"
+    ],
+    [
+      "Shovel",
+      "Лопата"
+    ],
+    [
+      "Shovel? What shovel? You go full beast mode with your hands, clawing at the earth till you strike crimson. Lo and behold, a skull emerges from the dirt.",
+      "Лопата? Какая ещё лопата? Ты входишь в режим настоящего зверя и роешь землю голыми руками, пока не натыкаешься на багровое пятно. И вот из земли появляется череп."
+    ],
+    [
+      "Show him the exit",
+      "Указать ему на выход"
+    ],
+    [
+      "Show him what you're made of",
+      "Покажи ему, на что способен"
+    ],
+    [
+      "Show him your heels",
+      "Покажи ему пятки"
+    ],
+    [
+      "Show me your breast.",
+      "Покажи мне свою грудь."
+    ],
+    [
+      "Show off your culinary skills! Countertop for preparing something delicious.",
+      "Похвастайся своими кулинарными навыками! Столешница для приготовления чего-нибудь вкусного."
+    ],
+    [
+      "Show up",
+      "Появиться"
+    ],
+    [
+      "Shower with the queen",
+      "Принять душ с королевой"
+    ],
+    [
+      "Shut those peepers and leap",
+      "Закрой глаза и прыгай"
+    ],
+    [
+      "Shut up",
+      "Заткнись"
+    ],
+    [
+      "Sign pointing to Arena in the capital of Veldor.",
+      "Указатель, показывающий дорогу к арене в столице Велдора."
+    ],
+    [
+      "Silence",
+      "Тишина"
+    ],
+    [
+      "Silver Boar",
+      "Серебряный кабан"
+    ],
+    [
+      "Sim",
+      "Да"
+    ],
+    [
+      "Since the king's been gone, folks started smuggling and sellin' some stuff on the black market.",
+      "С тех пор как король исчез, люди начали заниматься контрабандой и продавать кое-что на чёрном рынке."
+    ],
+    [
+      "Since they are saying that you are Pharaoh's reincarnation, could you decipher it for me?",
+      "Раз уж говорят, что ты — реинкарнация фараона, не мог бы ты расшифровать это для меня?"
+    ],
+    [
+      "Since we're married now and you have the riding skill. Wouldn't you mind riding me?",
+      "Теперь, когда мы женаты и ты умеешь ездить верхом, не хочешь оседлать меня?"
+    ],
+    [
+      "Since when did you become a coward?",
+      "С каких это пор ты стал трусом?"
+    ],
+    [
+      "Sir Loras",
+      "Сэр Лорас"
+    ],
+    [
+      "Sir, a man wishes to settle in our mine. He claims he's very cool, but his friend disagrees. Do you think he's cool?",
+      "Сэр, один человек хочет поселиться в нашей шахте. Он утверждает, что он очень крутой, но его друг с этим не согласен. Как вы считаете, он крутой?"
+    ],
+    [
+      "Sir, that guy we thought was cool, he's nicked some of our gems again. Should we deal with him for good?",
+      "Сэр, тот парень, которого мы считали крутым, снова стащил несколько наших драгоценных камней. Может, покончим с ним раз и навсегда?"
+    ],
+    [
+      "Sir, that guy we thought was cool, swiped some of our rubies. Should we end him?",
+      "Сэр, тот парень, которого мы считали крутым, украл несколько наших рубинов. Может, прикончим его?"
+    ],
+    [
+      "Sit and relax while feeling like a true farmer.",
+      "Сиди и отдыхай, почувствовав себя настоящим фермером."
+    ],
+    [
+      "Skeleton",
+      "Скелет"
+    ],
+    [
+      "Skeleton Arm",
+      "Рука скелета"
+    ],
+    [
+      "Skeleton Dragon Wing",
+      "Крыло дракона-скелета"
+    ],
+    [
+      "Skeleton Garden",
+      "Сад скелетов"
+    ],
+    [
+      "Skeleton Mother",
+      "Мать скелетов"
+    ],
+    [
+      "Skeleton Vase",
+      "Ваза-скелет"
+    ],
+    [
+      "Skeleton's missing, give him a heads-up",
+      "Скелет пропал, предупреди его"
+    ],
+    [
+      "Skip",
+      "Пропустить"
+    ],
+    [
+      "Skull",
+      "Череп"
+    ],
+    [
+      "Skull Crusher",
+      "Сокрушитель черепов"
+    ],
+    [
+      "Skull and Candles",
+      "Череп и свечи"
     ]
   ]
 }
