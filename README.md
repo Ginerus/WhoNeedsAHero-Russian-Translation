@@ -1,15 +1,38 @@
-﻿# Who Needs a Hero? — Russian Translation
+# Who Needs a Hero? — русификатор
 
-Unofficial Russian translation project for the Steam version of Who Needs a Hero?
+Неофициальный русификатор для Steam-версии игры **Who Needs a Hero?**
 
-## Project structure
+Проект добавляет русский текст в игру заменой файла игровых ресурсов.
 
-- OriginalFiles — local original game files (not uploaded).
-- Extracted — extracted game resources.
-- Translation — Russian translations.
-- Tools — tools and scripts.
-- Patch — distributable translation patch.
+## Установка
 
-## Status
+1. Скачайте файл `resources.assets` из раздела [Releases](https://github.com/Ginerus/WhoNeedsAHero-Russian-Translation/releases).
+2. Откройте папку игры через Steam: **Библиотека → Who Needs a Hero? → Свойства → Установленные файлы → Обзор**.
+3. Откройте папку `Who Needs a Hero_Data`.
+4. Сделайте резервную копию оригинального файла `resources.assets`.
+5. Скопируйте скачанный `resources.assets` в папку `Who Needs a Hero_Data`, согласившись на замену.
+6. Запустите игру.
 
-Research and resource extraction.
+Чтобы вернуть оригинальный язык, восстановите сохранённую копию исходного `resources.assets` через Steam или верните её вручную.
+
+## О русификаторе
+
+- Версия первого публичного выпуска: **1.0.0**.
+- Язык: русский.
+- Платформа: Windows / Steam.
+- Формат: замена файла игровых ресурсов `resources.assets`.
+- Переведены основные игровые тексты, элементы интерфейса, сообщения, диалоги и сюжетные строки.
+
+Это неофициальный любительский перевод. Он не связан с разработчиками или издателем игры. Перевод может содержать неточности; сообщения об ошибках и предложения по улучшению приветствуются в разделе [Issues](https://github.com/Ginerus/WhoNeedsAHero-Russian-Translation/issues).
+
+## Состав проекта
+
+В репозитории также находятся исходные языковые данные, таблица русских переводов и скрипт для переноса переводов в дамп. Для обычной установки они не нужны — достаточно файла `resources.assets` из релиза.
+
+## Благодарности
+
+Спасибо всем, кто помогает проверять перевод и сообщает об ошибках.
+
+---
+
+Проект русификации: [Ginerus/WhoNeedsAHero-Russian-Translation](https://github.com/Ginerus/WhoNeedsAHero-Russian-Translation)
