@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 3731,
+  "translated_entries": 3781,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -14928,6 +14928,206 @@
     [
       "Run",
       "Бежать"
+    ],
+    [
+      "Runic Blade",
+      "Рунический клинок"
+    ],
+    [
+      "Rusty Rail",
+      "Ржавая рейка"
+    ],
+    [
+      "Ruunn, dont look",
+      "Бежиии, не смотри!"
+    ],
+    [
+      "Ruuuuun",
+      "Беееееги"
+    ],
+    [
+      "SAAAAINT SEYAAAA",
+      "СВЯЯЯЯЯЯТОЙ СЕЕЕЕЕЯ"
+    ],
+    [
+      "SAAAINT SEYA",
+      "СВЯЯЯЯЯТОЙ СЕЯ"
+    ],
+    [
+      "SAGA OF THE GODS",
+      "САГА О БОГАХ"
+    ],
+    [
+      "SAGA OF THE GODS END (3/3)",
+      "КОНЕЦ САГИ О БОГАХ (3/3)"
+    ],
+    [
+      "SAVE HER",
+      "СПАСТИ ЕЁ"
+    ],
+    [
+      "SAVE HIM",
+      "СПАСТИ ЕГО"
+    ],
+    [
+      "SCARY",
+      "СТРАШНО"
+    ],
+    [
+      "SCARYyyyy",
+      "СТРАШШШШНО"
+    ],
+    [
+      "SELECT A SAVED GAME",
+      "ВЫБЕРИ СОХРАНЁННУЮ ИГРУ"
+    ],
+    [
+      "SELECT GAME MODE",
+      "ВЫБЕРИ ИГРОВОЙ РЕЖИМ"
+    ],
+    [
+      "SELECT YOUR MOUNT",
+      "ВЫБЕРИ СКАКУНА"
+    ],
+    [
+      "SEO?",
+      "SEO?"
+    ],
+    [
+      "SHARK",
+      "АКУЛА"
+    ],
+    [
+      "SHIT!",
+      "ЧЁРТ!"
+    ],
+    [
+      "SHOW YOUR POWER",
+      "ПОКАЖИ СВОЮ СИЛУ"
+    ],
+    [
+      "SHOW YOUR STRENGHT",
+      "ПОКАЖИ СВОЮ СИЛУ"
+    ],
+    [
+      "SKILL: <color=#59ca33>IINCINERATE ENEMIES</color>",
+      "УМЕНИЕ: <color=#59ca33>СЖИГАТЬ ВРАГОВ</color>"
+    ],
+    [
+      "SKIN TONE:",
+      "ЦВЕТ КОЖИ:"
+    ],
+    [
+      "SKINS",
+      "ОБЛИКИ"
+    ],
+    [
+      "SLIME POT",
+      "ГОРШОК СО СЛИЗЬЮ"
+    ],
+    [
+      "SMALL PACKAGE",
+      "МАЛЕНЬКИЙ НАБОР"
+    ],
+    [
+      "SMASH!",
+      "КРУШИ!"
+    ],
+    [
+      "SOME RUBIES",
+      "НЕМНОГО РУБИНОВ"
+    ],
+    [
+      "SOO PRETTY",
+      "ТАК КРАСИВО"
+    ],
+    [
+      "SOOO CUTE!",
+      "ТАК МИЛО!"
+    ],
+    [
+      "SOOOOOOOOOOOO BEAUTIFUL!",
+      "ТАКО-О-О-О-О КРАСИВО!"
+    ],
+    [
+      "SPACE",
+      "ПРОБЕЛ"
+    ],
+    [
+      "SPEED UP PROGRESS",
+      "УСКОРИТЬ ПРОГРЕСС"
+    ],
+    [
+      "START A NEW GAME",
+      "НАЧАТЬ НОВУЮ ИГРУ"
+    ],
+    [
+      "START A NEW GAME?",
+      "НАЧАТЬ НОВУЮ ИГРУ?"
+    ],
+    [
+      "STOP SNIFFIN REEEE",
+      "ХВАТИТ НЮХАТЬ, РРРРР!"
+    ],
+    [
+      "STORE UNLOCKED",
+      "МАГАЗИН ОТКРЫТ"
+    ],
+    [
+      "SUBSCRIPTION SUCCESSFUL!",
+      "ПОДПИСКА ОФОРМЛЕНА!"
+    ],
+    [
+      "SUCCESS",
+      "УСПЕХ"
+    ],
+    [
+      "SWORD:",
+      "МЕЧ:"
+    ],
+    [
+      "SWORDO is a swordfighting game where you try to outwit, outplay, and outlast your opponents!",
+      "SWORDO — это игра о поединках на мечах, в которой нужно перехитрить, переиграть и пережить своих противников!"
+    ],
+    [
+      "Sacrifice some of your followers! You deserve a bigger, more comfortable home.",
+      "Принеси в жертву нескольких своих последователей! Ты заслуживаешь более просторный и уютный дом."
+    ],
+    [
+      "Sadly, our pockets are empty.",
+      "К сожалению, наши карманы пусты."
+    ],
+    [
+      "Saiyajin",
+      "Сайян"
+    ],
+    [
+      "Same, by the way, I'm Raphaela Cappuccino. Nice to meet you.",
+      "Взаимно. Кстати, меня зовут Рафаэла Капучино. Приятно познакомиться."
+    ],
+    [
+      "Santa Claus",
+      "Санта-Клаус"
+    ],
+    [
+      "Santa Hat",
+      "Шапка Санта-Клауса"
+    ],
+    [
+      "Santa Sack",
+      "Мешок Санта-Клауса"
+    ],
+    [
+      "Saori",
+      "Саори"
+    ],
+    [
+      "Saori's Panties",
+      "Трусики Саори"
+    ],
+    [
+      "Saori's Sweater",
+      "Свитер Саори"
     ]
   ]
 }
