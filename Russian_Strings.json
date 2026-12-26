@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 3054,
+  "translated_entries": 3104,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -12220,6 +12220,206 @@
     [
       "Marrying you would be the last thing she'd do. Here, have some coins and let's ensure we find her first.",
       "Последнее, чего она хотела бы, — выйти за тебя замуж. Вот, возьми монеты. Давай сначала убедимся, что мы её найдём."
+    ],
+    [
+      "Massage the queen's feet",
+      "Сделать массаж ног королеве"
+    ],
+    [
+      "Master all the answers, and you'll ascend to being an Enlightened being.",
+      "Овладей всеми ответами — и достигнешь просветления."
+    ],
+    [
+      "Master the 4 elements",
+      "Овладеть четырьмя стихиями"
+    ],
+    [
+      "Mastering with Substance",
+      "Мастерство с веществом"
+    ],
+    [
+      "Masterpiece",
+      "Шедевр"
+    ],
+    [
+      "Matiro matiremo",
+      "Матиро матиремо"
+    ],
+    [
+      "May god have mercy on your poor soul! ",
+      "Да смилуется Бог над твоей несчастной душой! "
+    ],
+    [
+      "May the Devil have mercy on us.",
+      "Да смилуется над нами дьявол."
+    ],
+    [
+      "May the gods be with you, my friend! Well, in case they even exist... (I won't even look, poor adventurer)",
+      "Пусть боги будут с тобой, мой друг! Если они, конечно, вообще существуют... (Даже смотреть не буду, бедный искатель приключений.)"
+    ],
+    [
+      "Maybe",
+      "Может быть"
+    ],
+    [
+      "Maybe God's got some grand scheme in mind for me, huh?",
+      "Может, у Бога на меня большие планы, а?"
+    ],
+    [
+      "Maybe I could have made the wrong calculation, math has never been my strong suit hehehe.",
+      "Может, я ошибся в расчётах. Математика никогда не была моей сильной стороной, хе-хе-хе."
+    ],
+    [
+      "Maybe I could have made the wrong calculation, math was never my strong suit hehehe.",
+      "Может, я ошибся в расчётах. Математика никогда не была моей сильной стороной, хе-хе-хе."
+    ],
+    [
+      "Maybe I should go back to being a blacksmith.",
+      "Может, мне стоит снова стать кузнецом."
+    ],
+    [
+      "Maybe I should go back to the bottom of the sea, my hometown.",
+      "Может, мне стоит вернуться на морское дно, на родину."
+    ],
+    [
+      "Maybe I should stay here to cover you, go ahead.",
+      "Может, мне остаться здесь и прикрыть тебя? Иди."
+    ],
+    [
+      "Maybe I will go up to the surface so we can meditate together.",
+      "Может, я поднимусь на поверхность, чтобы мы могли медитировать вместе."
+    ],
+    [
+      "Maybe I'll go on another journey and never come back. ",
+      "Может, я отправлюсь в новое путешествие и больше не вернусь. "
+    ],
+    [
+      "Maybe another adventurer wants it!",
+      "Может, он нужен другому искателю приключений!"
+    ],
+    [
+      "Maybe another day, I have an orgy to attend to. But it would be great if you paid in advance",
+      "Может, в другой день. Мне нужно на оргию. Но было бы здорово, если бы ты заплатил заранее."
+    ],
+    [
+      "Maybe if you had a new armor and sword you would have a chance...",
+      "Может, с новой бронёй и мечом у тебя появился бы шанс..."
+    ],
+    [
+      "Maybe it will taste better if you heat it up.",
+      "Может, если подогреть, будет вкуснее."
+    ],
+    [
+      "Maybe it's not that cool, after all.",
+      "Может, это всё-таки не так уж круто."
+    ],
+    [
+      "Maybe it's time I hung up my gloves...",
+      "Может, пора повесить перчатки на гвоздь..."
+    ],
+    [
+      "Maybe it's time to pack up and hit the road, huh?",
+      "Может, пора собираться и отправляться в путь, а?"
+    ],
+    [
+      "Maybe joining forces is a good idea. What do you say?",
+      "Может, нам стоит объединить силы. Что скажешь?"
+    ],
+    [
+      "Maybe next time.",
+      "Может, в следующий раз."
+    ],
+    [
+      "Maybe next time. ",
+      "Может, в следующий раз. "
+    ],
+    [
+      "Maybe next time...",
+      "Может, в следующий раз..."
+    ],
+    [
+      "Maybe not…",
+      "А может, и нет..."
+    ],
+    [
+      "Maybe one day I'll let you have a taste.",
+      "Может, однажды я дам тебе попробовать."
+    ],
+    [
+      "Maybe one day I’ll let you try some.",
+      "Может, однажды я позволю тебе попробовать."
+    ],
+    [
+      "Maybe one of your comrades could help me out? I've gained a bit too much.",
+      "Может, кто-нибудь из твоих товарищей мне поможет? Я немного перебрал с весом."
+    ],
+    [
+      "Maybe our quest for the Gods ends here…",
+      "Может, здесь и закончится наша охота на богов..."
+    ],
+    [
+      "Maybe we should assist her then; she's badly injured.",
+      "Тогда, может, нам стоит ей помочь? Она серьёзно ранена."
+    ],
+    [
+      "Maybe when you're as wicked as the Demon King.",
+      "Может быть, когда ты станешь таким же злым, как Король демонов."
+    ],
+    [
+      "Maybe you ain't. Let's find out for sure...a nice deep cut should do the trick.",
+      "Может, и нет. Давай проверим наверняка... Хороший глубокий порез должен помочь."
+    ],
+    [
+      "Maybe you could take care of him for me if you find him. If you have a good heart, he'll follow you.",
+      "Может, если найдёшь его, ты присмотришь за ним вместо меня? Если у тебя доброе сердце, он последует за тобой."
+    ],
+    [
+      "Maybe you have some coins for me, so I can eat something?",
+      "Может, у тебя найдётся немного монет, чтобы я мог что-нибудь поесть?"
+    ],
+    [
+      "Maybe you have some coins for me, so I can sleep at an inn. Sleeping in the open is not good for my back.",
+      "Может, у тебя найдётся немного монет на ночлег в гостинице? Спать под открытым небом вредно для моей спины."
+    ],
+    [
+      "Maybe you should help the angel and kill the Demon King. If you do that I promise to visit you on the surface.",
+      "Может, тебе стоит помочь ангелу и убить Короля демонов. Если сделаешь это, обещаю навестить тебя на поверхности."
+    ],
+    [
+      "Maybe you should peek under our skirt.",
+      "Может, тебе стоит заглянуть нам под юбку."
+    ],
+    [
+      "Maybe you wanna be my disciple, I'll show you the ropes on staying happy despite all the chaos around you.",
+      "Может, хочешь стать моим учеником? Я научу тебя сохранять радость, несмотря на весь окружающий хаос."
+    ],
+    [
+      "Maybe you're right, I'm really dead already.",
+      "Может, ты прав. Я и правда уже мёртв."
+    ],
+    [
+      "Maybe you're right.",
+      "Может, ты прав."
+    ],
+    [
+      "Me",
+      "Я"
+    ],
+    [
+      "Me too",
+      "Я тоже"
+    ],
+    [
+      "Me?",
+      "Я?"
+    ],
+    [
+      "Me? I didn't do anything... Please don't hurt me! Here, take this Golden Ruby I found, that's all I have.",
+      "Я? Я ничего не делал... Пожалуйста, не причиняй мне вреда! Вот, возьми этот золотой рубин, который я нашёл. Это всё, что у меня есть."
+    ],
+    [
+      "Me? I didn't do anything... Please don't hurt me! Here, take this golden ruby I found, that's all I have.",
+      "Я? Я ничего не делал... Пожалуйста, не причиняй мне вреда! Вот, возьми этот золотой рубин, который я нашёл. Это всё, что у меня есть."
     ]
   ]
 }
