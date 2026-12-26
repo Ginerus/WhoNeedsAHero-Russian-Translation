@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 5548,
+  "translated_entries": 5598,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -22196,6 +22196,206 @@
     [
       "i want that angel swoord",
       "Я хочу тот меч ангела."
+    ],
+    [
+      "i want to be a royal knight",
+      "Я хочу стать королевским рыцарем."
+    ],
+    [
+      "i want to buy 3",
+      "Я хочу купить 3."
+    ],
+    [
+      "i want to cry",
+      "Я хочу плакать."
+    ],
+    [
+      "i want to fight too",
+      "Я тоже хочу сражаться."
+    ],
+    [
+      "i want to stop",
+      "Я хочу остановиться."
+    ],
+    [
+      "i wanted a legendary sword",
+      "Я хотел легендарный меч."
+    ],
+    [
+      "i wanted to be a queen",
+      "Я хотела стать королевой."
+    ],
+    [
+      "i wanted to meet her",
+      "Я хотел с ней познакомиться."
+    ],
+    [
+      "i was fired yesterday",
+      "Меня уволили вчера."
+    ],
+    [
+      "i will tell everyone",
+      "Я всем расскажу."
+    ],
+    [
+      "i wish i could ride a unicorn",
+      "Вот бы мне оседлать единорога."
+    ],
+    [
+      "i'm cheering for you",
+      "Я болею за тебя."
+    ],
+    [
+      "i9012i290d09j0dj1",
+      "i9012i290d09j0dj1"
+    ],
+    [
+      "if my wife sees this...",
+      "Если моя жена это увидит..."
+    ],
+    [
+      "im a billionair",
+      "Я миллиардер."
+    ],
+    [
+      "im a cow",
+      "Я корова."
+    ],
+    [
+      "im a mercenary",
+      "Я наёмник."
+    ],
+    [
+      "im a pig in the table",
+      "Я свинья за столом."
+    ],
+    [
+      "im a tiny elf",
+      "Я крошечный эльф."
+    ],
+    [
+      "im feeling evil",
+      "Я чувствую себя злым."
+    ],
+    [
+      "im gonna hire him to follow my wife",
+      "Я найму его, чтобы он следил за моей женой."
+    ],
+    [
+      "im not",
+      "Я нет"
+    ],
+    [
+      "im out",
+      "Я ухожу"
+    ],
+    [
+      "im prettysure I will go to hell too",
+      "Я почти уверен, что тоже попаду в ад."
+    ],
+    [
+      "im sweating cold",
+      "Меня бросает в холодный пот."
+    ],
+    [
+      "im want to be her slave",
+      "Я хочу быть её рабом."
+    ],
+    [
+      "ino?",
+      "Ино?"
+    ],
+    [
+      "inosuke",
+      "Иноскэ"
+    ],
+    [
+      "invite her somewhere private",
+      "Пригласить её в укромное место"
+    ],
+    [
+      "invite her to join the party",
+      "Пригласить её в группу"
+    ],
+    [
+      "invite to the pt",
+      "Пригласить в группу"
+    ],
+    [
+      "inviteeee",
+      "Приглаша-а-аю"
+    ],
+    [
+      "is he holding the ultimate legendaru sword?",
+      "Он держит в руках абсолютный легендарный меч?"
+    ],
+    [
+      "is he ok?",
+      "Он в порядке?"
+    ],
+    [
+      "is he real?",
+      "Он настоящий?"
+    ],
+    [
+      "is it wrong to pickup a girl in a dungeon?",
+      "Разве плохо знакомиться с девушками в подземелье?"
+    ],
+    [
+      "is just like Juliet",
+      "Она совсем как Джульетта."
+    ],
+    [
+      "is that a baby yet?",
+      "Это детёныш йети?"
+    ],
+    [
+      "it was going to break all my bones and use them to pick its teeth. I even pissed my pants.",
+      "Оно собиралось переломать мне все кости и использовать их, чтобы почистить зубы. Я даже обмочился."
+    ],
+    [
+      "it was she who locked up the king",
+      "Это именно она заперла короля."
+    ],
+    [
+      "it was their time",
+      "Их час настал."
+    ],
+    [
+      "it's Juliet's sibling",
+      "Это брат или сестра Джульетты."
+    ],
+    [
+      "it's a beholder",
+      "Это бехолдер."
+    ],
+    [
+      "it's a test of endurance",
+      "Это испытание на выносливость."
+    ],
+    [
+      "it's been her all along",
+      "Так это всё время была она."
+    ],
+    [
+      "it's clobberin' time",
+      "Пора месить их!"
+    ],
+    [
+      "it's kinda wack ngl",
+      "Честно говоря, это так себе."
+    ],
+    [
+      "its satan i know",
+      "Это Сатана, я знаю."
+    ],
+    [
+      "its she",
+      "Это она."
+    ],
+    [
+      "its the king your dumb",
+      "Это король, тупица."
     ]
   ]
 }
