@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 222,
+  "translated_entries": 272,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -892,6 +892,206 @@
     [
       "A God",
       "Бог"
+    ],
+    [
+      "A Hero",
+      "Герой"
+    ],
+    [
+      "A Lord Knight? I have never seen that happen before! It is time to forge a sword never seen before. I just need time and a little bit of money. What do you say?",
+      "Лорд-рыцарь? Никогда прежде такого не видел! Пора выковать меч, которому нет равных. Мне лишь нужны время и немного денег. Что скажешь?"
+    ],
+    [
+      "A Troll Eye. It allows you to see through the cards.",
+      "Глаз тролля. Позволяет видеть карты насквозь."
+    ],
+    [
+      "A baby snake appears to be protecting the chest. You kindly ask her to walk away, and she gently comes out of the chest. You try several times and fail miserably. About to give up, the snake says to you: sniiishhh snisssh. (I think she is rooting for me, I will try one more time). You take a deep breath, look into the snake's eyes and try one last time. You finally open the chest!",
+      "Похоже, маленькая змейка охраняет сундук. Ты вежливо просишь её отойти, и она осторожно выползает из сундука. Ты несколько раз пытаешься открыть его, но безуспешно. Уже почти сдавшись, ты слышишь от змейки: «Ссснииишшш, ссснисссш». (Кажется, она за меня болеет. Попробую ещё раз.) Ты глубоко вздыхаешь, смотришь змейке в глаза и предпринимаешь последнюю попытку. Наконец сундук открывается!"
+    ],
+    [
+      "A basic digger, designed for digging up and desecrating graves.",
+      "Простейшая лопата для раскапывания и осквернения могил."
+    ],
+    [
+      "A bit of heat might make this better.",
+      "Немного жара может сделать это получше."
+    ],
+    [
+      "A book is not only about knowledge, it can serve as a shield as well. Get ready.",
+      "Книга нужна не только для знаний — она может послужить и щитом. Приготовься."
+    ],
+    [
+      "A cake recipe, really? What's the big deal with it?",
+      "Рецепт торта? Серьёзно? И что в нём такого особенного?"
+    ],
+    [
+      "A carrot bathed in knowledge",
+      "Морковь, пропитанная знаниями"
+    ],
+    [
+      "A chest of drawers, also known as a small wardrobe.",
+      "Комод, он же небольшой шкаф."
+    ],
+    [
+      "A collection of ancient tomes, for delving into the secrets of the universe and expanding your understanding.",
+      "Коллекция древних фолиантов, позволяющая приобщиться к тайнам вселенной и расширить свой кругозор."
+    ],
+    [
+      "A dagger forged by an experienced Blacksmith.",
+      "Кинжал, выкованный опытным кузнецом."
+    ],
+    [
+      "A dagger that is very difficult to handle, but its blade is so sharp that it intimidates your opponents. +2 STRENGTH permanently.",
+      "Кинжал, которым очень трудно пользоваться, но его лезвие настолько острое, что внушает страх противникам. Навсегда: +2 к СИЛЕ."
+    ],
+    [
+      "A delicious gum for you to chew as soon as you buy it, increasing your will to live.",
+      "Вкусная жвачка, которую можно сразу начать жевать после покупки. Повышает желание жить."
+    ],
+    [
+      "A giant blue mushroom. Not recommended to consume all at once",
+      "Огромный синий гриб. Не рекомендуется съедать целиком за один раз."
+    ],
+    [
+      "A great option for sleeping if you don't have a bed yet.",
+      "Отличный вариант для сна, если у тебя ещё нет кровати."
+    ],
+    [
+      "A harmless old lady! Help her",
+      "Безобидная старушка! Помоги ей."
+    ],
+    [
+      "A heavy, black aura seemed to emanate from the coffin. Maybe it was in your head, but you decide it's not worth the risk and decide to keep walking.",
+      "От гроба будто исходила тяжёлая чёрная аура. Возможно, тебе это только показалось, но ты решаешь не рисковать и идёшь дальше."
+    ],
+    [
+      "A hero's journey isn't a solo mission. The hallmark of a hero is asking for help when it's due. Wandering Grimar, a frail old woman gives you a roof. You sleep for 15 days straight, only to wake up to find your possessions gone. No sweat, though; you're the hero, unflappable, striding towards tomorrow, never solitary.",
+      "Путь героя — не одиночное приключение. Отличительная черта героя — умение просить о помощи, когда это необходимо. Странствуя по Гримару, ты находишь приют у немощной старушки. Ты спишь целых 15 дней подряд, а проснувшись, обнаруживаешь, что все твои вещи пропали. Но ничего страшного: ты же герой, тебя не сломить. Ты уверенно шагаешь навстречу завтрашнему дню и больше не одинок."
+    ],
+    [
+      "A horde of monsters is coming towards us! We need to find out who is controlling these monsters, otherwise these attacks will never end. I count on you!",
+      "На нас надвигается орда монстров! Нужно выяснить, кто ими управляет, иначе эти нападения никогда не прекратятся. Я рассчитываю на тебя!"
+    ],
+    [
+      "A hug",
+      "Объятие"
+    ],
+    [
+      "A kick to the chest? Bad idea. It goes boom, teaching you a fiery lesson.",
+      "Пнуть грудь? Плохая идея. Она взрывается, преподавая тебе огненный урок."
+    ],
+    [
+      "A knight's sword is said to mirror him, and yours? Oh, it's got that extra flair!",
+      "Говорят, меч рыцаря отражает его самого. А твой? О, в нём есть особый шик!"
+    ],
+    [
+      "A knight? Very impressive, I think it's time to forge a new sword. I just need time and a little bit of money. What do you say?",
+      "Рыцарь? Весьма впечатляет! Думаю, пора выковать новый меч. Мне лишь нужны время и немного денег. Что скажешь?"
+    ],
+    [
+      "A large, beautiful, and mysterious bag. Enemies will not suspect it to be a weapon.",
+      "Большая, красивая и загадочная сумка. Враги и не заподозрят, что это оружие."
+    ],
+    [
+      "A little birdie told me you're in the market for an ancient scroll, dating back 10,000 years.",
+      "Тут одна птичка нашептала мне, что ты ищешь древний свиток, которому уже 10 000 лет."
+    ],
+    [
+      "A lollipop",
+      "Леденец на палочке"
+    ],
+    [
+      "A lot",
+      "Много"
+    ],
+    [
+      "A love letter made by the Blacksmith declaring all his love to the Executioner.",
+      "Любовное письмо, в котором кузнец признаётся палачу в своих чувствах."
+    ],
+    [
+      "A magic frog! so cool!",
+      "Волшебная лягушка! Вот это круто!"
+    ],
+    [
+      "A masterpiece made to admire and inspire! <color=green>(Increases player's speed by 15%)</color>",
+      "Шедевр, созданный для восхищения и вдохновения! <color=green>(Увеличивает скорость игрока на 15%)</color>"
+    ],
+    [
+      "A merchant is selling a magic scroll that undoes any magic. But it costs a few hundred coins. Pleaaaaase, help me! I never asked anything from you before!",
+      "Один торговец продаёт магический свиток, отменяющий любое заклинание. Но он стоит несколько сотен монет. Ну пожаааалуйста, помоги мне! Я ведь никогда раньше тебя ни о чём не просил!"
+    ],
+    [
+      "A necromancer has resurrected me and now I am dying of thirst, maybe you have some gold coins for me to have a glass of milk?",
+      "Некромант воскресил меня, и теперь я умираю от жажды. Может, у тебя найдётся немного золотых монет, чтобы купить мне стакан молока?"
+    ],
+    [
+      "A new order has risen in the kingdom, and all elves are being captured and tortured.",
+      "В королевстве возник новый орден, который хватает и пытает всех эльфов."
+    ],
+    [
+      "A painting representing the sacred gesture! It is recommended to make this pose once a day.",
+      "Картина, изображающая священный жест! Рекомендуется принимать эту позу раз в день."
+    ],
+    [
+      "A phony one?",
+      "Подделка?"
+    ],
+    [
+      "A potion that looks like a Slime. Its effect is unknown.",
+      "Зелье, похожее на слизня. Его эффект неизвестен."
+    ],
+    [
+      "A rare and exclusive cat, only true heroes own one. <color=green>(+2 LIFE permanently.)</color>",
+      "Редкий и эксклюзивный кот — такой есть только у настоящих героев. <color=green>(Навсегда: +2 к ЖИЗНИ.)</color>"
+    ],
+    [
+      "A rare piece, handle with care and love. Just don't wear them...",
+      "Редкая вещица, обращайся с ней бережно и с любовью. Только не надевай её..."
+    ],
+    [
+      "A rare piece, take care of it with great care and love.",
+      "Редкая вещица. Береги её с особой заботой и любовью."
+    ],
+    [
+      "A rare sweet made by the Elf Goddess herself. It will evolve your pet. (It can only evolve once)",
+      "Редкая сладость, созданная самой Богиней эльфов. Она эволюционирует твоего питомца. (Эволюция возможна только один раз.)"
+    ],
+    [
+      "A red dragon burned my hometown",
+      "Красный дракон сжёг мой родной город."
+    ],
+    [
+      "A regular old anvil for hammering out all your ordinary weapons",
+      "Обычная старая наковальня для ковки самого обычного оружия."
+    ],
+    [
+      "A shoe to make people think you have friends and receive visitors.",
+      "Ботинок, благодаря которому люди подумают, что у тебя есть друзья и к тебе приходят гости."
+    ],
+    [
+      "A sink with more work and copper details.",
+      "Раковина с более сложной отделкой и медными деталями."
+    ],
+    [
+      "A statue made of diamond, perfect! I will provide it.",
+      "Статуя из алмаза — идеально! Я её предоставлю."
+    ],
+    [
+      "A statue made of gold, perfect! I will provide it.",
+      "Статуя из золота — идеально! Я её предоставлю."
+    ],
+    [
+      "A student",
+      "Студент"
+    ],
+    [
+      "A suspiciously pristine chest in an abandoned library screams \"trap\"",
+      "Подозрительно чистый сундук в заброшенной библиотеке так и кричит: «Ловушка!»"
+    ],
+    [
+      "A totem",
+      "Тотем"
     ]
   ]
 }
