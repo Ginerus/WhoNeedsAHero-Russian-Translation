@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 4998,
+  "translated_entries": 5048,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -19996,6 +19996,206 @@
     [
       "You give 'em a hand, and they want the whole arm. Geez.",
       "Помогаешь им, а они уже требуют всю руку. Ну и ну."
+    ],
+    [
+      "You go for the friendly approach but end up slipping on the snot dripping from Charlotte's nose. She bolts, probably mortified by her nasal mishap.",
+      "Ты решаешь подойти по-дружески, но поскальзываешься на соплях, стекающих из носа Шарлотты. Она убегает, вероятно, смущённая своим носовым конфузом."
+    ],
+    [
+      "You got defeated, with a deity so powerful, legends of the 10 universes pale in comparison. Nearing the broken chalice, you wished for a single drop. Hidden at its base was a splash of red. Hoping against hope, you downed it, but to no avail. Turns out, it was just postpartum cow blood.",
+      "Ты потерпел поражение от божества такой силы, что легенды десяти вселенных меркнут перед ним. Подойдя к разбитой чаше, ты загадал желание — хотя бы одну каплю. У её основания скрывалось немного красной жидкости. Ты выпил её, надеясь на чудо, но ничего не произошло. Оказалось, это была всего лишь кровь коровы после родов."
+    ],
+    [
+      "You got the password wrong, and all the treasures have been destroyed.",
+      "Ты ввёл неверный пароль, и все сокровища были уничтожены."
+    ],
+    [
+      "You got this!",
+      "Ты справишься!"
+    ],
+    [
+      "You grasp the sheath of the sword with both hands only to get burned. What the hell were you thinking?",
+      "Ты хватаешься обеими руками за ножны меча и обжигаешься. О чём ты вообще думал?"
+    ],
+    [
+      "You guys decide",
+      "Решайте сами"
+    ],
+    [
+      "You have already destroyed 2 totems, right? But as long as 1 totem remains, the portal will continue to open. Quick, find the last totem or we will have a bloodbath in the city.",
+      "Ты уже уничтожил два тотема, верно? Но пока остаётся хотя бы один, портал продолжит открываться. Скорее, найди последний тотем, иначе в городе начнётся кровавая бойня."
+    ],
+    [
+      "You have already exceeded your daily quest limit.",
+      "Ты уже достиг дневного лимита заданий."
+    ],
+    [
+      "You have courage, but there is nothing you can do! Just keep walking and don't look up.",
+      "Ты храбрый, но ничего не можешь поделать! Просто продолжай идти и не поднимай голову."
+    ],
+    [
+      "You have failed too many attempts to redeem codes... Try again in 5 minutes.",
+      "Ты слишком много раз ошибся при активации кодов... Попробуй снова через 5 минут."
+    ],
+    [
+      "You have finally found the third magic totem. Eagerly, you run towards the totem to deliver your final blow and save the kingdom! But you forgot that there was a banana peel in front of you. You slide on the peel and fall on your back, and your sword is thrown away. You get up quickly to pick up your sword, but now it was too late, the portal is finally open. A red creature with several eyes is emerging from the portal.",
+      "Ты наконец нашёл третий магический тотем. В предвкушении победы ты бросаешься к нему, чтобы нанести последний удар и спасти королевство! Но ты забыл, что перед тобой лежала банановая кожура. Ты поскальзываешься, падаешь на спину, и меч вылетает из рук. Ты быстро поднимаешься, чтобы подобрать его, но уже слишком поздно: портал наконец открылся. Из него появляется красное существо с множеством глаз."
+    ],
+    [
+      "You have finished Act 1 (1/2). Congratulations hero! To be honest, I didn't think you'd make it this far...",
+      "Ты завершил Акт 1 (1/2). Поздравляю, герой! Честно говоря, я не думал, что ты зайдёшь так далеко..."
+    ],
+    [
+      "You have found the first magic totem. A dark energy emanates from him, as if he wants to suck your soul. You then quickly draw your sword and with a single strike, you destroy the first totem.",
+      "Ты нашёл первый магический тотем. От него исходит тёмная энергия, словно он пытается высосать твою душу. Ты быстро выхватываешь меч и одним ударом уничтожаешь тотем."
+    ],
+    [
+      "You have found the second magic totem. You then quickly draw your sword and with a single strike, you destroy the second totem.",
+      "Ты нашёл второй магический тотем. Ты быстро выхватываешь меч и одним ударом уничтожаешь его."
+    ],
+    [
+      "You have guts for a frightened kitten!",
+      "Вот уж храбрец — прямо испуганный котёнок!"
+    ],
+    [
+      "You have more to do and keep walking.",
+      "Тебе ещё многое предстоит сделать. Продолжай идти."
+    ],
+    [
+      "You have more to do and keep walking. The portal is finally open and a red creature with several eyes is emerging from the portal.",
+      "Тебе ещё многое предстоит сделать. Продолжай идти. Портал наконец открылся, и из него появляется красное существо с множеством глаз."
+    ],
+    [
+      "You have my word",
+      "Да́ю тебе слово"
+    ],
+    [
+      "You have no choice! I'm PhereTheQueen, and all your diamonds are mine now!",
+      "У тебя нет выбора! Я PhereTheQueen, и теперь все твои бриллианты принадлежат мне!"
+    ],
+    [
+      "You have no choice, human!",
+      "У тебя нет выбора, человек!"
+    ],
+    [
+      "You have no choice, human! Just go straight ahead, I created a portal for you!",
+      "У тебя нет выбора, человек! Просто иди прямо, я создал для тебя портал!"
+    ],
+    [
+      "You have no choice, they are coming! Get ready!",
+      "У тебя нет выбора, они уже идут! Приготовься!"
+    ],
+    [
+      "You have no choice, you are one of the most awaited hero of the tournament… So good luck…",
+      "У тебя нет выбора: ты один из самых ожидаемых героев турнира... Так что удачи..."
+    ],
+    [
+      "You have perished",
+      "Ты погиб"
+    ],
+    [
+      "You have {furniture_count} furniture. Reach {house_fame} fame to win a house.",
+      "У тебя {furniture_count} предметов мебели. Достигни {house_fame} славы, чтобы получить дом."
+    ],
+    [
+      "You haven't heard of it? It seems that the greatest hero of all, Parge Lenis, will also be participating.",
+      "Ты ещё не слышал? Похоже, величайший герой всех времён, Парге Ленис, тоже будет участвовать."
+    ],
+    [
+      "You heartless bitch!",
+      "Бессердечная стерва!"
+    ],
+    [
+      "You hold the egg in your hand, encouraging it to trust in its own potential, then launch it skyward with all your might. The egg cracks open, and its first steps become \"my first flight.\" From then on, it was all about the airtime.",
+      "Ты держишь яйцо в руках, убеждая его поверить в собственные силы, а затем изо всех сил подбрасываешь в небо. Скорлупа трескается, и вместо первых шагов оно совершает «первый полёт». С тех пор главное для него — время в воздухе."
+    ],
+    [
+      "You hop on like a natural rider. Now you and Charlotte are buddies, ready to tour the kingdom.",
+      "Ты запрыгиваешь на неё так, словно всю жизнь занимался верховой ездой. Теперь вы с Шарлоттой друзья и готовы объехать всё королевство."
+    ],
+    [
+      "You humans are so fragile and worthless, getting smaller and smaller.",
+      "Вы, люди, такие хрупкие и никчёмные, и становитесь всё меньше и меньше."
+    ],
+    [
+      "You humans are so tiny, spotting you is a challenge.",
+      "Вы, люди, такие крошечные, что заметить вас — целая задача."
+    ],
+    [
+      "You just can't smell secretly...",
+      "Ты просто не умеешь незаметно принюхиваться..."
+    ],
+    [
+      "You just have to cry in a fetal position at the seashore and we'll appear. Most travelers cross the ocean this way...",
+      "Тебе нужно всего лишь свернуться калачиком на берегу моря и поплакать — и мы появимся. Большинство путешественников пересекают океан именно так..."
+    ],
+    [
+      "You just walk in a straight line and you will find him. See you.",
+      "Просто иди прямо и найдёшь его. До встречи."
+    ],
+    [
+      "You know any available Dwarf ladies I could meet? Some genius decided to wipe out the last family of Dwarf Trolls.",
+      "Ты не знаешь свободных девушек-гномов, с которыми я мог бы познакомиться? Какой-то гений решил уничтожить последнюю семью гномов-троллей."
+    ],
+    [
+      "You know the deal, 111 souls for a +1 strength boost.",
+      "Ты знаешь условия сделки: 111 душ за +1 к силе."
+    ],
+    [
+      "You know the drill, right? I snatch up everyone's beauty for me. Every glimpse, every look just adds to my glow.",
+      "Ты ведь знаешь, как всё устроено? Я забираю себе красоту каждого. Каждый взгляд, каждое зрительное впечатление лишь усиливает моё сияние."
+    ],
+    [
+      "You know the drill, watch a video and help out that asshole creator. Otherwise, it's game over, and you'll have to start a new game.",
+      "Ты знаешь, что делать: посмотри видео и помоги этому придурку-разработчику. Иначе игра окончена, и придётся начинать заново."
+    ],
+    [
+      "You know why a succubus wear a blindfold?",
+      "Знаешь, почему суккубы носят повязку на глазах?"
+    ],
+    [
+      "You know, you've got that charming angel-from-above vibe.",
+      "Знаешь, от тебя исходит очаровательная аура ангела с небес."
+    ],
+    [
+      "You look around and find a stone hammer. As you have never used one before, when you hit with the hammer, you get out of balance, and end up hitting the wrong way. The ice does not break, but the impact is still great and causes some of the ice to shatter and hit your face. Seconds later the whole ice breaks, leaving the fisherman's son in pieces. You get hurt with a scar on your face.",
+      "Оглянувшись, ты находишь каменный молот. Поскольку раньше ты им не пользовался, при ударе теряешь равновесие и бьёшь не туда. Лёд не раскалывается, но удар всё же достаточно силён: осколки льда разлетаются и попадают тебе в лицо. Через несколько секунд весь лёд рушится, оставляя сына рыбака разорванным на куски. Ты получаешь ранение и шрам на лице."
+    ],
+    [
+      "You look around to prevent anyone from seeing you. The blood is still fresh, it looks like it was recently killed. You search all his pockets and luckily you find 300 gold coins. You get up and leave as if nothing has happened.",
+      "Ты оглядываешься, чтобы убедиться, что никто тебя не видит. Кровь ещё свежая, похоже, его убили совсем недавно. Ты обыскиваешь все карманы и, к счастью, находишь 300 золотых монет. Затем встаёшь и уходишь, будто ничего не произошло."
+    ],
+    [
+      "You look so tired adventurer...Do you know about Dream Therapy?",
+      "Ты выглядишь таким уставшим, искатель приключений... Слышал о терапии сновидениями?"
+    ],
+    [
+      "You lost? Not to worry, we'll get through this together! We just gotta train a bit more, I can help you with that.",
+      "Ты проиграл? Не переживай, мы справимся вместе! Нам просто нужно ещё немного потренироваться. Я могу тебе с этим помочь."
+    ],
+    [
+      "You lost? You really are the weakest ever. But nothing money can't fix! 1000 gold coins and I'll classify you for the next round.",
+      "Ты проиграл? Ты и правда самый слабый из всех. Но деньги могут всё исправить! 1000 золотых монет — и я проведу тебя в следующий раунд."
+    ],
+    [
+      "You make a sacred gesture to the sun, and the armor opens! You are the chosen one!",
+      "Ты совершаешь священный жест в сторону солнца, и броня открывается! Ты избранный!"
+    ],
+    [
+      "You married a mermaid! Would it be a dream? Maybe you should call the fisherman to show him. <color=green>(+5 followers +20 gold coins per day)</color>",
+      "Ты женился на русалке! Неужели это сон? Может, стоит позвать рыбака и показать ему. <color=green>(+5 последователей и +20 золотых монет в день)</color>"
+    ],
+    [
+      "You may already have a full belly, but you don't know what you're missing!",
+      "Возможно, ты уже сыт, но даже не представляешь, чего себя лишаешь!"
+    ],
+    [
+      "You mention that your body is made up of 70% water and she decides to follow you.",
+      "Ты упоминаешь, что твоё тело на 70% состоит из воды, и она решает последовать за тобой."
+    ],
+    [
+      "You might as well take a seat.",
+      "Можешь пока присесть."
     ]
   ]
 }
