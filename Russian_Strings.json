@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 2854,
+  "translated_entries": 2904,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -11420,6 +11420,206 @@
     [
       "LEVEL:",
       "УРОВЕНЬ:"
+    ],
+    [
+      "LIGHT YAGAMI",
+      "ЛАЙТ ЯГАМИ"
+    ],
+    [
+      "LISTEN UP, and listen good!... gulp... gulp...gulp... I ain't sayin' this twice.",
+      "СЛУШАЙ ВНИМАТЕЛЬНО!... Глоть... глоть... глоть... Я повторять не буду."
+    ],
+    [
+      "LIVE WITH HER",
+      "ЖИТЬ С НЕЙ"
+    ],
+    [
+      "LOL",
+      "АХАХ"
+    ],
+    [
+      "LONG LIVE TO THE NEW KING",
+      "ДА ЗДРАВСТВУЕТ НОВЫЙ КОРОЛЬ"
+    ],
+    [
+      "LOOK CLOSE!",
+      "СМОТРИ ВНИМАТЕЛЬНО!"
+    ],
+    [
+      "LOOOOOOOL",
+      "АХАХАХАХА"
+    ],
+    [
+      "LOoooool",
+      "Аха-ха-ха"
+    ],
+    [
+      "LUFFYYY ZORO CHOPPER SANJI BROOK",
+      "ЛУФФИ, ЗОРО, ЧОППЕР, САНДЖИ, БРУК"
+    ],
+    [
+      "La la la la la la!",
+      "Ла-ла-ла-ла-ла-ла!"
+    ],
+    [
+      "Lacking in the healing magic department, eh? But hey, your real wish to lend a hand makes the big Jesus pop up and zap her back to health. She'll be up and running once the holy magic starts working its wonders.",
+      "С целительной магией у тебя, похоже, туго, да? Но искреннее желание помочь творит чудеса: сам Иисус является и возвращает её к жизни. Как только святая магия подействует, она снова будет на ногах."
+    ],
+    [
+      "Lady",
+      "Леди"
+    ],
+    [
+      "Large Bookshelf",
+      "Большой книжный шкаф"
+    ],
+    [
+      "Large Chandelier",
+      "Большая люстра"
+    ],
+    [
+      "Large Wardrobe.",
+      "Большой гардероб."
+    ],
+    [
+      "Last living Dwarf Troll family",
+      "Последняя живая семья гномов-троллей"
+    ],
+    [
+      "Later we will have a party, drink goat blood and torture some humans. Would you like to join? I can buy a ticket for you.",
+      "Позже мы устроим вечеринку, попьём козьей крови и пытаем немного людей. Хочешь присоединиться? Я могу купить тебе билет."
+    ],
+    [
+      "Latire",
+      "Латире"
+    ],
+    [
+      "Latire latiremo",
+      "Латире латиремо"
+    ],
+    [
+      "Lava Elder",
+      "Лавовый старейшина"
+    ],
+    [
+      "Leader of the Assassins' Clan",
+      "Глава клана ассасинов"
+    ],
+    [
+      "Leave him!",
+      "Оставь его!"
+    ],
+    [
+      "Leave it to me! And always remember… I can breastfeed you whenever you want.",
+      "Предоставь это мне! И всегда помни... я могу покормить тебя грудью, когда захочешь."
+    ],
+    [
+      "Leave it to me, it'll look like a workplace accident.",
+      "Предоставь это мне, всё будет выглядеть как несчастный случай на производстве."
+    ],
+    [
+      "Leave me alone.",
+      "Оставь меня в покое."
+    ],
+    [
+      "Leaving already? Please don't, I feel so alone down here.",
+      "Уже уходишь? Пожалуйста, не надо. Здесь мне так одиноко."
+    ],
+    [
+      "Left",
+      "Лево"
+    ],
+    [
+      "Legendary Amulet",
+      "Легендарный амулет"
+    ],
+    [
+      "Legendary Armor",
+      "Легендарная броня"
+    ],
+    [
+      "Legendary Armor of the Sun God",
+      "Легендарная броня Бога Солнца"
+    ],
+    [
+      "Legendary Chest",
+      "Легендарный сундук"
+    ],
+    [
+      "Legendary Forge Amulet",
+      "Легендарный кузнечный амулет"
+    ],
+    [
+      "Legendary Forge Master",
+      "Легендарный Мастер кузни"
+    ],
+    [
+      "Leprous Plebeian",
+      "Прокажённый простолюдин"
+    ],
+    [
+      "Let go",
+      "Отпусти"
+    ],
+    [
+      "Let him go",
+      "Отпусти его"
+    ],
+    [
+      "Let him go? What are you talking about? We still don't know the location...",
+      "Отпустить его? О чём ты говоришь? Мы ведь до сих пор не знаем местоположение..."
+    ],
+    [
+      "Let me come up with something deliciously evil for us to get up to.",
+      "Дай-ка я придумаю для нас что-нибудь восхитительно злодейское."
+    ],
+    [
+      "Let me help you",
+      "Позволь мне помочь тебе"
+    ],
+    [
+      "Let me know if you change your mind.",
+      "Дай мне знать, если передумаешь."
+    ],
+    [
+      "Let me see... hmmm... this is quite peculiar.",
+      "Дай-ка посмотреть... хммм... весьма необычно."
+    ],
+    [
+      "Let me start on the testing, and you'll be briefed once done.",
+      "Позволь мне начать испытания, а когда закончу, я обо всём тебе расскажу."
+    ],
+    [
+      "Let me taste some of that little ass.",
+      "Дай мне попробовать эту маленькую попку."
+    ],
+    [
+      "Let's be honest! if you dont destroy all totems, I don't think you can defeat the Soul Eater.",
+      "Давай начистоту! Если ты не уничтожишь все тотемы, вряд ли сможешь победить Пожирателя душ."
+    ],
+    [
+      "Let's call it quits, you're more of a hero than a villain.",
+      "Давай закончим на этом. Ты скорее герой, чем злодей."
+    ],
+    [
+      "Let's celebrate then! A round of beer for them, you're paying this time!",
+      "Тогда давай отпразднуем! Им всем по кружке пива, а в этот раз платишь ты!"
+    ],
+    [
+      "Let's go",
+      "Пойдём"
+    ],
+    [
+      "Let's go!",
+      "Вперёд!"
+    ],
+    [
+      "Let's hold off; prying eyes could be upon us. Yet, I'm aware of a secluded spot.",
+      "Давай повременим: за нами могут наблюдать. Хотя я знаю одно укромное местечко."
+    ],
+    [
+      "Let's move, time's of the essence.",
+      "Пошли, время не ждёт."
     ]
   ]
 }
