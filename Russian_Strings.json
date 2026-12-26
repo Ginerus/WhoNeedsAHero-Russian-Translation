@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 5948,
+  "translated_entries": 5998,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -23796,6 +23796,206 @@
     [
       "uos mi lovmiao god oasda bye",
       "uos mi lovmiao god oasda bye"
+    ],
+    [
+      "very expensive",
+      "Очень дорого"
+    ],
+    [
+      "very fishy",
+      "Очень подозрительно"
+    ],
+    [
+      "very suspicious",
+      "Очень подозрительно"
+    ],
+    [
+      "visit me in my dream",
+      "Навести меня во сне"
+    ],
+    [
+      "visit mee",
+      "Навести меня"
+    ],
+    [
+      "waa...wahhh wahhh wahhh!",
+      "Уа... уааа уааа уааа!"
+    ],
+    [
+      "wanna taste my mumu?",
+      "Хочешь попробовать моё му-му?"
+    ],
+    [
+      "want a brother too",
+      "Тоже хочешь брата?"
+    ],
+    [
+      "want to sit on his swoord of light",
+      "Хочу сесть на его меч света."
+    ],
+    [
+      "wanted for over 10,000 downed doggies",
+      "Разыскивается за более чем 10 000 убитых собачек."
+    ],
+    [
+      "wanted to play all day long",
+      "Хотел играть весь день напролёт."
+    ],
+    [
+      "war",
+      "Война"
+    ],
+    [
+      "watch your head",
+      "Береги голову"
+    ],
+    [
+      "we are fucked",
+      "Нам конец"
+    ],
+    [
+      "we believe in you",
+      "Мы верим в тебя"
+    ],
+    [
+      "we doing it?",
+      "Мы это делаем?"
+    ],
+    [
+      "we must put him down",
+      "Нам нужно его прикончить."
+    ],
+    [
+      "we need a shovel",
+      "Нам нужна лопата"
+    ],
+    [
+      "we offing her or adopting her?",
+      "Мы её прикончим или удочерим?"
+    ],
+    [
+      "we should pray",
+      "Нам следует помолиться."
+    ],
+    [
+      "we're fucked",
+      "Нам конец"
+    ],
+    [
+      "we're screwed",
+      "Нам крышка"
+    ],
+    [
+      "well-groomed rear, that's the ticket",
+      "Вот это ухоженная задница — то, что надо."
+    ],
+    [
+      "we’re all gonna die",
+      "Мы все умрём"
+    ],
+    [
+      "we’re deads",
+      "Мы трупы"
+    ],
+    [
+      "whaaaaaaaaaaaaaaaa",
+      "ЧТОООООООООООООО"
+    ],
+    [
+      "whaat?",
+      "Чего-о?"
+    ],
+    [
+      "what",
+      "Что"
+    ],
+    [
+      "what a big tail she has!",
+      "Какой у неё большой хвост!"
+    ],
+    [
+      "what a bulge!",
+      "Вот это выпуклость!"
+    ],
+    [
+      "what a cutie badoodie",
+      "Какая милая попочка!"
+    ],
+    [
+      "what a filthy pig",
+      "Какая грязная свинья"
+    ],
+    [
+      "what a lazy guard",
+      "Какой ленивый стражник"
+    ],
+    [
+      "what a sly goat",
+      "Какой хитрый козёл"
+    ],
+    [
+      "what are you doing?",
+      "Что ты делаешь?"
+    ],
+    [
+      "what is he doing?",
+      "Что он делает?"
+    ],
+    [
+      "what is this",
+      "Что это"
+    ],
+    [
+      "what the father is doing on hell?",
+      "Что отец делает в аду?"
+    ],
+    [
+      "what the fuck",
+      "Какого чёрта"
+    ],
+    [
+      "what the heck is this",
+      "Что это, чёрт возьми?"
+    ],
+    [
+      "what's even a vacation?",
+      "Что вообще такое отпуск?"
+    ],
+    [
+      "what's he?",
+      "Кто он?"
+    ],
+    [
+      "what's that? Hahaha",
+      "Что это? Ха-ха-ха"
+    ],
+    [
+      "what?",
+      "Что?"
+    ],
+    [
+      "what? Really?",
+      "Что? Правда?"
+    ],
+    [
+      "what? he’s mad",
+      "Что? Он злится?"
+    ],
+    [
+      "what??",
+      "Что??"
+    ],
+    [
+      "what???",
+      "Что???"
+    ],
+    [
+      "whatever, I'm gonna shoot my shot",
+      "Ладно, рискну."
+    ],
+    [
+      "whats the secret",
+      "В чём секрет?"
     ]
   ]
 }
