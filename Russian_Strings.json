@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 5148,
+  "translated_entries": 5198,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -20596,6 +20596,206 @@
     [
       "You're right, we shouldn't be playing with black magic.",
       "Ты прав, нам не стоит играть с чёрной магией."
+    ],
+    [
+      "You're right, we shouldn't worry about the future. We have to live in the moment! See you later, adventurer!",
+      "Ты прав, не стоит беспокоиться о будущем. Нужно жить настоящим! До встречи, искатель приключений!"
+    ],
+    [
+      "You're spot on; don't want to get all power-drunk.",
+      "Ты совершенно прав. Не стоит терять голову от собственной силы."
+    ],
+    [
+      "You're such a coward! Here, it's all I have!",
+      "Ну и трус же ты! Вот, это всё, что у меня есть!"
+    ],
+    [
+      "You're the third person today to unearth me...so I'll say it one last time...",
+      "Ты уже третий за сегодня, кто меня откопал... Так что повторю в последний раз..."
+    ],
+    [
+      "You're way cooler than him, but sadly 10 gems have vanished.",
+      "Ты гораздо круче него, но, к сожалению, пропало 10 самоцветов."
+    ],
+    [
+      "You've defeated the first two Gods, now only three remain. You can continue playing to tie up any loose ends.",
+      "Ты победил первых двух богов, осталось всего трое. Можешь продолжить игру и завершить все оставшиеся дела."
+    ],
+    [
+      "You've defeated the kitten, our past Assassins' Clan leader, putting me in your debt.",
+      "Ты победил котёнка, нашего бывшего главу клана ассасинов, и теперь я у тебя в долгу."
+    ],
+    [
+      "You've discovered the Tower of Happiness, but it seems to be guarded by some high-level arcane magic.",
+      "Ты обнаружил Башню Счастья, но, похоже, она защищена мощной магией высокого уровня."
+    ],
+    [
+      "You've discovered the legendary, the unparalleled, the greatest treasure in the entire world.",
+      "Ты обнаружил легендарное, непревзойдённое, величайшее сокровище во всём мире."
+    ],
+    [
+      "You've got one shot. If you flub the password, all the legendary treasures I'm safeguarding will be obliterated.",
+      "У тебя всего одна попытка. Если ошибёшься с паролем, все легендарные сокровища, которые я охраняю, будут уничтожены."
+    ],
+    [
+      "You've got this wholesome, glowing vibe that I can't help but feel.",
+      "От тебя исходит такая добрая, сияющая аура, что я не могу её не ощущать."
+    ],
+    [
+      "You've mentioned before",
+      "Ты уже упоминал об этом."
+    ],
+    [
+      "You? HAHAHAHAHA! I like your courage. But you better leave it to the Knights of the Kingdom.",
+      "Ты? ХАХАХАХА! Мне нравится твоя смелость. Но лучше оставь это рыцарям королевства."
+    ],
+    [
+      "Young, wild, and living free? That's a vibe I can get behind.",
+      "Молодой, дерзкий и свободный? Вот такой образ мне по душе."
+    ],
+    [
+      "Your Dwarf deserves a treat; every hit is a critical! <color=#076d0c><size=35>100% CRITICAL CHANCE</size></color>",
+      "Твой гном заслуживает награды: каждый удар становится критическим! <color=#076d0c><size=35>100% ШАНС КРИТИЧЕСКОГО УДАРА</size></color>"
+    ],
+    [
+      "Your antics are... interesting. Maybe I've munched all your brainy snacks already?",
+      "Твои выходки... интересны. Может, я уже съел все твои мозговые вкусняшки?"
+    ],
+    [
+      "Your backpack",
+      "Твой рюкзак"
+    ],
+    [
+      "Your boldness intrigues me. You truly believe you can free this kingdom from ignorance?",
+      "Твоя смелость меня заинтриговала. Ты действительно веришь, что сможешь избавить это королевство от невежества?"
+    ],
+    [
+      "Your brain is now made of gold. You're now a walking safe, making you 100kg heavier but doubling your coin earnings from defeated monsters.",
+      "Теперь твой мозг сделан из золота. Ты превратился в ходячий сейф: стал тяжелее на 100 кг, зато получаешь вдвое больше монет за побеждённых монстров."
+    ],
+    [
+      "Your coolness exceeds his by far, but this time, sadly, thirty rubies have gone missing.",
+      "Ты гораздо круче него, но на этот раз, к сожалению, пропало тридцать рубинов."
+    ],
+    [
+      "Your divine audience is up. Time to fork over any neurons you've got left.",
+      "Твоё божественное представление окончено. Пора отдать последние оставшиеся нейроны."
+    ],
+    [
+      "Your fame is high, people are starting to follow you.",
+      "Твоя слава растёт, люди начинают следовать за тобой."
+    ],
+    [
+      "Your fame is low, people don't like you.",
+      "Твоя слава падает, люди тебя не любят."
+    ],
+    [
+      "Your fellow adventurers won't stop chasing me, it's time for me to defend myself! How 'bout lendin' me some coin for a shield?",
+      "Твои товарищи-искатели приключений не перестают меня преследовать. Пора защищаться! Не одолжишь немного монет на щит?"
+    ],
+    [
+      "Your followers dug me up, but we were attacked by a horde of skeletons. Unfortunately, one of them died.",
+      "Твои последователи откопали меня, но на нас напала орда скелетов. К сожалению, один из них погиб."
+    ],
+    [
+      "Your generosity knows no bounds, stranger",
+      "Твоя щедрость не знает границ, незнакомец."
+    ],
+    [
+      "Your global ranking:",
+      "Твой мировой рейтинг:"
+    ],
+    [
+      "Your head",
+      "Твоя голова"
+    ],
+    [
+      "Your house won't clean itself. Put on the apron and release the housekeeper that lives inside of you.",
+      "Твой дом сам себя не уберёт. Надевай фартук и пробуди в себе хозяйку."
+    ],
+    [
+      "Your humility knows no bounds!",
+      "Твоё смирение не знает границ!"
+    ],
+    [
+      "Your move, partner. I've held up my end, time to show you're with me.",
+      "Твой ход, напарник. Я свою часть выполнил, теперь покажи, что ты со мной."
+    ],
+    [
+      "Your muscles are overloaded and your veins don't know which way to pump blood anymore. (-5 STR, and you walk 50% slower temporarily.)",
+      "Твои мышцы перегружены, а вены уже не понимают, в какую сторону качать кровь. (Временно: -5 к СИЛЕ, скорость ходьбы снижена на 50%.)"
+    ],
+    [
+      "Your new opponent will be the heroine of the Orcs, good luck.",
+      "Твоим новым противником станет героиня орков. Удачи!"
+    ],
+    [
+      "Your next fight is tomorrow! I just hope you saved some potions in there. Good luck, you're going to need it!",
+      "Твой следующий бой состоится завтра! Надеюсь, ты припас несколько зелий. Удачи, она тебе понадобится!"
+    ],
+    [
+      "Your peeps seem to be complaining they ain't got good gear. Maybe you should stop being a cheapskate and toss 'em some coins to buy something better.",
+      "Похоже, твои ребята жалуются, что у них плохое снаряжение. Может, хватит жадничать и дашь им немного монет на что-нибудь получше?"
+    ],
+    [
+      "Your problem then.",
+      "Тогда это твоя проблема."
+    ],
+    [
+      "Your quests now give 4 times more reward points, and double the daily mission limit to 6/6.",
+      "Теперь за задания ты получаешь в 4 раза больше очков награды, а дневной лимит заданий увеличен вдвое — до 6/6."
+    ],
+    [
+      "Your sanity is questionable, as you opt to take the flaming poster. As it burns and scorches your fingers, you manage to read part of it: \"EXTRA EXTRA, everyone who married the princess disappeared, and now she wants a new prince charming!.....Appear in 3 days at the....\" The poster disintegrates before you can finish reading. You continue your journey with burned fingers.",
+      "Твоё здравомыслие вызывает сомнения: ты решаешь забрать горящий плакат. Он обжигает пальцы, но тебе удаётся прочитать часть текста: «СРОЧНЫЕ НОВОСТИ! Все, кто женился на принцессе, исчезли, и теперь она ищет нового прекрасного принца!.....Явиться через 3 дня к...» Плакат рассыпается в пепел, прежде чем ты успеваешь дочитать. Ты продолжаешь путь с обожжёнными пальцами."
+    ],
+    [
+      "Your secret's tucked away with me. But hey, who needs the Chalice of Rebirth to beat you, right?",
+      "Твой секрет останется при мне. Но эй, кому нужна Чаша Возрождения, чтобы победить тебя, верно?"
+    ],
+    [
+      "Your snake",
+      "Твоя змея"
+    ],
+    [
+      "Your stench is so foul that not even your most loyal companion can stand to be near. You've temporarily lost your Mascot.",
+      "От тебя так ужасно воняет, что даже самый верный спутник не может находиться рядом. Ты временно потерял своего талисмана."
+    ],
+    [
+      "Your veins pulse and your muscles seem to have come to life. +10 STR and +30 HP temporarily, causing exhaustion afterwards.",
+      "Твои вены пульсируют, а мышцы словно оживают. Временно: +10 к СИЛЕ и +30 к ЗДОРОВЬЮ, после чего наступает истощение."
+    ],
+    [
+      "You’re as dumb as a door. And guess what? I’m the door here…",
+      "Ты тупой как дверь. И знаешь что? Здесь дверь — это я..."
+    ],
+    [
+      "You’re not ready for the truth, that’s what it is.",
+      "Ты просто не готов к правде. Вот и всё."
+    ],
+    [
+      "You’re so dead",
+      "Тебе конец"
+    ],
+    [
+      "Yuck...",
+      "Фу..."
+    ],
+    [
+      "Yuno",
+      "Юно"
+    ],
+    [
+      "Yup, a certified knockoff",
+      "Ага, стопроцентная подделка."
+    ],
+    [
+      "Zek, the Beast Titan",
+      "Зек, Титан-Зверь"
+    ],
+    [
+      "Zen'uh,",
+      "Зен'у,"
     ]
   ]
 }
