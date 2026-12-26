@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 3104,
+  "translated_entries": 3152,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -12420,6 +12420,198 @@
     [
       "Me? I didn't do anything... Please don't hurt me! Here, take this golden ruby I found, that's all I have.",
       "Я? Я ничего не делал... Пожалуйста, не причиняй мне вреда! Вот, возьми этот золотой рубин, который я нашёл. Это всё, что у меня есть."
+    ],
+    [
+      "Meant to be savored, not chewed.",
+      "Это нужно смаковать, а не жевать."
+    ],
+    [
+      "Meanwhile, the alchemist continues to roam free in the kingdom, but you have more important things to deal with. After all, you need to face the Gods and become the strongest!",
+      "Тем временем алхимик всё ещё разгуливает на свободе по королевству, но у тебя есть дела поважнее. В конце концов, тебе предстоит сразиться с богами и стать сильнейшим!"
+    ],
+    [
+      "Meditate",
+      "Медитировать"
+    ],
+    [
+      "Medium Bookshelf",
+      "Средний книжный шкаф"
+    ],
+    [
+      "Merchant",
+      "Торговец"
+    ],
+    [
+      "Mermaid Milk",
+      "Молоко русалки"
+    ],
+    [
+      "Mermaid cut in half",
+      "Русалка, разрезанная пополам"
+    ],
+    [
+      "Mermaid with legs",
+      "Русалка с ногами"
+    ],
+    [
+      "Meruem?",
+      "Меруэм?"
+    ],
+    [
+      "Milk Money",
+      "Деньги на молоко"
+    ],
+    [
+      "Milk the Mermaid",
+      "Подоить русалку"
+    ],
+    [
+      "Millenial",
+      "Тысячелетний"
+    ],
+    [
+      "Mimic",
+      "Мимик"
+    ],
+    [
+      "Mimic and Helga",
+      "Мимик и Хельга"
+    ],
+    [
+      "Mimic is you??? Perfect to put in front of the house to catch sneaky thief...",
+      "Мимик — это ты??? Отлично подойдёт, чтобы поставить перед домом и ловить хитрых воров..."
+    ],
+    [
+      "Mimic's cousin",
+      "Двоюродный брат мимика"
+    ],
+    [
+      "Mind Reading Skill",
+      "Навык чтения мыслей"
+    ],
+    [
+      "Mind lending a hand?",
+      "Не поможешь?"
+    ],
+    [
+      "Mine Them Hahaha!",
+      "Добудь их, ха-ха-ха!"
+    ],
+    [
+      "Mirrors don't lie...",
+      "Зеркала не лгут..."
+    ],
+    [
+      "Mister adventurer, I feel sooooo aloone. Do you haffa a coin for me to buy an ice cweam? pleaseeeee",
+      "Господин искатель приключений, мне та-а-ак одиноко. Не найдётся ли у вас монетки на моро-о-оженое? Пожа-а-алуйста."
+    ],
+    [
+      "Mmmmmmmmmmmm …… ... huuuuuuuuuuuuuuuuuuu …… ..mmmmmmmmmmmmmmmmmm (I think he's looking for someone, maybe whoever did this to him)",
+      "Мммммммммм …… ... уууууууууууууууууу …… ..мммммммммммммммм (Кажется, он кого-то ищет. Может, того, кто это с ним сделал.)"
+    ],
+    [
+      "Mom",
+      "Мама"
+    ],
+    [
+      "Mom told me to be nice, but Daddy told me to be mean. Who do I listen to?",
+      "Мама велела мне быть добрым, а папа — злым. Кого мне слушать?"
+    ],
+    [
+      "Mom will also participate and she is the heroine of the Orc Kingdom.",
+      "Мама тоже будет участвовать, ведь она героиня Королевства орков."
+    ],
+    [
+      "Mommy Stone",
+      "Каменная мамочка"
+    ],
+    [
+      "Monarch of Shadow",
+      "Повелитель теней"
+    ],
+    [
+      "Money",
+      "Деньги"
+    ],
+    [
+      "Monsters? I've got the prince card. They wouldn't dare.",
+      "Монстры? У меня есть карта принца. Они не посмеют."
+    ],
+    [
+      "More wings coming soon...",
+      "Скоро появятся новые крылья..."
+    ],
+    [
+      "Mortal Remains",
+      "Останки смертного"
+    ],
+    [
+      "Moss",
+      "Мох"
+    ],
+    [
+      "Mother Tree",
+      "Древо-мать"
+    ],
+    [
+      "Mother of Baby Orc",
+      "Мать маленького орка"
+    ],
+    [
+      "Mound of Stone",
+      "Каменная насыпь"
+    ],
+    [
+      "Mount Shop",
+      "Магазин скакунов"
+    ],
+    [
+      "Mountain, Queen's Right Hand",
+      "Гора, правая рука королевы"
+    ],
+    [
+      "Moving on...",
+      "Идём дальше..."
+    ],
+    [
+      "Moyboy",
+      "Moyboy"
+    ],
+    [
+      "Mr. Godwin asked me to make this new set for you. This time I won't charge anything, since the Soul Eater is going to kill us all.",
+      "Мистер Годвин попросил меня изготовить для тебя этот новый комплект. На этот раз я ничего не возьму, ведь Пожиратель душ собирается убить нас всех."
+    ],
+    [
+      "Mr. Saton",
+      "Мистер Сатон"
+    ],
+    [
+      "Muigetsu",
+      "Муигэцу"
+    ],
+    [
+      "Murder Note",
+      "Записка об убийстве"
+    ],
+    [
+      "Mushroom Vase",
+      "Грибная ваза"
+    ],
+    [
+      "Mushroom Warrior",
+      "Гриб-воин"
+    ],
+    [
+      "Mushrooms?",
+      "Грибы?"
+    ],
+    [
+      "Music and Sound Effects",
+      "Музыка и звуковые эффекты"
+    ],
+    [
+      "<color=white>Alan Medeiros \n\nZapSplat</color>",
+      "<color=white>Алан Медейрос \n\nZapSplat</color>"
     ]
   ]
 }
