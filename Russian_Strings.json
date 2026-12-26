@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 2005,
+  "translated_entries": 2055,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -8024,6 +8024,206 @@
     [
       "I caught a bottle with a treasure map inside. I'm not an adventurer anymore, but you might want to buy it for 1000 coins!",
       "Я поймал бутылку, внутри которой была карта сокровищ. Я больше не искатель приключений, но, возможно, ты захочешь купить её за 1000 монет!"
+    ],
+    [
+      "I caught a talking lobster too, but don't tell anyone, or folks'll think I've lost it.",
+      "Я ещё поймал говорящего омара, но никому не рассказывай, а то люди решат, что я спятил."
+    ],
+    [
+      "I changed my mind",
+      "Я передумал"
+    ],
+    [
+      "I could kill you now, but where is the fun in that…. I want to humiliate you in front of the whole audience! YOU MAGGOT!",
+      "Я мог бы убить тебя прямо сейчас, но где же тут веселье?.. Я хочу унизить тебя перед всей публикой! ТЫ, ЧЕРВЬ!"
+    ],
+    [
+      "I could suckle all night",
+      "Я могу сосать всю ночь напролёт."
+    ],
+    [
+      "I couldn't finish the work in time, and now I'll be executed. My execution is scheduled at sunrise.",
+      "Я не успел закончить работу вовремя, и теперь меня казнят. Казнь назначена на рассвет."
+    ],
+    [
+      "I demand a divorce! You've veered off the path of righteousness. This will enrage Father.",
+      "Я требую развода! Ты сошёл с пути праведности. Отец придёт в ярость."
+    ],
+    [
+      "I did nothing",
+      "Я ничего не делал"
+    ],
+    [
+      "I didn't even have time to change when I got banned, you know?",
+      "Меня забанили так быстро, что я даже не успел переодеться, понимаешь?"
+    ],
+    [
+      "I didn't find him",
+      "Я его не нашёл"
+    ],
+    [
+      "I didn't find what I was looking for, maybe you can tell me the right direction now?",
+      "Я не нашёл то, что искал. Может, теперь ты подскажешь мне верное направление?"
+    ],
+    [
+      "I didn't just clear my debts; there was surplus. Feel free to take everything here.",
+      "Я не просто расплатился с долгами — у меня ещё и остались деньги. Забирай всё, что здесь есть."
+    ],
+    [
+      "I didn't say it was a oneway street? Now take this money and go get drunk, it'll help you make the right decisions.",
+      "Разве я не говорил, что дорога не односторонняя? А теперь возьми эти деньги и напейся — это поможет тебе принять правильное решение."
+    ],
+    [
+      "I do",
+      "Да"
+    ],
+    [
+      "I don't",
+      "Нет"
+    ],
+    [
+      "I don't care",
+      "Мне всё равно"
+    ],
+    [
+      "I don't even know how to thank you! Every beer you drink will be on the house!",
+      "Я даже не знаю, как тебя благодарить! Каждое выпитое тобой пиво будет за счёт заведения!"
+    ],
+    [
+      "I don't have money, got stolen too.",
+      "У меня нет денег, их тоже украли."
+    ],
+    [
+      "I don't know",
+      "Я не знаю"
+    ],
+    [
+      "I don't know how all of you get lost so easily! Hmpf, bunch of amateurs... The entrance to the castle is just ahead. Tsk.",
+      "Не понимаю, как вы все умудряетесь так легко заблудиться! Хмф, кучка любителей... Вход в замок прямо впереди. Цык."
+    ],
+    [
+      "I don't know how to say that … But... but ...",
+      "Я не знаю, как это сказать... Но... но..."
+    ],
+    [
+      "I don't know much about boats, but this one doesn't seem very safe...",
+      "Я не слишком разбираюсь в лодках, но эта не выглядит надёжной..."
+    ],
+    [
+      "I don't know what to do, I was so in love with a human named Helga…that I want to swallow her whole.",
+      "Не знаю, что делать. Я так влюбился в человека по имени Хельга... что хочу проглотить её целиком."
+    ],
+    [
+      "I don't know why, but pirates have a thing for Treasures…",
+      "Не знаю почему, но пираты просто помешаны на сокровищах..."
+    ],
+    [
+      "I don't know, I wasn't at the meeting.",
+      "Не знаю, меня не было на собрании."
+    ],
+    [
+      "I don't know, but we need to be smarter than them.",
+      "Не знаю, но мы должны быть хитрее их."
+    ],
+    [
+      "I don't know, she doesn't seem reliable",
+      "Не знаю, она не внушает доверия."
+    ],
+    [
+      "I don't know… ic! Mayybe she enjoys big guys and... ic!... strong ones.",
+      "Не знаю... ик! Может, ей нравятся большие... ик!... и сильные парни."
+    ],
+    [
+      "I don't like ghosts",
+      "Я не люблю призраков"
+    ],
+    [
+      "I don't remember either, but I'd like to return it. I can't take it anymore...",
+      "Я тоже не помню, но хотел бы вернуть это. Больше не могу так..."
+    ],
+    [
+      "I don't see you",
+      "Я тебя не вижу"
+    ],
+    [
+      "I don't think it's a good idea... maybe another day.",
+      "Не думаю, что это хорошая идея... Может, в другой день."
+    ],
+    [
+      "I don't think so",
+      "Не думаю"
+    ],
+    [
+      "I don't think so, I'm afraid to cut myself.",
+      "Не думаю, боюсь порезаться."
+    ],
+    [
+      "I don't want",
+      "Не хочу"
+    ],
+    [
+      "I don't want to",
+      "Я не хочу"
+    ],
+    [
+      "I don't want to live like this, he... he... help me!",
+      "Я не хочу так жить, он... он... помоги мне!"
+    ],
+    [
+      "I don't want to live like this, kill mee!",
+      "Я не хочу так жить, убей меня!"
+    ],
+    [
+      "I don't want to live like this, kill mee! Fire magic, you need to u... use fi... fire ma... magic",
+      "Я не хочу так жить, убей меня! Магия огня, тебе нужно и... использовать о... огненную ма... магию."
+    ],
+    [
+      "I dont give a shit",
+      "Мне плевать"
+    ],
+    [
+      "I dont like this merchant, very suspicious",
+      "Мне не нравится этот торговец, он очень подозрительный."
+    ],
+    [
+      "I dont need it! Also I'll not tell you the main city is just ahead. Goodbye!",
+      "Мне это не нужно! И я не скажу тебе, что главный город находится прямо впереди. Прощай!"
+    ],
+    [
+      "I dont want to die",
+      "Я не хочу умирать"
+    ],
+    [
+      "I drink milk straight from the faucet.",
+      "Я пью молоко прямо из крана."
+    ],
+    [
+      "I drink milk straight from the tap.",
+      "Я пью молоко прямо из-под крана."
+    ],
+    [
+      "I farted wet",
+      "Я пукнул жидкостью."
+    ],
+    [
+      "I finally dropped the booze! Now I just need to lose weight and marry someone again.",
+      "Я наконец-то завязал с выпивкой! Теперь осталось только похудеть и снова на ком-нибудь жениться."
+    ],
+    [
+      "I forgive you, Julia. Please come back to me",
+      "Я прощаю тебя, Джулия. Пожалуйста, вернись ко мне."
+    ],
+    [
+      "I found a group of adventurers who were lost at the dungeon, they would like to join our group. What do you think?",
+      "Я нашёл группу искателей приключений, которые заблудились в подземелье. Они хотят присоединиться к нашей группе. Что скажешь?"
+    ],
+    [
+      "I found him! I found out where he is. I saw the Skeleton playing cards with the Dark Mage, they seemed to be close friends. ",
+      "Я нашёл его! Я выяснил, где он. Я видел, как скелет играл в карты с Тёмным магом. Похоже, они близкие друзья. "
+    ],
+    [
+      "I found it! I found it!! The legendary armor of the Sun God!! Take 7 steps in a straight line and you'll find it buried in the sand.",
+      "Я нашёл её! Нашёл!! Легендарную броню Бога Солнца!! Сделай 7 шагов по прямой — и найдёшь её, зарытую в песке."
     ]
   ]
 }
