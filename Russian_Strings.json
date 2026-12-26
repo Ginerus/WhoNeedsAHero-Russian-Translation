@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 2954,
+  "translated_entries": 3004,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -11820,6 +11820,206 @@
     [
       "Looks like the Golden Boar had been lurking just beyond the Gods' Main Hall.",
       "Похоже, Золотой кабан скрывался неподалёку от Главного зала богов."
+    ],
+    [
+      "Looks like the King had a dragon ball stashed… It's mine now.",
+      "Похоже, король припрятал шар дракона... Теперь он мой."
+    ],
+    [
+      "Looks like we'll need to dig one up.",
+      "Похоже, придётся откопать один."
+    ],
+    [
+      "Looks like we're all the same on the inside, huh?",
+      "Похоже, внутри мы все одинаковые, да?"
+    ],
+    [
+      "Looks like you missed the boat; I've got company now. My bad.",
+      "Похоже, ты опоздал — у меня теперь есть компания. Сам виноват."
+    ],
+    [
+      "Looks like you've got your hands full at the moment.",
+      "Похоже, сейчас ты по уши занят."
+    ],
+    [
+      "Looks like you've met my right-hand man, the Mountain!",
+      "Похоже, ты уже познакомился с моей правой рукой — Горой!"
+    ],
+    [
+      "Looks like your heart's already taken, huh?",
+      "Похоже, твоё сердце уже занято, да?"
+    ],
+    [
+      "Loool",
+      "АХАХАХ"
+    ],
+    [
+      "Looook! you need to be brave",
+      "Смо-о-отри! Тебе нужно быть храбрым."
+    ],
+    [
+      "Loot",
+      "Добыча"
+    ],
+    [
+      "Lord Knight",
+      "Лорд-рыцарь"
+    ],
+    [
+      "Lord of Fights",
+      "Повелитель битв"
+    ],
+    [
+      "Lost Pirate",
+      "Заблудившийся пират"
+    ],
+    [
+      "Lost with {0} attack!",
+      "Поражение с атакой {0}!"
+    ],
+    [
+      "Lost your way, have you? Fingers crossed you find the path back.",
+      "Заблудился, да? Буду надеяться, что ты найдёшь дорогу обратно."
+    ],
+    [
+      "Lots of gold",
+      "Много золота"
+    ],
+    [
+      "Lots of sand for my little truck.",
+      "Много песка для моего маленького грузовичка."
+    ],
+    [
+      "Louva-Mobile",
+      "Лува-мобиль"
+    ],
+    [
+      "Love",
+      "Любовь"
+    ],
+    [
+      "Love Letter",
+      "Любовное письмо"
+    ],
+    [
+      "Love doesn't judge, you get me?",
+      "Любовь не осуждает, понимаешь?"
+    ],
+    [
+      "Love is a kind of madness, dont you agree?",
+      "Любовь — это своего рода безумие, согласен?"
+    ],
+    [
+      "Love it!",
+      "Обожаю!"
+    ],
+    [
+      "Love? I think I'm good at that. Maybe you could teach me someday.",
+      "Любовь? Думаю, я в этом хорош. Может, когда-нибудь ты меня научишь."
+    ],
+    [
+      "Lucky for you, I've got a full bladder. We Valkyries pee once a year, and today's my day.",
+      "Тебе повезло: мой мочевой пузырь полон. Мы, валькирии, писаем раз в год, и сегодня как раз мой день."
+    ],
+    [
+      "Lumberjack",
+      "Дровосек"
+    ],
+    [
+      "Lunchtime fitness",
+      "Обеденная тренировка"
+    ],
+    [
+      "Lute",
+      "Лютня"
+    ],
+    [
+      "M",
+      "М"
+    ],
+    [
+      "MAGIC MAGIC MAGIC",
+      "МАГИЯ, МАГИЯ, МАГИЯ"
+    ],
+    [
+      "MAIN MENU",
+      "ГЛАВНОЕ МЕНЮ"
+    ],
+    [
+      "MARE",
+      "КОБЫЛА"
+    ],
+    [
+      "MASCOT PINGU",
+      "МАСКОТ ПИНГУ"
+    ],
+    [
+      "MAX LIFE POINTS",
+      "МАКСИМУМ ЗДОРОВЬЯ"
+    ],
+    [
+      "ME TOO",
+      "Я ТОЖЕ"
+    ],
+    [
+      "ME!",
+      "Я!"
+    ],
+    [
+      "MEAD",
+      "МЕДОВУХА"
+    ],
+    [
+      "MEDIUM PACKAGE",
+      "СРЕДНИЙ НАБОР"
+    ],
+    [
+      "MERCHANT'S STORE",
+      "ЛАВКА ТОРГОВЦА"
+    ],
+    [
+      "MERMAID IN AQUARIUM",
+      "РУСАЛКА В АКВАРИУМЕ"
+    ],
+    [
+      "MERUEM + CELL",
+      "МЕРУЭМ + СЕЛЛ"
+    ],
+    [
+      "MIIIAAARR!!! I know you're after my head.",
+      "МЬЯАААР!!! Я знаю, что ты охотишься за моей головой."
+    ],
+    [
+      "MILKO Owner",
+      "Владелец МИЛКО"
+    ],
+    [
+      "MINE UNLOCKED",
+      "ШАХТА ОТКРЫТА"
+    ],
+    [
+      "MISSIONS BOARD",
+      "ДОСКА ЗАДАНИЙ"
+    ],
+    [
+      "MMUMUMU",
+      "ММУМУМУ"
+    ],
+    [
+      "MONARCH OF SHADOWS",
+      "ПОВЕЛИТЕЛЬ ТЕНЕЙ"
+    ],
+    [
+      "MONTHLY",
+      "ЕЖЕМЕСЯЧНО"
+    ],
+    [
+      "MOOO!",
+      "МУ-У-У!"
+    ],
+    [
+      "MOOOOOOOOOOOOM!!!",
+      "МАМО-О-О-О-ОЧКА!!!"
     ]
   ]
 }
