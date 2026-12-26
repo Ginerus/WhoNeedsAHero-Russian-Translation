@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "complete",
-  "translated_entries": 6307,
+  "translated_entries": 6317,
   "note": "Полный перевод списка English_Strings.txt. Все непустые строки исходного файла сопоставлены с переводами; многострочные значения сохранены как многострочные ключи. Варианты исходных строк, отличающиеся только пробелами в конце, сохранены отдельно для точного сопоставления.",
   "translations": [
     [
@@ -25232,6 +25232,46 @@
     [
       "Finish the song ",
       "Продолжи песню "
+    ],
+    [
+      "50.000 Gold +\n4x Furniture Pile of Gold",
+      "50 000 золота +\n4 предмета мебели «Куча золота»"
+    ],
+    [
+      "“",
+      "«"
+    ],
+    [
+      "My name on Discord is ",
+      "Моё имя в Discord — "
+    ],
+    [
+      "You got the password wrong, and all the treasures have been destroyed. ",
+      "Вы ввели неверный пароль, и все сокровища были уничтожены. "
+    ],
+    [
+      "Programmers\n<color=white>Ramon Carvalho\nPidro Soft</color>",
+      "Программисты\n<color=white>Ramon Carvalho\nPidro Soft</color>"
+    ],
+    [
+      "Artist and Game Designer\n<color=white>Henrique Faitta</color>",
+      "Художник и гейм-дизайнер\n<color=white>Henrique Faitta</color>"
+    ],
+    [
+      "Music and Sound Effects\n<color=white>Alan Medeiros \r\nZapSplat</color>",
+      "Музыка и звуковые эффекты\n<color=white>Alan Medeiros \r\nZapSplat</color>"
+    ],
+    [
+      "Special Thanks to the Heroes\n<color=white>Niqula, Saitama, King Dragon, \nMonei, LordThoran, Aras\nWolfSolitario, Matooso, \nNi, Arthursan, Bruno Trezzi\nVicente Giacomini, Starklee\nColie, Yuri Vinicius (Dino.39X)\nRanvus, Sakuta, zeroBell\nZinc.orporate, Dragmar, Flamey\nZakepmeh,Wolfsolitario,omateco\nlekefoda, Des, NPC, luqwe\nAbraham-TJ, Draco, Dajani\nArleking, Junu, ManuKVI, Atumdelata321\nreteautergam, souz, LuiH02, HonkDog\nFelos, Babuzinn, Kissol, Moneiu,\nDennisBR, Okami The Creator,\nGabrielpess, ANTONIOCRAZY600\nhelin, Pc, DARK442ST, manoel\nSushi, Dio Brandowski, Davi\nJuuJ, Zephyr, Scahlen, Sir Keithhhh\nRafaelPT, Bobercules, akires1573\nAkcrai, guaxilin, Dio-Chad, pipe690\nShádou_o_urisso, GkZz, Hestia\nCyrius Bernardo, tio rex, Negan\nFIDDLEMYSTICK, Snowy, Mathzzz\nChecko, Aisaka, Kaiky_99, Deep\nreinowberry, HECTORG505, kuzu\nEl Perrito Super Gordito, alem0849\ngod_hakai, shadow_kvz, coolgamer14344\ncaiots, ultascooby__doo123, Tatsukisa\ngustwastaken, sam, Breno, PandaCRAZY\nMaxi, Voidziin, irineu, m_i_k_e_y3, milo103\nthomazshelby22, kavetum, King Dragon\nracoonboy149, STARKLEE, Luan\nRonaldo Convertido, JPBR0912, Tarima\nAaronRdz36, GUILHERME 2077\npendejosaurio, BELL, Mclovin Edu\nviniackermankkj, NobodySpecial, Hiro\nNatan, batatabatata_, batata, koromin123\nluffyzin, nubis_br, gañil, erick_2.0\nabajurcadeirante, Liatris(Praise the Moon)\nDroid, maga du bem, Metazoanglob3\nDR. ButSex, J4ckiwi, toni_boladao,\nI_have_a_mental_disorder, dnkk7\nkingzinho, Jason5466, DuckyBoi\nGabrielcomun, joseotaku123, Ary,\nCapitão Ghost, Andrew(Andy), fznXM\nbrunin7936, i_am_noob572814, zack\nlucky18, floridaman, Pedro(pito),xdbro__\nnightmare, vargo1224, Asadore, Ghost\ndudu_gg, Popcat, shimura146, UrhanGOD1724\nmiranha cuiabano, my name is dinosaru\ngabgamer33, oRaposa, kingCRB_\nTenebrosus(ÉoPop), plingo9622\nDiego Costa7777, Touka, Marcelino\nséculo perdido, hakedbyangel\nkayck5485, SR CORT, primedark\nICEDEMONFOXY, colie_bd, gustavoxx0\nSleepygoo, Andre, Scottkkj, pedrinhoADM\nJake, Pirinlampo, alguien, KKdvzyn, LUC\nGOD OF INFINITY, john_killer, idot\nkingzera_bjj, eugene lionheart (S-176)\nphobia the squirrelite emperor, Arthur Morgan\nReader, cenci_ferdan, Leonardo, Equallake\nX9Torrado, origami6990, rafael_ar_, Muta Mutic29\nGuiyzer, xtudo, Akira, King, Solidryan, Yatu\nGregory, Zeus, over_power, Bugado\nJeff223.3479, Yan_josefino, El_cojeabuelas3000\nCwolf714, memeenjoyer_01373, Rafael\ndjfjfjkdkdkfjdk, Fear, Alex, Autokiller11, Emebalt\nKaider, Ramiro, Lucas6969, Hillesheim9167\nNatsuninho_, DoumaKing, DUCORTE, freit4s\nEspadachim negro2.0, Nxx, Pedro Henrique\nVini01903, Exray sing, Miguel Vitor Rodrigo\nPaulo Cesar Pedroza, Hikari, Zanelapiz</color>",
+      "Особая благодарность героям\n<color=white>Niqula, Saitama, King Dragon, \nMonei, LordThoran, Aras\nWolfSolitario, Matooso, \nNi, Arthursan, Bruno Trezzi\nVicente Giacomini, Starklee\nColie, Yuri Vinicius (Dino.39X)\nRanvus, Sakuta, zeroBell\nZinc.orporate, Dragmar, Flamey\nZakepmeh,Wolfsolitario,omateco\nlekefoda, Des, NPC, luqwe\nAbraham-TJ, Draco, Dajani\nArleking, Junu, ManuKVI, Atumdelata321\nreteautergam, souz, LuiH02, HonkDog\nFelos, Babuzinn, Kissol, Moneiu,\nDennisBR, Okami The Creator,\nGabrielpess, ANTONIOCRAZY600\nhelin, Pc, DARK442ST, manoel\nSushi, Dio Brandowski, Davi\nJuuJ, Zephyr, Scahlen, Sir Keithhhh\nRafaelPT, Bobercules, akires1573\nAkcrai, guaxilin, Dio-Chad, pipe690\nShádou_o_urisso, GkZz, Hestia\nCyrius Bernardo, tio rex, Negan\nFIDDLEMYSTICK, Snowy, Mathzzz\nChecko, Aisaka, Kaiky_99, Deep\nreinowberry, HECTORG505, kuzu\nEl Perrito Super Gordito, alem0849\ngod_hakai, shadow_kvz, coolgamer14344\ncaiots, ultascooby__doo123, Tatsukisa\ngustwastaken, sam, Breno, PandaCRAZY\nMaxi, Voidziin, irineu, m_i_k_e_y3, milo103\nthomazshelby22, kavetum, King Dragon\nracoonboy149, STARKLEE, Luan\nRonaldo Convertido, JPBR0912, Tarima\nAaronRdz36, GUILHERME 2077\npendejosaurio, BELL, Mclovin Edu\nviniackermankkj, NobodySpecial, Hiro\nNatan, batatabatata_, batata, koromin123\nluffyzin, nubis_br, gañil, erick_2.0\nabajurcadeirante, Liatris(Praise the Moon)\nDroid, maga du bem, Metazoanglob3\nDR. ButSex, J4ckiwi, toni_boladao,\nI_have_a_mental_disorder, dnkk7\nkingzinho, Jason5466, DuckyBoi\nGabrielcomun, joseotaku123, Ary,\nCapitão Ghost, Andrew(Andy), fznXM\nbrunin7936, i_am_noob572814, zack\nlucky18, floridaman, Pedro(pito),xdbro__\nnightmare, vargo1224, Asadore, Ghost\ndudu_gg, Popcat, shimura146, UrhanGOD1724\nmiranha cuiabano, my name is dinosaru\ngabgamer33, oRaposa, kingCRB_\nTenebrosus(ÉoPop), plingo9622\nDiego Costa7777, Touka, Marcelino\nséculo perdido, hakedbyangel\nkayck5485, SR CORT, primedark\nICEDEMONFOXY, colie_bd, gustavoxx0\nSleepygoo, Andre, Scottkkj, pedrinhoADM\nJake, Pirinlampo, alguien, KKdvzyn, LUC\nGOD OF INFINITY, john_killer, idot\nkingzera_bjj, eugene lionheart (S-176)\nphobia the squirrelite emperor, Arthur Morgan\nReader, cenci_ferdan, Leonardo, Equallake\nX9Torrado, origami6990, rafael_ar_, Muta Mutic29\nGuiyzer, xtudo, Akira, King, Solidryan, Yatu\nGregory, Zeus, over_power, Bugado\nJeff223.3479, Yan_josefino, El_cojeabuelas3000\nCwolf714, memeenjoyer_01373, Rafael\ndjfjfjkdkdkfjdk, Fear, Alex, Autokiller11, Emebalt\nKaider, Ramiro, Lucas6969, Hillesheim9167\nNatsuninho_, DoumaKing, DUCORTE, freit4s\nEspadachim negro2.0, Nxx, Pedro Henrique\nVini01903, Exray sing, Miguel Vitor Rodrigo\nPaulo Cesar Pedroza, Hikari, Zanelapiz</color>"
+    ],
+    [
+      "Special Thanks\n<color=white>Cosmos (God),Saitama, Niqula, (zeroBeta), WolfSolitário, STARKLEE, Yatu, King Dragon</color>",
+      "Особая благодарность\n<color=white>Cosmos (God),Saitama, Niqula, (zeroBeta), WolfSolitário, STARKLEE, Yatu, King Dragon</color>"
+    ],
+    [
+      "Our Lovely Pets\n<color=white>Mima\nSete\nMamão\nMelão\nNhami\nPretão\nMeninão\nFidget\nRubi\nSafira\nYuka\nBrownie\nKira\nSuki\nManinho\nNego\nPaquinho\nMargot\nPiti</color>",
+      "Наши любимые питомцы\n<color=white>Mima\nSete\nMamão\nMelão\nNhami\nPretão\nMeninão\nFidget\nRubi\nSafira\nYuka\nBrownie\nKira\nSuki\nManinho\nNego\nPaquinho\nMargot\nPiti</color>"
     ]
   ],
   "coverage_check": {
