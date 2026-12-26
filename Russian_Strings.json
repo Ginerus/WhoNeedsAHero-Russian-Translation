@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 472,
+  "translated_entries": 522,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -1892,6 +1892,206 @@
     [
       "Are you fucking kidding me?",
       "Ты, чёрт возьми, издеваешься?"
+    ],
+    [
+      "Are you gay?",
+      "Ты гей?"
+    ],
+    [
+      "Are you going to participate in the tournament that takes place every 10,000 years?",
+      "Ты собираешься участвовать в турнире, который проходит раз в 10 000 лет?"
+    ],
+    [
+      "Are you going to the festival too? It's the biggest festival of all time.",
+      "Ты тоже идёшь на фестиваль? Это величайший фестиваль всех времён."
+    ],
+    [
+      "Are you having fun?",
+      "Веселишься?"
+    ],
+    [
+      "Are you here to die?",
+      "Ты пришёл сюда умирать?"
+    ],
+    [
+      "Are you here to help me destroy the totem?",
+      "Ты здесь, чтобы помочь мне уничтожить тотем?"
+    ],
+    [
+      "Are you here to, well, get me? Heads up, still on the clock. Maybe holster that blade for a bit?",
+      "Ты здесь, чтобы... ну, прикончить меня? Предупреждаю: я всё ещё на службе. Может, пока уберёшь клинок в ножны?"
+    ],
+    [
+      "Are you hungry?",
+      "Ты голоден?"
+    ],
+    [
+      "Are you kidding me? I just came from there and I haven't found no relic!",
+      "Ты издеваешься? Я только что оттуда вернулся и не нашёл ни одной реликвии!"
+    ],
+    [
+      "Are you living under a rock? Looks like one of those legendary armors is hidden under the sea.",
+      "Ты что, под камнем живёшь? Похоже, одна из легендарных броней спрятана под водой."
+    ],
+    [
+      "Are you looking for the 2nd totem?",
+      "Ты ищешь второй тотем?"
+    ],
+    [
+      "Are you looking for the Dark Mage?",
+      "Ты ищешь Тёмного мага?"
+    ],
+    [
+      "Are you my daddy?",
+      "Ты мой папочка?"
+    ],
+    [
+      "Are you my enemy? I can’t see!",
+      "Ты мой враг? Я же не вижу!"
+    ],
+    [
+      "Are you not afraid of Death?",
+      "Ты не боишься Смерти?"
+    ],
+    [
+      "Are you ok?",
+      "Ты в порядке?"
+    ],
+    [
+      "Are you on a diet too? It's useless to be on a diet by itself, you need to exercise too. I can help if you want, I'm very good with stretching…",
+      "Ты тоже на диете? Одна диета бесполезна — нужно ещё и заниматься спортом. Если хочешь, я могу помочь: я отлично умею делать растяжку..."
+    ],
+    [
+      "Are you on drugs?  ",
+      "Ты под наркотиками?  "
+    ],
+    [
+      "Are you out of money? You can keep this bag of gold coins. Oh god I am so rich, beautiful and generous, don't you think?",
+      "У тебя закончились деньги? Можешь оставить себе этот мешочек с золотыми монетами. О боже, я такая богатая, красивая и щедрая, правда?"
+    ],
+    [
+      "Are you ready?",
+      "Ты готов?"
+    ],
+    [
+      "Are you really sure you want to start a new game? You'll lose everything, including your house and furniture.",
+      "Ты действительно уверен, что хочешь начать новую игру? Ты потеряешь всё, включая дом и мебель."
+    ],
+    [
+      "Are you refusing a request from the King? I'll let you think a little more about the proposal.",
+      "Ты отказываешься выполнить просьбу короля? Я дам тебе ещё немного времени подумать над предложением."
+    ],
+    [
+      "Are you single?",
+      "Ты свободен?"
+    ],
+    [
+      "Are you sure you don't want to sell it? That's 2000 gold coins.",
+      "Ты уверен, что не хочешь это продать? Это же 2000 золотых монет."
+    ],
+    [
+      "Are you sure you want to take him on?",
+      "Ты уверен, что хочешь сразиться с ним?"
+    ],
+    [
+      "Are you sure?",
+      "Ты уверен?"
+    ],
+    [
+      "Are you sure? I don't even trust my own shadow.",
+      "Ты уверен? Я даже собственной тени не доверяю."
+    ],
+    [
+      "Are you sure? I'm going to look for it. And always remember… I can breastfeed you whenever you want.",
+      "Ты уверен? Я пойду искать это. И всегда помни... я могу покормить тебя грудью, когда захочешь."
+    ],
+    [
+      "Are you sure? My instinct tells me that you are lying. I don't trust you!",
+      "Ты уверен? Интуиция подсказывает мне, что ты лжёшь. Я тебе не доверяю!"
+    ],
+    [
+      "Are you sure? You look pretty suspicious to me... I'll keep an eye on you.",
+      "Ты уверен? Ты кажешься мне весьма подозрительным... Я буду за тобой следить."
+    ],
+    [
+      "Are you telling me you're a Dragon Slayer?",
+      "Ты хочешь сказать, что ты убийца драконов?"
+    ],
+    [
+      "Are you the one selling the substance in the black market? We need more!",
+      "Это ты продаёшь вещество на чёрном рынке? Нам нужно ещё!"
+    ],
+    [
+      "Are you willing to help us face the forces of evil? OF COURSE YOU ARE!",
+      "Готов ли ты помочь нам противостоять силам зла? КОНЕЧНО, ГОТОВ!"
+    ],
+    [
+      "Aren't you also curious to know?",
+      "Тебе разве самому не интересно узнать?"
+    ],
+    [
+      "Armchair",
+      "Кресло"
+    ],
+    [
+      "Armory",
+      "Оружейная"
+    ],
+    [
+      "Arrest the hero Niqula",
+      "Арестовать героя Никулу"
+    ],
+    [
+      "Artikun Wings",
+      "Крылья Артикуно"
+    ],
+    [
+      "Artist and Game Designer",
+      "Художник и геймдизайнер"
+    ],
+    [
+      "<color=white>Henrique Faitta</color>",
+      "<color=white>Энрике Файтта</color>"
+    ],
+    [
+      "As I said, I came from the future… 2023 to be more exact. Humanity will have to face the three reapers.",
+      "Как я уже говорил, я прибыл из будущего... Точнее, из 2023 года. Человечеству предстоит столкнуться с тремя Жнецами."
+    ],
+    [
+      "As a child you remember reading something about fire magic. With your hands pointing to the ice, you recite a few words that you still remember: “Makti kurimo rasenfumuuuuu”. Despite saying them wrong, you can still use a fire magic so strong that you even impress yourself, thinking you should be a wizard in another life. You can defrost him, but you end up killing him with fire. Luckily he had some coins with him.",
+      "В детстве ты читал что-то о магии огня. Направив руки на лёд, ты произносишь несколько слов, которые ещё помнишь: «Макти куримо расенфуууу». Хоть ты и произносишь их неправильно, тебе удаётся сотворить настолько мощную огненную магию, что ты сам поражаешься своим способностям и думаешь, что в другой жизни должен был стать волшебником. Тебе удаётся растопить лёд, но ты случайно убиваешь его огнём. К счастью, при нём нашлось немного монет."
+    ],
+    [
+      "As a reward, do you agree to marry my beautiful daughter and become part of the royal family?",
+      "В награду согласишься жениться на моей прекрасной дочери и стать частью королевской семьи?"
+    ],
+    [
+      "As a sign of gratitude, you can have my Peco Peco. You can take care of it better than I do.",
+      "В знак благодарности забирай моего Пеко-Пеко. Ты сможешь заботиться о нём лучше меня."
+    ],
+    [
+      "As a thank you for helping me, would you like to receive Angel Wings?",
+      "В благодарность за помощь хочешь получить Крылья ангела?"
+    ],
+    [
+      "As my old friend Paralytic Dinosaur used to say... \"Everyone will die one day. And they only die once.\"",
+      "Как любил говорить мой старый друг Парализованный динозавр... «Однажды все умрут. И умирают они лишь раз»."
+    ],
+    [
+      "As proof I'm not lying, I can kill the God of Happiness for you.",
+      "В доказательство того, что я не лгу, я могу убить для тебя Бога Счастья."
+    ],
+    [
+      "As proof I'm not lying, I'll bring you the God of Happiness's head.",
+      "В доказательство того, что я не лгу, я принесу тебе голову Бога Счастья."
+    ],
+    [
+      "As someone chasing the gods, a concrete wall shouldn't be an obstacle. Swollen with pride and arrogance, you choose to shatter the wall with a headbutt. Intelligence may not be your forte, but you break the wall regardless. Your survival is likely due to your thick skull.",
+      "Для того, кто охотится на богов, бетонная стена не должна быть преградой. Раздувшись от гордости и самоуверенности, ты решаешь проломить её ударом головой. Интеллект — не твоя сильная сторона, но стену ты всё же разбиваешь. Вероятно, выжить тебе помог твой толстый череп."
+    ],
+    [
+      "As soon as I'm done, I'll let you know.",
+      "Как только закончу, сразу дам тебе знать."
     ]
   ]
 }
