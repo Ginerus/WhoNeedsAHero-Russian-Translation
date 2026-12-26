@@ -1849,7 +1849,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "Unable to load your saved data in the Cloud. Check your internet and restart the game again.\n\nIf you wish to continue, you may lose your saved data in the cloud. Do you want to continue anyway?"
+         1 string data = "Не удалось загрузить сохранение из облака. Проверьте подключение к интернету и перезапустите игру.\n\nЕсли вы продолжите, данные сохранения в облаке могут быть потеряны. Всё равно хотите продолжить?"
         [1]
          1 string data = "Nao foi possivel carregar seus dados salvos na Nuvem. Verique sua internet e reinicie o jogo novamente.\n\nCaso queira continuar, voce pode perder seus dados salvos na nuvem. Deseja continuar mesmo assim?"
         [2]
@@ -8519,7 +8519,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "No"
+         1 string data = "Нет"
         [1]
          1 string data = "Não"
         [2]
@@ -11651,7 +11651,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "TRY\nAGAIN"
+         1 string data = "ПОПРОБОВАТЬ\nСНОВА"
         [1]
          1 string data = "TENTAR\nDE NOVO"
         [2]
@@ -12782,7 +12782,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "Yes"
+         1 string data = "Да"
         [1]
          1 string data = "Sim"
         [2]
@@ -32560,7 +32560,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "yes"
+         1 string data = "да"
         [1]
          1 string data = "??????"
         [2]
@@ -41753,7 +41753,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "no"
+         1 string data = "нет"
         [1]
          1 string data = "quem quer prova do meu mumu?"
         [2]
@@ -90125,7 +90125,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "EXCLUSIVE\nHAT!"
+         1 string data = "ЭКСКЛЮЗИВНАЯ\nШЛЯПА!"
         [1]
          1 string data = "CHAPÉU\nEXCLUSIVO!"
         [2]
@@ -92039,7 +92039,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "                You and the queen now have an agreement, not just an agreement, but also a secret. If anyone finds out that you conspired and killed the king, you could be beheaded in public. However, you don't care since you are invincible and no one in the kingdom can defeat you."
+         1 string data = "                Теперь вас с королевой связывает не просто договор, но и общая тайна. Если кто-нибудь узнает, что вы сговорились и убили короля, вас могут публично казнить. Но вам всё равно: вы непобедимы, и в королевстве нет никого, кто смог бы одолеть вас."
         [1]
          1 string data = "                Você e a rainha agora possuem um acordo, não só um acordo, mas um segredo. Se alguém souber que vocês tramaram e mataram o rei, vocês podem ser decapitados em praça pública. No entanto, você não está nem aí, já que é invencível e ninguém no reino pode derrotá-lo."
         [2]
@@ -92068,7 +92068,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "                The queen quickly spreads the news that the king is dead, but that the culprit, the mad alchemist, has been arrested. To celebrate, the two of you have a wild party in the royal bedroom. And when I say wild, I mean they could probably hear you throughout the kingdom."
+         1 string data = "                Королева быстро распространяет весть о смерти короля, объявляя, что виновник — безумный алхимик — уже арестован. В честь этого вы устраиваете бурную вечеринку в королевской спальне. И поверьте, её, должно быть, слышало всё королевство."
         [1]
          1 string data = "                A rainha rapidamente espalha a notícia de que o rei está morto, mas que o responsável, o alquimista louco, foi preso. Para comemorar, vocês dois fazem uma festa selvagem no quarto real. E quando digo selvagem, quero dizer que eles provavelmente poderiam ouvir vocês em todo o reino."
         [2]
@@ -92097,7 +92097,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "                The next day, you decide to continue your journey and hunt the Gods. However, the people of Grimar now worship you as a legendary hero - perhaps even a bit too legendary after that epic party."
+         1 string data = "                На следующий день вы решаете продолжить путь и отправиться на охоту за богами. Однако жители Гримара уже поклоняются вам как легендарному герою — возможно, после той грандиозной вечеринки даже чересчур легендарному."
         [1]
          1 string data = "                No dia seguinte, você decide continuar sua jornada e caçar os Deuses. O povo de Grimar, entretanto, agora venera você como um herói lendário - talvez até um pouco lendário demais após aquela festa épica."
         [2]
@@ -92126,7 +92126,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "                You have saved the kingdom again, and again. And the king is eternally grateful to you, no wealth in the world is enough to thank you for what you have done. He is so grateful that if he could, he would carry your child in his belly."
+         1 string data = "                Вы снова и снова спасали королевство. Король бесконечно благодарен вам, и никаких сокровищ мира не хватит, чтобы отблагодарить за ваши подвиги. Он настолько признателен, что, будь у него такая возможность, сам бы выносил для вас ребёнка."
         [1]
          1 string data = "                Você salvou o reino de novo, e denovo. E o rei é eternamente grato a você, nenhuma riqueza do mundo é suficiente para agradecer a você pelo que fez. Ele está tão grato que, se pudesse, carregaria um filho seu em sua barriga."
         [2]
@@ -92155,7 +92155,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "                However, as an upright and loyal hero, you inform the king about the queen's treachery, even if it may cause you problems. Unfortunately, the king is so blinded by love for her that the queen manages to deceive him and make you appear as a liar."
+         1 string data = "                Однако вы, как честный и преданный герой, рассказываете королю о предательстве королевы, даже понимая, что это может обернуться против вас. К сожалению, любовь настолько ослепила короля, что королева сумела обмануть его и выставить вас лжецом."
         [1]
          1 string data = "                No entanto, como um herói íntegro e leal, você informa ao rei sobre a traição da rainha, mesmo que isso possa lhe causar problemas.  Infelizmente, o rei está tão cego de amor por ela que a rainha consegue iludi-lo e faz você parecer um mentiroso."
         [2]
@@ -92184,7 +92184,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "                Although you feel like you should help the king get out of this abusive relationship, you decide that your mission to prove yourself as the strongest is more important and continue your journey to seek the gods."
+         1 string data = "                Вы чувствуете, что должны помочь королю выбраться из этих разрушительных отношений. Но решаете, что важнее доказать, что вы сильнейший, и продолжаете путь в поисках богов."
         [1]
          1 string data = "                Embora você sinta que deveria ajudar o rei a sair desse relacionamento abusivo, decide que sua missão de provar ser o mais forte é mais importante e continua a jornada para buscar os deuses."
         [2]
@@ -92793,7 +92793,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "        And part of the story finally comes to an end. That adventurer who once wore only underwear and was a nobody is now hated by the whole kingdom. Everyone blames you for the destruction of the Kingdom, because they had pinned all their hopes on you. "
+         1 string data = "        И вот одна из историй подходит к концу. Когда-то вы были никем — жалким искателем приключений в одном лишь нижнем белье. Теперь же вас ненавидит всё королевство. Все винят вас в его разрушении, ведь когда-то возлагали на вас все свои надежды."
         [1]
          1 string data = "        E uma parte da história finalmente chega ao fim. Aquele aventureiro que antes vestia apenas uma cueca que ninguém conhecia, agora é odiado por todo o reino. Todos culpam você pela destruição do Reino, pois haviam depositados todas suas esperanças em você. "
         [2]
@@ -92822,7 +92822,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "        The Devourer of Souls got tired of destroying the kingdom and decided to go on vacation, some say he even has a family now. After that, the kingdom was rebuilt, the markets started to function and people could walk freely around the kingdom again. "
+         1 string data = "        Пожирателю душ надоело разрушать королевство, и он решил отправиться в отпуск. Говорят, теперь у него даже есть семья. После этого королевство восстановили, рынки снова заработали, а жители вновь смогли свободно гулять по улицам."
         [1]
          1 string data = "        O Devorador de Almas cansou de destruir o reino e decidiu sair de férias, dizem que ele até tem uma família agora. Depois disso o reino voltou a se reconstruir, os mercados voltaram a funcionar e as pessoas a caminhar livremente pelo reino novamente. "
         [2]
@@ -92851,7 +92851,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "        Despite not saving the kingdom and everyone hating you, you raised your head and went on your way, because a true hero never gives up."
+         1 string data = "        Несмотря на то что вы не спасли королевство и теперь все вас ненавидят, вы не опустили голову и отправились дальше. Ведь настоящий герой никогда не сдаётся."
         [1]
          1 string data = "        Apesar de não ter salvo o reino e todos te odiarem, você levantou a cabeça e seguiu seu caminho, pois um verdadeiro herói nunca desiste."
         [2]
@@ -92880,7 +92880,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "        And finally a part of the story comes to an end. That adventurer who once wore only underwear and a pair of socks, has now become the Hero of the people! Gradually, the Kingdom of Grimar rebuilt itself again, the markets returned to work and people walked freely through the kingdom, without fear."
+         1 string data = "        И вот одна из историй наконец подходит к концу. Искатель приключений, который когда-то носил лишь нижнее бельё и пару носков, стал Народным героем! Постепенно королевство Гримар вновь отстроилось, рынки заработали, а люди снова смогли без страха свободно гулять по его улицам."
         [1]
          1 string data = "        E finalmente uma parte da história chega ao fim. Aquele aventureiro que antes vestia apenas uma cueca e um par de meia, agora se tornou o Herói do povo! Aos poucos o Reino de Grimar voltou a se reconstruir, os mercados voltaram a funcionar e as pessoas a caminhar livremente pelo reino, sem medo."
         [2]
@@ -92909,7 +92909,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "        Your name traveled all over the world... they even christened a continent with your name. Your name became a new religion. Unfortunately the king of Grimar fell into a coma after being stung by a giant wasp, which transmitted a virus called Coruna. Everyone was saddened, but they knew that there was an even better candidate to be the new king of Grimar! "
+         1 string data = "        Молва о вас разнеслась по всему миру... В вашу честь даже назвали целый континент. Ваше имя стало основой новой религии. К сожалению, король Гримара впал в кому после укуса гигантской осы, переносившей вирус под названием «Корона». Все опечалились, но знали, что есть кандидат куда лучше на роль нового короля Гримара!"
         [1]
          1 string data = "        Seu nome viajou pelo mundo todo... eles até batizaram um continente com o seu nome. Seu nome até virou uma nova religião. Infelizmente o rei de Grimar entrou em coma depois de ser picado por uma vespa gigante que transmitia um vírus chamado Coruna. Todos ficaram tristes, mas eles sabiam que existia um candidato ainda melhor para ser o novo rei de Grimar! "
         [2]
@@ -92938,7 +92938,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "        Exactly, you should be the new King. You do not accept the offer, of course, because your journey could not end here in Grimar! after all... who needs a hero? Perhaps another kingdom is in need of your help. You then continue your journey, seeking fame, money and glory!"
+         1 string data = "        Именно вы должны стать новым королём! Разумеется, вы отказываетесь от предложения: ваше путешествие не может закончиться здесь, в Гримаре! В конце концов... кому нужен герой? Возможно, помощи ждёт другое королевство. И вы продолжаете путь в поисках славы, денег и величия!"
         [1]
          1 string data = "         Exatamente, você deveria ser o novo Rei. Você não aceitou a oferta é claro, pois a sua jornada não podia terminar aqui em Grimar! afinal...quem precisa de um herói? Talvez algum outro reino esteja precisando de sua ajuda. Você então continua sua jornada, atrás de fama, dinheiro e glória!"
         [2]
@@ -92967,7 +92967,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "        It's okay, these beings are called Gods because they are the strongest. Despite you being the strongest hero in the Kingdom, you still lack power. You return to the streets of the kingdom with your tail between your legs, fearing that the Goddess of Beauty might find you and give you another beating."
+         1 string data = "        Ничего страшного: этих существ называют богами не просто так — они сильнейшие. Пусть вы и самый могущественный герой королевства, вашей силы всё ещё недостаточно. Поджав хвост, вы возвращаетесь на улицы королевства, опасаясь, что Богиня Красоты найдёт вас и снова задаст вам трёпку."
         [1]
          1 string data = "        Está tudo bem, esses seres são chamados de Deuses porque são os mais fortes. Apesar de você ser o herói mais forte do Reino, ainda lhe falta poder. Você volta às ruas do reino com o rabo entre as pernas, com medo de que a Deusa da beleza te encontre e te dê mais uma surra."
         [2]
@@ -92996,7 +92996,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "        You decide to hide in an inn and take a bath to heal your wounds, but when you look at yourself in the mirror, you notice that your beauty has been taken away as well. You were already unattractive, but now you look even worse. Fortunately, someone played the legendary trumpets of the valkyries. All the valkyries were summoned, and the Goddess of Beauty was defeated."
+         1 string data = "        Вы решаете спрятаться в таверне и принять ванну, чтобы залечить раны. Но, взглянув в зеркало, замечаете, что вас лишили ещё и красоты. Вы и раньше не были красавцем, но теперь выглядите совсем ужасно. К счастью, кто-то протрубил в легендарные трубы валькирий. Все валькирии явились на зов, и Богиня Красоты была повержена."
         [1]
          1 string data = "         Você decide se esconder em uma pousada e tomar um banho para curar seus ferimentos, mas ao se olhar no espelho, nota que sua beleza foi tirada de você também. Você já era feio, agora piorou. Por sua sorte, alguém tocou as cornetas lendárias das valquírias. Todas as valquírias foram invocadas e a deusa da beleza foi derrotada."
         [2]
@@ -93025,7 +93025,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "         But make no mistake, you still remain ugly and weak. However, you're a hero, and heroes don't give up easily. You raise your head and continue your journey. Now it's your turn to seek revenge against the gods."
+         1 string data = "         Но не обольщайтесь: вы всё ещё уродливы и слабы. Однако вы герой, а герои не сдаются так просто. Вы поднимаете голову и продолжаете путь. Теперь настала ваша очередь мстить богам."
         [1]
          1 string data = "          Mas não se engane, você ainda continua feio e fraco. Mas você é herói e heróis não desistem tão facilmente. Você levanta a cabeça e continua a sua jornada. Agora é sua vez de se vingar dos deuses."
         [2]
@@ -93054,7 +93054,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "          You did it. YOU REALLY DID IT! As you emerged from the sewers, the entire kingdom was in celebration, rejoicing because they had regained their beauty. The news of the Goddess of Beauty being defeated by a hero spread far and wide across the world."
+         1 string data = "          Вы сделали это. ВЫ И ПРАВДА СДЕЛАЛИ ЭТО! Когда вы выбрались из канализации, всё королевство праздновало возвращение красоты. Весть о том, что герой победил Богиню Красоты, разлетелась по всему миру."
         [1]
          1 string data = "          Você conseguiu. VOCÊ REALMENTE CONSEGUIU! Ao sair dos esgotos, todo o povo do reino estava em festa, comemorando, pois havia recuperado sua beleza. A notícia de que a Deusa da Beleza havia sido derrotada por um herói se espalhou pelos quatro cantos do mundo."
         [2]
@@ -93083,7 +93083,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "         The news that spread was: "Has a demigod arisen among us? Could he be the world's salvation?" Everyone wanted to touch you and look at you, but they had so much respect for you that when they saw you, they knelt on the ground in gratitude and reverence."
+         1 string data = "         По всему миру разнеслась такая весть: "Has a demigod arisen among us? Could he be the world's salvation?" Everyone wanted to touch you and look at you, but they had so much respect for you that when they saw you, they knelt on the ground in gratitude and reverence."
         [1]
          1 string data = "           A notícia que espalharam era: "Um semi-deus surgiu entre nós, seria ele a salvação do mundo?" Todos queriam te tocar e olhar, mas eles tinham tanto respeito por você que, quando te viam, ajoelhavam-se no chão em forma de gratidão e reverência."
         [2]
@@ -93112,7 +93112,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "          But you knew that your potential was much greater than that. A demigod? That's a joke. You are above that. It was time for the Gods to get ready because you were just getting started.."
+         1 string data = "          Но вы знали, что способны на гораздо большее. Полубог? Да это смешно. Вы стоите выше этого. Богам пора приготовиться: вы только начинаете..."
         [1]
          1 string data = "           Mas você sabia que seu potencial era muito maior do que isso. Semi-Deus? Tão de brincadeira? Você está acima disso. Era bom os Deuses se prepararem, pois você está apenas começando..."
         [2]
@@ -93460,7 +93460,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "        The end of the grand tournament finally comes to an end, you are defeated and forgotten by everyone! Passed out in the middle of the arena, the guards think you're dead and throw you in a pile of dead bodies."
+         1 string data = "        Великий турнир наконец завершён. Вы потерпели поражение, и все о вас забыли! Без сознания посреди арены, вы кажетесь стражникам мёртвым, и они бросают вас в кучу трупов."
         [1]
          1 string data = "        O fim do grande torneio finalmente chega ao fim, você é derrotado e esquecido por todos! Desmaiado no meio da arena, os guardas acham que você está morto e jogam você numa pilha de corpos mortos."
         [2]
@@ -93489,7 +93489,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "         After a few days, you wake up inside a henhouse, being attacked by a group of chickens. You then walk back through the Kingdom, but no one recognizes you, it's like you're a ghost. With your defeat, all wives now belonged to the greatest Hero of all, Juggermon!"
+         1 string data = "         Несколько дней спустя вы приходите в себя в курятнике, где на вас нападает стая куриц. Вы возвращаетесь в королевство, но никто вас не узнаёт — словно вы призрак. После вашего поражения все жёны теперь принадлежат величайшему из героев — Джаггермону!"
         [1]
          1 string data = "        Depois de alguns dias, você acorda dentro de um galinheiro, sendo atacado por um grupo de galinhas. Você então volta andar pelo Reino, mas ninguem reconhece você, é como se você fosse um fantasma. Com sua derrota, todas as esposas agora eram do maior Herói de todos, Juggermon! "
         [2]
@@ -93518,7 +93518,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "        Despite having lost the grand hero tournament, you raised your head, took the feathers out of your ass and went on your way, because a true hero never gives up. YOU WILL RISE AGAIN!!"
+         1 string data = "        Несмотря на поражение в великом турнире героев, вы подняли голову, вытащили перья из задницы и отправились дальше. Ведь настоящий герой никогда не сдаётся. ВЫ ЕЩЁ ВОССТАНЕТЕ!!"
         [1]
          1 string data = "        Apesar de ter perdido o grande torneio dos heróis, você levantou a cabeça, tirou as penas que estavam no seu rabo e seguiu seu caminho, pois um verdadeiro herói nunca desiste. VOCÊ IRÁ SE ERGUER NOVAMENTE!!"
         [2]
@@ -93547,7 +93547,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "        The grand hero tournament finally comes to an end and you are the greatest Hero of all! The crowd won't stop screaming your name and start throwing their underclothes in your direction! Naked, the crowd invades the arena and starts celebrating with you, they throw you in the air and start a cult in your name!"
+         1 string data = "        Великий турнир героев наконец завершён, и вы стали величайшим Героем всех времён! Толпа без умолку скандирует ваше имя и бросает в вашу сторону своё нижнее бельё! Люди раздеваются, врываются на арену и празднуют вместе с вами: подбрасывают вас в воздух и создают культ в вашу честь!"
         [1]
          1 string data = "        O grande torneio finalmente chega ao fim e você é o maior Herói de todos! A torcida não para de gritar seu nome e começam a jogar suas roupas intimas na sua direção! Pelados, a torcida invade a arena e começa a comemorar com você, eles jogam você para o alto e iniciam um culto em seu nome!"
         [2]
@@ -93576,7 +93576,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "        After your victory, the news spread and people started to see you as a new God, the old God they believed in no longer existed, now all prayers were made for you. All the evil that existed in the world disappeared. You've traveled the world, ended 837 wars, saved over 7541 marriages, and discovered secret places never before accessed by an ordinary human."
+         1 string data = "        После вашей победы весть разлетелась повсюду, и люди начали считать вас новым богом. Прежнего бога больше не существовало — теперь все молитвы обращали к вам. Всё зло в мире исчезло. Вы объездили весь свет, завершили 837 войн, спасли более 7541 брака и открыли тайные места, куда прежде не ступала нога обычного человека."
         [1]
          1 string data = "        Depois da sua vitória, as noticias se espalharam e as pessoas começaram a ve-lo como um novo Deus, o antigo Deus que elas acreditavam nao existia mais, agora todas as preces eram feitas pra você. Todo o mal que existia no mundo deixou de existir. Você viajou pelo mundo todo, acabou com 837 guerras, salvou mais de 7541 casamentos e descobriu lugares secretos nunca antes acessados por um humano comum."
         [2]
@@ -93605,7 +93605,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "        You were the greatest hero of all time, but now what? There must be something you couldn't do! The answer was simple: Gods! You were no longer a hero, you wanted to become a true god. You then go on your new journey, now in search of other Gods to test your newfound strength!"
+         1 string data = "        Вы стали величайшим героем всех времён. Но что теперь? Неужели осталось что-то, чего вы не можете сделать? Ответ прост: боги! Вы больше не хотите быть героем — вы желаете стать настоящим богом. И отправляетесь в новое путешествие, чтобы найти других богов и испытать обретённую силу!"
         [1]
          1 string data = "         Você era o maior herói de todos os tempos, mas e agora? Devia existir algo que voce não fosse capaz de fazer! A resposta era simples: Deuses! Você já não era mais um herói, você tinha se tornado um Deus. Você então segue sua jornada, agora em busca de outros Deuses para testar sua nova força!"
         [2]
@@ -94330,7 +94330,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "Reach level 20 to learn "Mind Reading" skill and see their deepest and hot desires."
+         1 string data = "Достигните 20-го уровня, чтобы изучить "Mind Reading" skill and see their deepest and hot desires."
         [1]
          1 string data = "Alcance o nível 20 para aprender a habilidade de "Leitura de Mentes" e ver seus desejos mais profundos e ardentes."
         [2]
@@ -94417,7 +94417,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "IN DEVELOPMENT...\n\nAVAILABLE SOON."
+         1 string data = "В РАЗРАБОТКЕ...\n\nСКОРО БУДЕТ ДОСТУПНО."
         [1]
          1 string data = "EM DESENVOLVIMENTO...\n\nDISPONÍVEL EM BREVE."
         [2]
@@ -94794,7 +94794,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "NO,\nFUCK YOU"
+         1 string data = "НЕТ,\nДА ПОШЁЛ ТЫ"
         [1]
          1 string data = "NÃO,\nFODA-SE"
         [2]
@@ -95490,7 +95490,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "<color=#FDBB1E>Gifts</color> fall from the sky starting from <color=#FDBB1E>level 17</color>.\nTo <color=#FDBB1E>change weapons</color>, unlock your house and use the <color=#FDBB1E>furniture</color>: Change Sword."
+         1 string data = "<color=#FDBB1E>Подарки</color> начинают падать с неба с <color=#FDBB1E>17-го уровня</color>.\nЧтобы <color=#FDBB1E>сменить оружие</color>, откройте свой дом и воспользуйтесь <color=#FDBB1E>мебелью</color>: «Смена меча»."
         [1]
          1 string data = "<color=#FDBB1E>PRESENTES</color> CAEM DO CÉU A PARTIR DO <color=#FDBB1E>NÍVEL 17</color>.\nPARA <color=#FDBB1E>TROCAR DE ARMA</color>, LIBERE A SUA CASA E USE O <color=#FDBB1E>MÓVEL</color>: MUDAR ESPADA."
         [2]
@@ -96418,7 +96418,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "FIND SR. EDWARD AND EARN THE "LOUVA-MOBILE" TO UNLOCK THIS SECTION OF THE STORE"
+         1 string data = "НАЙДИТЕ СЭРА ЭДВАРДА И ПОЛУЧИТЕ "LOUVA-MOBILE" TO UNLOCK THIS SECTION OF THE STORE"
         [1]
          1 string data = "ENCONTRE SR. EDWARD E GANHE O LOUVA-MÓVEL PARA DESBLOQUEAR ESSA SESSÃO DA LOJA"
         [2]
@@ -97288,7 +97288,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "Loading your data.\nWait in silence so you dont awaken the dragon..."
+         1 string data = "Загружаем ваши данные.\nСоблюдайте тишину, чтобы не разбудить дракона..."
         [1]
          1 string data = "Carregando seus dados.\nAguarde em silêncio para não acordar o dragão..."
         [2]
@@ -97520,7 +97520,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "50.000 Gold +\n4x Furniture Pile of Gold"
+         1 string data = "50 000 золота +\n4 предмета мебели «Куча золота»"
         [1]
          1 string data = "50.000 de Ouro +\n4x Móvel Pilha de Ouro"
         [2]
@@ -97781,7 +97781,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "ACCEPT\nQUEST"
+         1 string data = "ПРИНЯТЬ\nЗАДАНИЕ"
         [1]
          1 string data = "ACEITAR\nMISSÃO"
         [2]
@@ -98187,7 +98187,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "QUEST\nDIFFICULTY:"
+         1 string data = "СЛОЖНОСТЬ\nЗАДАНИЯ:"
         [1]
          1 string data = "DIFICULDADE\nDA MISSÃO:"
         [2]
@@ -98767,7 +98767,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = " FIRST "
+         1 string data = " ПЕРВЫЙ "
         [1]
          1 string data = " PRIMEIRA "
         [2]
@@ -98796,7 +98796,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = " PURCHASE!"
+         1 string data = " ПОКУПКА!"
         [1]
          1 string data = " COMPRA!"
         [2]
@@ -99724,7 +99724,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "This dragon scale symbolizes that you successfully tamed dragon. "
+         1 string data = "Эта чешуйка дракона — знак того, что вам удалось приручить дракона. "
         [1]
          1 string data = "Essa escama de dragão simboliza que você conseguiu domar um dragão."
         [2]
@@ -103813,7 +103813,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "The only thing you can hear is the noise of the wind, it seems that everyone is afraid to approach because of the curse. The coffin is covered with sand, but you approach and notice that some writing is hidden behind the sand: "Instruction manual: to open the coffin, press the button located on the back of the coffin." You press the button and a device is activated, opening the coffin. At that moment, a mist comes out of the coffin and zombies start to come off the ground. But apparently, they seem to like you! They think you are their father."
+         1 string data = "Слышен лишь шум ветра. Кажется, все боятся приближаться из-за проклятия. Гроб занесён песком, но вы подходите ближе и замечаете надпись, скрытую под песком: "Instruction manual: to open the coffin, press the button located on the back of the coffin." You press the button and a device is activated, opening the coffin. At that moment, a mist comes out of the coffin and zombies start to come off the ground. But apparently, they seem to like you! They think you are their father."
         [1]
          1 string data = "A única coisa que você consegue ouvir é o barulho do vento, parece que todos tem medo de se aproximar por causa da maldição. O caixão está coberto de areia, mas você se aproxima e nota que algumas escritas estão escondidas atrás da areia: “Manual de instrução: para abrir o caixão, aperte o botão localizado na parte de trás do caixão.” Você aperta o botão e um dispositivo é acionado abrindo o caixão. Nesse momento uma névoa sai de dentro do caixão e zumbis começam a sair do chão. Mas ao que parece, todos parecem gostar de você! Eles acham que você é pai deles."
         [2]
@@ -103929,7 +103929,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "The only thing you can hear is the noise of the wind, it seems that everyone is afraid to approach because of the curse. The coffin is covered with snow, but you approach and notice that some writing is hidden behind the snow: "Instruction manual: to open the coffin, press the button located on the back of the coffin." You press the button and a device is activated, opening the coffin. At that moment, a mist comes out of the coffin and zombies start to come off the ground. But apparently, they seem to like you! They think you are their father."
+         1 string data = "Слышен лишь шум ветра. Кажется, все боятся приближаться из-за проклятия. Гроб занесён снегом, но вы подходите ближе и замечаете надпись, скрытую под снегом: "Instruction manual: to open the coffin, press the button located on the back of the coffin." You press the button and a device is activated, opening the coffin. At that moment, a mist comes out of the coffin and zombies start to come off the ground. But apparently, they seem to like you! They think you are their father."
         [1]
          1 string data = "A única coisa que você consegue ouvir é o barulho do vento, parece que todos tem medo de se aproximar por causa da maldição. O caixão está coberto de gelo, mas você se aproxima e nota que algumas escritas estão escondidas atrás da areia: “Manual de instrução: para abrir o caixão, aperte o botão localizado na parte de trás do caixão.” Você aperta o botão e um dispositivo é acionado abrindo o caixão. Nesse momento uma névoa sai de dentro do caixão e zumbis começam a sair do chão. Mas ao que parece, todos parecem gostar de você! Eles acham que você é pai deles."
         [2]
@@ -104567,7 +104567,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "Your sanity is questionable, as you opt to take the flaming poster. As it burns and scorches your fingers, you manage to read part of it: "EXTRA EXTRA, everyone who married the princess disappeared, and now she wants a new prince charming!.....Appear in 3 days at the...." The poster disintegrates before you can finish reading. You continue your journey with burned fingers."
+         1 string data = "Ваше здравомыслие вызывает сомнения: вы решаете взять горящий плакат. Обжигая пальцы, вам удаётся прочесть часть надписи: "EXTRA EXTRA, everyone who married the princess disappeared, and now she wants a new prince charming!.....Appear in 3 days at the...." The poster disintegrates before you can finish reading. You continue your journey with burned fingers."
         [1]
          1 string data = "Você não bate bem da cabeça e decide pegar o cartaz que já está pegando fogo. Conforme o cartaz pega fogo e queima seus dedos, vo consegue ler uma parte: "EXTRA EXTRA, todos que casaram com a princesa desapareceram, e agora ela quer um novo principe encantado...Apresente-se em 3 dias no...." O cartaz vira cinza antes que voce consiga ler o final. Você então segue viagem com os dedos queimados."
         [2]
@@ -104625,7 +104625,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "The fire is blazing; reaching in would cause a serious burn. Instead, you ingeniously decide to read the poster without touching it. It reads: "EXTRA EXTRA, the king is tired of his daughter, first to arrive gets her!... correction... The missing King of Grimar announces the hand of the princess to the most handsome knight. Everyone who married the princess before disappeared, and now she wants a new prince charming...Appear in 3 days at the castle entrance.""
+         1 string data = "Пламя бушует, и попытка дотянуться до плаката закончилась бы серьёзными ожогами. Вместо этого вы гениально решаете прочитать его, не прикасаясь. На нём написано: "EXTRA EXTRA, the king is tired of his daughter, first to arrive gets her!... correction... The missing King of Grimar announces the hand of the princess to the most handsome knight. Everyone who married the princess before disappeared, and now she wants a new prince charming...Appear in 3 days at the castle entrance.""
         [1]
          1 string data = "O fogo está muito forte, colocar a mão ali resultaria em uma queimadura grave. Então você tem a brilhante ideia de ler o cartaz sem precisar pegá-lo. No cartaz você lê: “EXTRA EXTRA, o rei cansou de sua filha, o primeiro a chegar leva!...correção… O Rei desaparecido de Grimar anuncia a mão da princesa ao cavaleiro mais bonito. Todos que casaram com a princesa antes desapareceram, e agora ela quer um novo principe encantado...Apresentem-se em 3 dias no portão do castelo.”"
         [2]
@@ -104683,7 +104683,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "An immense energy radiates from the object, as if it were alive and craving for blood. Hesitant, you place your hand inside, but the object detects your fear. A voice resonates in your mind: "You are unworthy of my armor; begone!" The object snaps shut, almost severing your arm. You flee, bleeding and horrified."
+         1 string data = "От предмета исходит колоссальная энергия, словно он живой и жаждет крови. Сомневаясь, вы просовываете внутрь руку, но предмет чувствует ваш страх. В голове раздаётся голос: "You are unworthy of my armor; begone!" The object snaps shut, almost severing your arm. You flee, bleeding and horrified."
         [1]
          1 string data = "Uma energia poderosíssima emana de dentro da coisa, é como se ela estivesse viva e sedenta por sangue. Apreensivo, você decide colocar a mão dentro da coisa…mas a coisa sente o medo emanando de você. E logo uma voz vibra dentro de sua cabeça: "Você não é digno para vestir minha armadura, sai daqui sua putinha” . A coisa fecha e quase arranca seu braço. Você sai ensanguentado e aterrorizado."
         [2]
@@ -104712,7 +104712,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "An immense energy radiates from the object, as if it were alive and craving for blood. Resolved to make sacrifices to conquer the gods, you choose to place your hand inside the object. Almost immediately, a voice resonates in your mind: "Seek the other pieces of the armor, and your power shall be boundless.""
+         1 string data = "От предмета исходит колоссальная энергия, словно он живой и жаждет крови. Решив принести жертвы ради покорения богов, вы просовываете внутрь руку. Почти сразу в голове раздаётся голос: "Seek the other pieces of the armor, and your power shall be boundless.""
         [1]
          1 string data = "Uma energia poderosíssima emana de dentro da coisa, é como se ela estivesse viva e sedenta por sangue. Mas para derrotar os deuses, sacrifícios precisam ser feitos. Você então decide colocar a mão dentro da coisa… e logo uma voz vibra dentro de sua cabeça: “Encontre as outras partes da armadura, encontre e seu poder será ilimitado”."
         [2]
@@ -104770,7 +104770,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "Oink! Oink! "You kiss the pig and nothing happens. It's just a pig dressed as a princess eating her whole wheat bread.""
+         1 string data = "Хрю-хрю! "You kiss the pig and nothing happens. It's just a pig dressed as a princess eating her whole wheat bread.""
         [1]
          1 string data = "Ooiink! Oink! "Você beija a porca e nada acontece. Trata-se de apenas uma porca vestida de princesa comendo seu pão integral""
         [2]
@@ -105118,7 +105118,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "An immense energy radiates from the object, as if it were alive and craving for blood. Hesitant, you place your hand inside, but the object detects your fear. A voice resonates in your mind: "You are unworthy of my armor; begone!" The object snaps shut, almost severing your arm. You flee, bleeding and horrified."
+         1 string data = "От предмета исходит колоссальная энергия, словно он живой и жаждет крови. Сомневаясь, вы просовываете внутрь руку, но предмет чувствует ваш страх. В голове раздаётся голос: "You are unworthy of my armor; begone!" The object snaps shut, almost severing your arm. You flee, bleeding and horrified."
         [1]
          1 string data = "Uma energia poderosíssima emana de dentro da coisa, é como se ela estivesse viva e sedenta por sangue. Apreensivo, você decide colocar a mão dentro da coisa…mas a coisa sente o medo emanando de você. E logo uma voz vibra dentro de sua cabeça: "Você não é digno para vestir minha armadura, sai daqui sua putinha” . A coisa fecha e quase arranca seu braço. Você sai ensanguentado e aterrorizado."
         [2]
@@ -105147,7 +105147,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "An immense energy radiates from the object, as if it were alive and craving for blood. Resolved to make sacrifices to conquer the gods, you choose to place your hand inside the object. Almost immediately, a voice resonates in your mind: "Seek the other pieces of the armor, and your power shall be boundless.""
+         1 string data = "От предмета исходит колоссальная энергия, словно он живой и жаждет крови. Решив принести жертвы ради покорения богов, вы просовываете внутрь руку. Почти сразу в голове раздаётся голос: "Seek the other pieces of the armor, and your power shall be boundless.""
         [1]
          1 string data = "Uma energia poderosíssima emana de dentro da coisa, é como se ela estivesse viva e sedenta por sangue. Mas para derrotar os deuses, sacrifícios precisam ser feitos. Você então decide colocar a mão dentro da coisa… e logo uma voz vibra dentro de sua cabeça: “Encontre as outras partes da armadura, encontre e seu poder será ilimitado”."
         [2]
@@ -105263,7 +105263,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "Nose pinched, you approach that mess to brainstorm a master strategy. Looking closely, you brain kicks into overdrive, working out a mathematical formula for a back-flipping leap over the poop, retrieving what was inside with your sword's tip. The math was just kid's stuff: "Hypotenuse squared, minus the cosine of 30, plus the square root of 92". Your flip was textbook perfection, a feat so fabulous you instantly knew you would be never be able to replicate it. And jackpot! You found a piece of the Devourer's armor."
+         1 string data = "Зажав нос, вы подходите к этой куче, чтобы придумать гениальный план. Присмотревшись, вы заставляете мозг работать на полную мощность и вычисляете формулу для сальто через навоз, чтобы достать спрятанное кончиком меча. Математика для вас — детская забава: "Hypotenuse squared, minus the cosine of 30, plus the square root of 92". Your flip was textbook perfection, a feat so fabulous you instantly knew you would be never be able to replicate it. And jackpot! You found a piece of the Devourer's armor."
         [1]
          1 string data = "Você se aproxima com o nariz trancado para elaborar melhor a estratégia. Olhando de perto, você usa seu cérebro de herói, e em instantes calcula um salto mortal de costas por cima da merda alcançando o que estava dentro com a ponta de sua espada. O cálculo era simples: “Hipotenusa ao quadrado, menos cosseno de 30, + raiz quadrada de 92”. Seu salto foi tão perfeito que era impossível realizar aquela façanha novamente. Você achou um pedaço da armadura do Devorador."
         [2]
@@ -105640,7 +105640,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "As the reincarnation of the ancient pharaoh, magic barriers are just minor annoyances. You shatter the magical barrier around the tower, only to find another guarding the door. The living locks address you, "We are the twin locks, yin and yang. Only enlightened beings may enter the Tower of Happiness.""
+         1 string data = "Будучи перерождением древнего фараона, вы считаете магические барьеры сущей мелочью. Вы разбиваете защиту вокруг башни, но у двери обнаруживается ещё один барьер. Живые замки обращаются к вам: "We are the twin locks, yin and yang. Only enlightened beings may enter the Tower of Happiness.""
         [1]
          1 string data = "Você é a reencarnação do antigo faraó, não existe nenhuma magia que você não possa decifrar. Você quebra a barreira mágica envolta da torre, mas outra barreira está bloqueando a porta. Ao se aproximar os cadeados parecem ter vida própria e falam com você: “Nós somos os cadeados gêmeos, somos yin e yang, apenas os seres considerados iluminados podem adentrar a torre da felicidade.”"
         [2]
@@ -105727,7 +105727,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "A suspiciously pristine chest in an abandoned library screams "trap""
+         1 string data = "Подозрительно чистый сундук в заброшенной библиотеке буквально кричит: "trap""
         [1]
          1 string data = "*Um baú muito limpo para um biblioteca abandonada, no minimo suspeito*"
         [2]
@@ -106597,7 +106597,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "You hold the egg in your hand, encouraging it to trust in its own potential, then launch it skyward with all your might. The egg cracks open, and its first steps become "my first flight." From then on, it was all about the airtime."
+         1 string data = "Вы держите яйцо в руках, убеждаете его поверить в собственные силы, а затем изо всех сил подбрасываете в небо. Скорлупа трескается, и его первые шаги превращаются в "my first flight." From then on, it was all about the airtime."
         [1]
          1 string data = "Você pega o ovo na mão e manda ele confiar no próprio potencial, arremessando ele com toda sua força em direção aos céus. O ovo se quebra e os seus primeiros passos se tornaram “meu primeiro voo.” Depois desse dia, ele nunca mais parou de voar."
         [2]
@@ -106713,7 +106713,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "Among the thousands of books in the library, you pick the first edition of "The Ultimate Guide to Iron Biceps." You haven't even started reading, and you've already gained +5 strength."
+         1 string data = "Среди тысяч книг в библиотеке вы выбираете первое издание произведения "The Ultimate Guide to Iron Biceps." You haven't even started reading, and you've already gained +5 strength."
         [1]
          1 string data = "Dentre os milhares de livros na biblioteca, você escolhe a 1 edição do livro “O Guia Supremo dos Bíceps de Aço”. Antes mesmo de ler você já ganha +5 de força."
         [2]
@@ -107148,7 +107148,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "You try to use the little magic knowledge that you have, the only thing you can decrypt is: "go fuck yourself." This is probably the wrong translation."
+         1 string data = "Вы пытаетесь применить скромные познания в магии. Единственное, что вам удаётся расшифровать: "go fuck yourself." This is probably the wrong translation."
         [1]
          1 string data = "Você tenta usar o pouco conhecimento de magia que possui, a única coisa que você consegue decifrar é: “vai toma no cu”. Provavelmente você tenha decifrado errado."
         [2]
@@ -108917,7 +108917,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "An old wise man once said to me: "Size doesn't matter." I'm sure you agree with me, right?"
+         1 string data = "Один старый мудрец как-то сказал мне: "Size doesn't matter." I'm sure you agree with me, right?"
         [1]
          1 string data = "Um velho sabia uma vez me disse: “Tamanho não é documento”. Tenho certeza que você concorda comigo, certo?"
         [2]
@@ -111817,7 +111817,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "Bara buuuu biiinuuuu babiparu puuuuu ratatu! Oh yeah lets dance baby blue! radadaaaaaaam! "
+         1 string data = "Бара буууу бииинуууу бабипару пуuuуу ратату! О да, потанцуем, детка! Рададааааам! "
         [1]
          1 string data = "Bara buuuu biiinuuuu babiparu puuuuu ratatu! Oh yeah lets dance baby blue! radadaaaaaaam!"
         [2]
@@ -112484,7 +112484,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "But I'm broooooookeeee!!!! "
+         1 string data = "Но я же нищийииии!!!! "
         [1]
          1 string data = "Mas eu estou queeeeeebraaaaadoooo..."
         [2]
@@ -117820,7 +117820,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "Look up! A portal is already being opened right over the kingdom, and if that's what we imagine, it intends to release the Soul Eater to kill everyone. "
+         1 string data = "Посмотрите наверх! Прямо над королевством уже открывается портал. Судя по всему, через него собираются выпустить Пожирателя душ, чтобы он всех уничтожил."
         [1]
          1 string data = "Olhe pra cima, um portal está sendo aberto bem em cima do reino, e se for o que imaginamos, ele pretende liberar o Devorador de Almas para matar todos."
         [2]
@@ -121387,7 +121387,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "Alright then. "
+         1 string data = "Ну что ж. "
         [1]
          1 string data = "Que pena!"
         [2]
@@ -121561,7 +121561,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "“"Dear Executioner <3. I know you wear this hood because you’re ugly as hell, but I love you with all my heart! My hammer will always be yours. With love, John the Blacksmith”""
+         1 string data = "«"Dear Executioner <3. I know you wear this hood because you’re ugly as hell, but I love you with all my heart! My hammer will always be yours. With love, John the Blacksmith”""
         [1]
          1 string data = """Querido Carrasco <3. Eu sei que você veste esse capuz pq você é feio pra porra, mas eu te amo mesmo assim. Meu martelo será sempre seu! Com amor, John o Ferreiro"""
         [2]
@@ -122054,7 +122054,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "Could you ask some of your followers to protect my farm? You never know when the monsters will attack again. I can afford that. "
+         1 string data = "Не мог бы ты попросить кого-нибудь из своих последователей защитить мою ферму? Никогда не знаешь, когда монстры нападут снова. Я могу за это заплатить. "
         [1]
          1 string data = "Você poderia pedir para alguns dos seus seguidores protegerem minha fazenda? Nunca se sabe quando os monstros vão atacar novamente. Eu posso pagar por isso."
         [2]
@@ -122083,7 +122083,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "3 ears of corn and 10 gold coins, that's all I have! "
+         1 string data = "Три початка кукурузы и 10 золотых монет — вот и всё, что у меня есть! "
         [1]
          1 string data = "3 espigas de milho e 10 moedas de ouro, é tudo que eu tenho!"
         [2]
@@ -123707,7 +123707,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "“Stones don't hold grudges or anger. They are grateful to have met you.""
+         1 string data = "«Камни не умеют злиться и таить обиды. Они благодарны за встречу с тобой.»""
         [1]
          1 string data = "“Pedras não guardam rancor ou raiva. Elas são gratas por terem conhecido você.""
         [2]
@@ -123765,7 +123765,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "“They can't hear you, but they can feel the warmth of your heart. They are grateful to have met you.""
+         1 string data = "«Они не слышат тебя, но чувствуют тепло твоего сердца. Они благодарны за встречу с тобой.»""
         [1]
          1 string data = "“Elas não podem te escutar, mas conseguem sentir o calor de seu coração. Elas são gratas por terem conhecido você.""
         [2]
@@ -127158,7 +127158,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "Since we're married now and you have the riding skill. Wouldn't you mind riding me? "
+         1 string data = "Раз уж мы теперь женаты, а ты умеешь ездить верхом, не хочешь прокатиться на мне? "
         [1]
          1 string data = "Já que estamos casados agora e você aprendeu a habilidade de montaria. Você não quer montar em mim?"
         [2]
@@ -129536,7 +129536,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "You are right, you are a HERO... And heroes need to make sacrifices! Don't worry, I won't tell anyone it was you. "
+         1 string data = "Ты прав, ты же ГЕРОЙ... А героям приходится приносить жертвы! Не волнуйся, я никому не скажу, что это был ты. "
         [1]
          1 string data = "Você está certo! Você é um herói...e heróis precisam fazer sacrificios! Não se preocupe, eu não irei contar para ninguém que foi você.  "
         [2]
@@ -130203,7 +130203,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "Congratulations. I didn't think you would get this far. Now that you've reached level 20, it's time to become a Knight. "
+         1 string data = "Поздравляю! Не думал, что ты зайдёшь так далеко. Теперь, когда ты достиг 20-го уровня, пора стать рыцарем."
         [1]
          1 string data = "Meus parabéns. Não achei que chegaria tão longe. Agora que chegou no level 20 está na hora de virar um Cavaleiro."
         [2]
@@ -130725,7 +130725,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "Now do you want an advice for your life? An old friend taught me. "
+         1 string data = "Хочешь совет на всю жизнь? Меня ему научил старый друг."
         [1]
          1 string data = "Quer um conselho para sua vida agora? Um velho amigo que me ensinou."
         [2]
@@ -130783,7 +130783,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "As my old friend Paralytic Dinosaur used to say... "Everyone will die one day. And they only die once.""
+         1 string data = "Как говаривал мой старый друг, Парализованный Динозавр... "Everyone will die one day. And they only die once.""
         [1]
          1 string data = "Como dizia meu velho amigo Dinossauro Paralítico... "Todo mundo vai morrer um dia. E só se morre uma vez." "
         [2]
@@ -132030,7 +132030,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "I knew a man once who said, "Death smiles at us all. All a man can do is smile back.” "
+         1 string data = "Однажды я знал человека, который сказал: "Death smiles at us all. All a man can do is smile back.” "
         [1]
          1 string data = "Eu conheci um homem uma vez que disse: " A morte sorri para todos nós. Tudo que um homem pode fazer é sorrir de volta.""
         [2]
@@ -135771,7 +135771,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "Would you like to confess your sins? "
+         1 string data = "Не желаете исповедаться? "
         [1]
          1 string data = "Gostaria de confessar seus pecados?"
         [2]
@@ -135858,7 +135858,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "Did you hear about the tragedy that happened? It looks like a snake swallowed the farmer, it was hidden in his basket. "
+         1 string data = "Слышал о случившейся трагедии? Похоже, змея проглотила фермера — она пряталась в его корзине."
         [1]
          1 string data = "Você ouviu a tragédia que aconteceu? Parece que uma cobra engoliu o fazendeiro, ela estava escondida dentro do cesto dele. "
         [2]
@@ -137279,7 +137279,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "You're lying, they don't exist. "
+         1 string data = "Ты лжёшь, их не существует."
         [1]
          1 string data = "Mentiroso, elas não existem. Por que insiste em mentir para mim?"
         [2]
@@ -138555,7 +138555,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "(It looks like someone just killed that mouse, who was it?) "
+         1 string data = "(Похоже, кто-то только что убил эту мышь. Кто бы это мог быть?) "
         [1]
          1 string data = "(Parece que alguém acabou de matar esse rato, quem será que foi?)"
         [2]
@@ -138613,7 +138613,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "Thank you for making my daughter's dream come true. Now that you are married, you are part of the family! Hi-Five! "
+         1 string data = "Спасибо, что исполнил мечту моей дочери. Теперь, когда вы женаты, ты часть нашей семьи! Дай пять! "
         [1]
          1 string data = "Obrigado por realizar o sonho da minha filha. Agora que vocês se casaram, você é parte da família real!"
         [2]
@@ -141194,7 +141194,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "Why not? You broke my heart...I shall return to the bottom of the sea, goodbye. "
+         1 string data = "Почему бы и нет? Ты разбил мне сердце... Я возвращаюсь на морское дно. Прощай."
         [1]
          1 string data = "Por que não? Meu coração dói...Eu deveria retornar para o fundo do mar, adeus."
         [2]
@@ -142557,7 +142557,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "But before I go! Maaaan, you're insane. Thank you for playing, wish you all the best. The Kingdom is on debt with you! "
+         1 string data = "Но перед уходом! Чувак, ты просто безумен. Спасибо за игру, желаю тебе всего наилучшего. Королевство перед тобой в долгу! "
         [1]
          1 string data = "Mas antes de eu ir! Caaara, você é insano. Obrigado por jogar, desejo-lhe tudo de bom. O Reino está em dívida com você!"
         [2]
@@ -142615,7 +142615,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "My name on Discord is "hnrqfaitta". See you!"
+         1 string data = "Моё имя в Discord — "hnrqfaitta". See you!"
         [1]
          1 string data = "Meu nome no discord é "hnrqfaitta". Até mais!"
         [2]
@@ -143021,7 +143021,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "You are even more handsome.......Ok, enough with the small talk. "
+         1 string data = "Ты стал ещё красивее... Ладно, хватит болтать."
         [1]
          1 string data = "Você ta até mais bonito..."
         [2]
@@ -144355,7 +144355,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "Alright, just a little clue for ya: starts with "Sub" and ends with "World.""
+         1 string data = "Ладно, вот тебе небольшая подсказка: начинается на "Sub" and ends with "World.""
         [1]
          1 string data = "Vou dar só uma dica então, começa com Sub, e termina com Mundo."
         [2]
@@ -145225,7 +145225,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "Kept mutterin': "Someone ki... Killed my br... br... brothers slain, who did it? ME CRUSH!!""
+         1 string data = "Всё бормотал: "Someone ki... Killed my br... br... brothers slain, who did it? ME CRUSH!!""
         [1]
          1 string data = "Ele não parava de falar: “Ma..mataram meus ir.. ir..mãos, quem ma…matou? EU ESMAGAR!!”"
         [2]
@@ -145631,7 +145631,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "But aren't you married? Your place in hell must be reserved already. "
+         1 string data = "Но разве ты не женат? Для тебя в аду уже наверняка забронировано местечко. "
         [1]
          1 string data = "Mas você não é casado? Seu lugar no inferno já deve estar reservado. "
         [2]
@@ -146791,7 +146791,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "Got some gold to spare for my shop expansion? I'd hit up the King, but the guards are all "Access Denied.""
+         1 string data = "Не найдётся немного золота на расширение моей лавки? Я бы обратился к королю, но вся стража "Access Denied.""
         [1]
          1 string data = "Você não tem algumas moedas de ouro para que eu possa expandir minha loja? Eu ia pedir para o Rei, mas os guardas não deixam ninguém passar. "
         [2]
@@ -148734,7 +148734,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "Yesterday is history, tomorrow is a mystery, and today is a gift. That's why it's called the "present.""
+         1 string data = "Вчера — уже история, завтра — загадка, а сегодня — подарок. Именно поэтому его называют "present.""
         [1]
          1 string data = "Ontem é história, amanhã é um mistério, e o hoje é um presente. É por isso que é chamado de "Presente"."
         [2]
@@ -149807,7 +149807,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "Oh, and 'cause I got the boot, you can just say "No" and still respawn. No video watchin' required."
+         1 string data = "А, и раз уж меня вышвырнули, можешь просто сказать "No" and still respawn. No video watchin' required."
         [1]
          1 string data = "Ah e já que eu fui demitido, você pode falar "Não" que você revive mesmo assim, nao precisa ver video."
         [2]
@@ -149981,7 +149981,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "Oh, and 'cause I got the boot, you can just say "No" and still respawn. I won’t charge anything, fuck the dev"
+         1 string data = "А, и раз уж меня вышвырнули, можешь просто сказать "No" and still respawn. I won’t charge anything, fuck the dev"
         [1]
          1 string data = "Ah e já que eu fui demitido, você pode falar "Não" que você revive mesmo assim, nao vou cobrar nada. Foda-se esses devs."
         [2]
@@ -153693,7 +153693,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "Easy enough, right? Just say "Yeah" if you're good to go."
+         1 string data = "Всё просто, правда? Просто скажи "Yeah" if you're good to go."
         [1]
          1 string data = "Bem fácil de entender né, apenas diga Sim se você entendeu."
         [2]
@@ -156129,7 +156129,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "Here's a hint: starts with "behind" and ends with "the bar.""
+         1 string data = "Вот подсказка: начинается на "behind" and ends with "the bar.""
         [1]
          1 string data = "Vou dar só uma dica então, começa com “atrás”, e termina “do Bar.”"
         [2]
@@ -157608,7 +157608,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "Or, did you hit your head and think, "Why not try and beat a God today?""
+         1 string data = "Или ты ударился головой и решил, что "Why not try and beat a God today?""
         [1]
          1 string data = "Ou você é burro o suficiente e realmente acredita que pode derrotar um Deus?"
         [2]
@@ -159522,7 +159522,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "She preached the whole "booze ain't good news" thing."
+         1 string data = "Она проповедовала целую "booze ain't good news" thing."
         [1]
          1 string data = "Ela falo que a bibida é um caminho sem volta."
         [2]
@@ -160015,7 +160015,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "Fancy some pirate-hunting? We share the booty 50/50. Oh, and I even got this "Most Wanted" poster to start us off."
+         1 string data = "Не хочешь поохотиться на пиратов? Добычу поделим пополам. И, кстати, у меня даже есть "Most Wanted" poster to start us off."
         [1]
          1 string data = "Tenho uma proposta para você: O que acha de caçarmos esses piratas e dividirmos a recompensa? Já tenho até o cartaz de procurado do primeiro."
         [2]
@@ -161407,7 +161407,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "First, I was like "Seriously?!", but then, his not-so-fresh hands worked as a makeshift lubricant to open the sewer."
+         1 string data = "Сначала я был такой: "Seriously?!", but then, his not-so-fresh hands worked as a makeshift lubricant to open the sewer."
         [1]
          1 string data = "Inicialmente fiquei confuso, mas aparentemente, com as mãos sujas, ele conseguiu lubrificar o bueiro e abri-lo."
         [2]
@@ -161523,7 +161523,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "First, I was like "Seriously?!", but then, his not-so-fresh hands worked as a makeshift lubricant to open the sewer."
+         1 string data = "Сначала я был такой: "Seriously?!", but then, his not-so-fresh hands worked as a makeshift lubricant to open the sewer."
         [1]
          1 string data = "Inicialmente fiquei confuso WTF??!! Mas aparentemente, com as mãos sujas, ele conseguiu lubrificar o bueiro e abri-lo."
         [2]
@@ -163582,7 +163582,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "Word on the street is you're playing "enter the dragon", true?"
+         1 string data = "По слухам, ты играешь в "enter the dragon", true?"
         [1]
          1 string data = "Fiquei sabendo que você precisa entrar dentro de um dragão, é verdade?"
         [2]
@@ -169150,7 +169150,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "What's the deal with this water? Doesn't scream "inviting", does it?"
+         1 string data = "Что не так с этой водой? Она совсем не похожа на "inviting", does it?"
         [1]
          1 string data = "Que tipo de água é essa? Não me parece segura pra viver."
         [2]
@@ -173993,7 +173993,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = " I even have the coordinates on how to get there. Do you have a piece of paper for me to write down the coordinates?"
+         1 string data = " У меня даже есть координаты, как туда добраться. Не найдётся листка, чтобы я мог их записать?"
         [1]
          1 string data = "Eu tenho até as coordenadas de como chegar lá. Você tem um papel para eu anotar as coordenadas?"
         [2]
@@ -174776,7 +174776,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "Hand over that ancient document, the one you folks call "ancient"!"
+         1 string data = "Отдай мне тот древний документ, который вы называете "ancient"!"
         [1]
          1 string data = "PASSA ESSE PAPEL VELHO PARA MIM! ESSE NEGÓCIO QUE VOCÊS CHAMAM DE MILENAR"
         [2]
@@ -175791,7 +175791,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "This book says that we carrots, from the vegetable family, are rich in vitamins. "
+         1 string data = "В этой книге сказано, что мы, морковь из семейства овощных, богаты витаминами. "
         [1]
          1 string data = "Esse livro diz que nós cenouras, da família vegetal, somos ricos em vitaminas."
         [2]
@@ -183650,7 +183650,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "What part of "rest in peace" don't you get?"
+         1 string data = "Что именно в словах "rest in peace" don't you get?"
         [1]
          1 string data = "Que parte do “descanse em paz” vocês não entendem?"
         [2]
@@ -185187,7 +185187,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "You got the password wrong, and all the treasures have been destroyed. "
+         1 string data = "Вы ввели неверный пароль, и все сокровища были уничтожены. "
         [1]
          1 string data = "Você errou a senha e todos os tesouros foram destruídos. "
         [2]
@@ -185274,7 +185274,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "You got the password wrong, and all the treasures have been destroyed. "
+         1 string data = "Вы ввели неверный пароль, и все сокровища были уничтожены. "
         [1]
          1 string data = "Você errou a senha e todos os tesouros foram destruídos. "
         [2]
@@ -185390,7 +185390,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "You got the password wrong, and all the treasures have been destroyed. "
+         1 string data = "Вы ввели неверный пароль, и все сокровища были уничтожены. "
         [1]
          1 string data = "Você errou a senha e todos os tesouros foram destruídos. "
         [2]
@@ -185477,7 +185477,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "You got the password wrong, and all the treasures have been destroyed. "
+         1 string data = "Вы ввели неверный пароль, и все сокровища были уничтожены. "
         [1]
          1 string data = "Você errou a senha e todos os tesouros foram destruídos. "
         [2]
@@ -185738,7 +185738,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "You got the password wrong, and all the treasures have been destroyed. "
+         1 string data = "Вы ввели неверный пароль, и все сокровища были уничтожены. "
         [1]
          1 string data = "Você errou a senha e todos os tesouros foram destruídos. "
         [2]
@@ -185825,7 +185825,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "You got the password wrong, and all the treasures have been destroyed. "
+         1 string data = "Вы ввели неверный пароль, и все сокровища были уничтожены. "
         [1]
          1 string data = "Você errou a senha e todos os tesouros foram destruídos. "
         [2]
@@ -185941,7 +185941,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "You got the password wrong, and all the treasures have been destroyed. "
+         1 string data = "Вы ввели неверный пароль, и все сокровища были уничтожены. "
         [1]
          1 string data = "Você errou a senha e todos os tesouros foram destruídos. "
         [2]
@@ -187072,7 +187072,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "*You found a dusty book that fell off the shelf, a rare volume on "The Forgotten Mathematics"*"
+         1 string data = "*Вы нашли пыльную книгу, упавшую с полки, — редкое издание о "The Forgotten Mathematics"*"
         [1]
          1 string data = "*Você encontrou um livro empoeirado que caiu da estante, um exemplar raro sobre "A Matemática Esquecida"*"
         [2]
@@ -187130,7 +187130,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "*You found a dusty book, a rare volume on "The Forgotten Mathematics"*"
+         1 string data = "*Вы нашли пыльную книгу — редкое издание о "The Forgotten Mathematics"*"
         [1]
          1 string data = "*Você encontrou um livro empoeirado, um exemplar raro sobre "A Matemática Esquecida*"
         [2]
@@ -192582,7 +192582,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "We prefer to call it a "Cult" to keep it low-key. At the back of the church, there's a door leading to a room beneath the Castle."
+         1 string data = "Мы предпочитаем называть это "Cult" to keep it low-key. At the back of the church, there's a door leading to a room beneath the Castle."
         [1]
          1 string data = "A gente prefere chamar de Culto, pra não levantar suspeitas. Nos fundos da igreja, tem uma porta que leva para uma sala embaixo do Castelo."
         [2]
@@ -194583,7 +194583,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "Remember my "no turning back" speech? But hey, here's some money. Go treat yourself. Who knows? It might inspire some wisdom."
+         1 string data = "Помнишь мой "no turning back" speech? But hey, here's some money. Go treat yourself. Who knows? It might inspire some wisdom."
         [1]
          1 string data = "Eu não falei que era um caminho sem volta? Agora pegue esse dinheiro e vá encher a cara, isso vai ajudá-lo a tomar as decisões certas."
         [2]
@@ -199194,7 +199194,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "You can turn off the effect of the Drink in the "EFFECTS" button at the top of the screen."
+         1 string data = "Эффект напитка можно отключить в разделе "EFFECTS" button at the top of the screen."
         [1]
          1 string data = "Você pode desativar o efeito da Bebida no botão "EFEITOS" no topo da tela."
         [2]
@@ -202529,7 +202529,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "Pentagram""
+         1 string data = "Пентаграмма""
         [1]
          1 string data = "Pentagrama"
         [2]
@@ -205139,7 +205139,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "Finish the song "Orgia entre Anões""
+         1 string data = "Продолжи песню "Orgia entre Anões""
         [1]
          1 string data = "Finalize a música "Orgia entre Anões""
         [2]
@@ -205864,7 +205864,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "Programmers\n<color=white>Ramon Carvalho\nPidro Soft</color>"
+         1 string data = "Программисты\n<color=white>Ramon Carvalho\nPidro Soft</color>"
         [1]
          1 string data = "Programadores\n<color=white>Ramon Carvalho\nPidro Soft</color>"
         [2]
@@ -205893,7 +205893,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "Artist and Game Designer\n<color=white>Henrique Faitta</color>"
+         1 string data = "Художник и гейм-дизайнер\n<color=white>Henrique Faitta</color>"
         [1]
          1 string data = "Artista e Game Designer\n<color=white>Henrique Faitta</color>"
         [2]
@@ -205922,7 +205922,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "Music and Sound Effects\n<color=white>Alan Medeiros \r\nZapSplat</color>"
+         1 string data = "Музыка и звуковые эффекты\n<color=white>Alan Medeiros \r\nZapSplat</color>"
         [1]
          1 string data = "Música e Efeitos Sonoros\n<color=white>Alan Medeiros \nZapSplat</color>"
         [2]
@@ -205951,7 +205951,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "Special Thanks to the Heroes\n<color=white>Niqula, Saitama, King Dragon, \nMonei, LordThoran, Aras\nWolfSolitario, Matooso, \nNi, Arthursan, Bruno Trezzi\nVicente Giacomini, Starklee\nColie, Yuri Vinicius (Dino.39X)\nRanvus, Sakuta, zeroBell\nZinc.orporate, Dragmar, Flamey\nZakepmeh,Wolfsolitario,omateco\nlekefoda, Des, NPC, luqwe\nAbraham-TJ, Draco, Dajani\nArleking, Junu, ManuKVI, Atumdelata321\nreteautergam, souz, LuiH02, HonkDog\nFelos, Babuzinn, Kissol, Moneiu,\nDennisBR, Okami The Creator,\nGabrielpess, ANTONIOCRAZY600\nhelin, Pc, DARK442ST, manoel\nSushi, Dio Brandowski, Davi\nJuuJ, Zephyr, Scahlen, Sir Keithhhh\nRafaelPT, Bobercules, akires1573\nAkcrai, guaxilin, Dio-Chad, pipe690\nShádou_o_urisso, GkZz, Hestia\nCyrius Bernardo, tio rex, Negan\nFIDDLEMYSTICK, Snowy, Mathzzz\nChecko, Aisaka, Kaiky_99, Deep\nreinowberry, HECTORG505, kuzu\nEl Perrito Super Gordito, alem0849\ngod_hakai, shadow_kvz, coolgamer14344\ncaiots, ultascooby__doo123, Tatsukisa\ngustwastaken, sam, Breno, PandaCRAZY\nMaxi, Voidziin, irineu, m_i_k_e_y3, milo103\nthomazshelby22, kavetum, King Dragon\nracoonboy149, STARKLEE, Luan\nRonaldo Convertido, JPBR0912, Tarima\nAaronRdz36, GUILHERME 2077\npendejosaurio, BELL, Mclovin Edu\nviniackermankkj, NobodySpecial, Hiro\nNatan, batatabatata_, batata, koromin123\nluffyzin, nubis_br, gañil, erick_2.0\nabajurcadeirante, Liatris(Praise the Moon)\nDroid, maga du bem, Metazoanglob3\nDR. ButSex, J4ckiwi, toni_boladao,\nI_have_a_mental_disorder, dnkk7\nkingzinho, Jason5466, DuckyBoi\nGabrielcomun, joseotaku123, Ary,\nCapitão Ghost, Andrew(Andy), fznXM\nbrunin7936, i_am_noob572814, zack\nlucky18, floridaman, Pedro(pito),xdbro__\nnightmare, vargo1224, Asadore, Ghost\ndudu_gg, Popcat, shimura146, UrhanGOD1724\nmiranha cuiabano, my name is dinosaru\ngabgamer33, oRaposa, kingCRB_\nTenebrosus(ÉoPop), plingo9622\nDiego Costa7777, Touka, Marcelino\nséculo perdido, hakedbyangel\nkayck5485, SR CORT, primedark\nICEDEMONFOXY, colie_bd, gustavoxx0\nSleepygoo, Andre, Scottkkj, pedrinhoADM\nJake, Pirinlampo, alguien, KKdvzyn, LUC\nGOD OF INFINITY, john_killer, idot\nkingzera_bjj, eugene lionheart (S-176)\nphobia the squirrelite emperor, Arthur Morgan\nReader, cenci_ferdan, Leonardo, Equallake\nX9Torrado, origami6990, rafael_ar_, Muta Mutic29\nGuiyzer, xtudo, Akira, King, Solidryan, Yatu\nGregory, Zeus, over_power, Bugado\nJeff223.3479, Yan_josefino, El_cojeabuelas3000\nCwolf714, memeenjoyer_01373, Rafael\ndjfjfjkdkdkfjdk, Fear, Alex, Autokiller11, Emebalt\nKaider, Ramiro, Lucas6969, Hillesheim9167\nNatsuninho_, DoumaKing, DUCORTE, freit4s\nEspadachim negro2.0, Nxx, Pedro Henrique\nVini01903, Exray sing, Miguel Vitor Rodrigo\nPaulo Cesar Pedroza, Hikari, Zanelapiz</color>"
+         1 string data = "Особая благодарность героям\n<color=white>Niqula, Saitama, King Dragon, \nMonei, LordThoran, Aras\nWolfSolitario, Matooso, \nNi, Arthursan, Bruno Trezzi\nVicente Giacomini, Starklee\nColie, Yuri Vinicius (Dino.39X)\nRanvus, Sakuta, zeroBell\nZinc.orporate, Dragmar, Flamey\nZakepmeh,Wolfsolitario,omateco\nlekefoda, Des, NPC, luqwe\nAbraham-TJ, Draco, Dajani\nArleking, Junu, ManuKVI, Atumdelata321\nreteautergam, souz, LuiH02, HonkDog\nFelos, Babuzinn, Kissol, Moneiu,\nDennisBR, Okami The Creator,\nGabrielpess, ANTONIOCRAZY600\nhelin, Pc, DARK442ST, manoel\nSushi, Dio Brandowski, Davi\nJuuJ, Zephyr, Scahlen, Sir Keithhhh\nRafaelPT, Bobercules, akires1573\nAkcrai, guaxilin, Dio-Chad, pipe690\nShádou_o_urisso, GkZz, Hestia\nCyrius Bernardo, tio rex, Negan\nFIDDLEMYSTICK, Snowy, Mathzzz\nChecko, Aisaka, Kaiky_99, Deep\nreinowberry, HECTORG505, kuzu\nEl Perrito Super Gordito, alem0849\ngod_hakai, shadow_kvz, coolgamer14344\ncaiots, ultascooby__doo123, Tatsukisa\ngustwastaken, sam, Breno, PandaCRAZY\nMaxi, Voidziin, irineu, m_i_k_e_y3, milo103\nthomazshelby22, kavetum, King Dragon\nracoonboy149, STARKLEE, Luan\nRonaldo Convertido, JPBR0912, Tarima\nAaronRdz36, GUILHERME 2077\npendejosaurio, BELL, Mclovin Edu\nviniackermankkj, NobodySpecial, Hiro\nNatan, batatabatata_, batata, koromin123\nluffyzin, nubis_br, gañil, erick_2.0\nabajurcadeirante, Liatris(Praise the Moon)\nDroid, maga du bem, Metazoanglob3\nDR. ButSex, J4ckiwi, toni_boladao,\nI_have_a_mental_disorder, dnkk7\nkingzinho, Jason5466, DuckyBoi\nGabrielcomun, joseotaku123, Ary,\nCapitão Ghost, Andrew(Andy), fznXM\nbrunin7936, i_am_noob572814, zack\nlucky18, floridaman, Pedro(pito),xdbro__\nnightmare, vargo1224, Asadore, Ghost\ndudu_gg, Popcat, shimura146, UrhanGOD1724\nmiranha cuiabano, my name is dinosaru\ngabgamer33, oRaposa, kingCRB_\nTenebrosus(ÉoPop), plingo9622\nDiego Costa7777, Touka, Marcelino\nséculo perdido, hakedbyangel\nkayck5485, SR CORT, primedark\nICEDEMONFOXY, colie_bd, gustavoxx0\nSleepygoo, Andre, Scottkkj, pedrinhoADM\nJake, Pirinlampo, alguien, KKdvzyn, LUC\nGOD OF INFINITY, john_killer, idot\nkingzera_bjj, eugene lionheart (S-176)\nphobia the squirrelite emperor, Arthur Morgan\nReader, cenci_ferdan, Leonardo, Equallake\nX9Torrado, origami6990, rafael_ar_, Muta Mutic29\nGuiyzer, xtudo, Akira, King, Solidryan, Yatu\nGregory, Zeus, over_power, Bugado\nJeff223.3479, Yan_josefino, El_cojeabuelas3000\nCwolf714, memeenjoyer_01373, Rafael\ndjfjfjkdkdkfjdk, Fear, Alex, Autokiller11, Emebalt\nKaider, Ramiro, Lucas6969, Hillesheim9167\nNatsuninho_, DoumaKing, DUCORTE, freit4s\nEspadachim negro2.0, Nxx, Pedro Henrique\nVini01903, Exray sing, Miguel Vitor Rodrigo\nPaulo Cesar Pedroza, Hikari, Zanelapiz</color>"
         [1]
          1 string data = "Agradecimentos aos Heróis\n<color=white>Niqula, Saitama, King Dragon, \nMonei, LordThoran, Aras\nWolfSolitario, Matooso, \nNi, Arthursan, Bruno Trezzi\nVicente Giacomini, Starklee\nColie, Yuri Vinicius (Dino.39X)\nRanvus, Sakuta, zeroBell\nZinc.orporate, Dragmar, Flamey\nZakepmeh,Wolfsolitario,omateco\nlekefoda, Des, NPC, luqwe\nAbraham-TJ, Draco, Dajani\nArleking, Junu, ManuKVI, Atumdelata321\nreteautergam, souz, LuiH02, \nHonkDog, Felos, Babuzinn, Kissol, \nMoneiu, DennisBR, Okami The Creator,\nGabrielpess, ANTONIOCRAZY600\nhelin, Pc, DARK442ST, manoel\nSushi, Dio Brandowski, Davi\nJuuJ, Zephyr, Scahlen, Sir Keithhhh\nRafaelPT, Bobercules, akires1573\nAkcrai, guaxilin, Dio-Chad, pipe690\nShádou_o_urisso, GkZz, Hestia\nCyrius Bernardo, tio rex, Negan\nFIDDLEMYSTICK, Snowy, Mathzzz\nChecko, Aisaka, Kaiky_99, Deep\nreinowberry, HECTORG505, kuzu\nEl Perrito Super Gordito, alem0849\ngod_hakai, shadow_kvz, coolgamer14344\ncaiots, ultascooby__doo123, Tatsukisa\ngustwastaken, sam, Breno, PandaCRAZY\nMaxi, Voidziin, irineu, m_i_k_e_y3, milo103\nthomazshelby22, kavetum, King Dragon\nracoonboy149, STARKLEE, Luan\nRonaldo Convertido, JPBR0912, Tarima\nAaronRdz36, GUILHERME 2077\npendejosaurio, BELL, Mclovin Edu\nviniackermankkj, NobodySpecial, Hiro\nNatan, batatabatata_, batata, koromin123\nluffyzin, nubis_br, gañil, erick_2.0\nabajurcadeirante, Liatris(Praise the Moon)\nDroid, maga du bem, Metazoanglob3\nDR. ButSex, J4ckiwi, toni_boladao,\nI_have_a_mental_disorder, dnkk7\nkingzinho, Jason5466, DuckyBoi\nGabrielcomun, joseotaku123, Ary,\nCapitão Ghost, Andrew(Andy), fznXM\nbrunin7936, i_am_noob572814, zack\nlucky18, floridaman, Pedro(pito),xdbro__\nnightmare, vargo1224, Asadore, Ghost\ndudu_gg, Popcat, shimura146, UrhanGOD1724\nmiranha cuiabano, my name is dinosaru\ngabgamer33, oRaposa, kingCRB_\nTenebrosus(ÉoPop), plingo9622\nDiego Costa7777, Touka, Marcelino\nséculo perdido, hakedbyangel\nkayck5485, SR CORT, primedark\nICEDEMONFOXY, colie_bd, gustavoxx0\nSleepygoo, Andre, Scottkkj, pedrinhoADM\nJake, Pirinlampo, alguien, KKdvzyn, LUC\nGOD OF INFINITY, john_killer, idot\nkingzera_bjj, eugene lionheart (S-176)\nphobia the squirrelite emperor, Arthur Morgan\nReader, cenci_ferdan, Leonardo, Equallake\nX9Torrado, origami6990, rafael_ar_, Muta Mutic29\nGuiyzer, xtudo, Akira, King, Solidryan, Yatu\nGregory, Zeus, over_power, Bugado\nJeff223.3479, Yan_josefino, El_cojeabuelas3000\nCwolf714, memeenjoyer_01373, Rafael\ndjfjfjkdkdkfjdk, Fear, Alex, Autokiller11, Emebalt\nKaider, Ramiro, Lucas6969, Hillesheim9167\nNatsuninho_, DoumaKing, DUCORTE, freit4s\nEspadachim negro2.0, Nxx, Pedro Henrique\nVini01903, Exray sing, Miguel Vitor Rodrigo\nPaulo Cesar Pedroza, Hikari</color>"
         [2]
@@ -205980,7 +205980,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "Special Thanks\n<color=white>Cosmos (God),Saitama, Niqula, (zeroBeta), WolfSolitário, STARKLEE, Yatu, King Dragon</color>"
+         1 string data = "Особая благодарность\n<color=white>Cosmos (God),Saitama, Niqula, (zeroBeta), WolfSolitário, STARKLEE, Yatu, King Dragon</color>"
         [1]
          1 string data = "Agradecimento Especial\n<color=white>Cosmos (Deus), Saitama, Niqula, (zeroBeta), WolfSolitário, STARKLEE, Yatu, King Dragon,</color>"
         [2]
@@ -206009,7 +206009,7 @@
        1 Array Array (4 items)
         0 int size = 4
         [0]
-         1 string data = "Our Lovely Pets\n<color=white>Mima\nSete\nMamão\nMelão\nNhami\nPretão\nMeninão\nFidget\nRubi\nSafira\nYuka\nBrownie\nKira\nSuki\nManinho\nNego\nPaquinho\nMargot\nPiti</color>"
+         1 string data = "Наши любимые питомцы\n<color=white>Mima\nSete\nMamão\nMelão\nNhami\nPretão\nMeninão\nFidget\nRubi\nSafira\nYuka\nBrownie\nKira\nSuki\nManinho\nNego\nPaquinho\nMargot\nPiti</color>"
         [1]
          1 string data = "Nossos Animais de Estimação\n<color=white>Mima\nSete\nMamão\nMelão\nNhami\nPretão\nMeninão\nFidget\nRubi\nSafira\nYuka\nBrownie\nKira\nSuki\nManinho\nNego\nPaquinho\nMargot\nPiti</color>"
         [2]
