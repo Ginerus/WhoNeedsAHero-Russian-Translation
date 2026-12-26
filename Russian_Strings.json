@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 4898,
+  "translated_entries": 4948,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -19596,6 +19596,206 @@
     [
       "YOUR HOUSE",
       "ТВОЙ ДОМ"
+    ],
+    [
+      "YOUR WIFE WILL BE MINE!",
+      "ТВОЯ ЖЕНА БУДЕТ МОЕЙ!"
+    ],
+    [
+      "YOU’RE OUR HERO",
+      "ТЫ НАШ ГЕРОЙ"
+    ],
+    [
+      "Yeah I know ... Someday they will pay for what they did! MARK MY WORDS!!",
+      "Да, я знаю... Однажды они заплатят за то, что сделали! ЗАПОМНИ МОИ СЛОВА!!"
+    ],
+    [
+      "Yeah, I think so",
+      "Да, думаю, что да."
+    ],
+    [
+      "Yeah, but the next one's gonna cost you, you get me? Need help with anything else?",
+      "Да, но за следующую придётся заплатить, понял? Тебе ещё что-нибудь нужно?"
+    ],
+    [
+      "Yeah, that's gotta be it.",
+      "Да, это определённо оно."
+    ],
+    [
+      "Yeah, they're twins. They're pretty daring with adventurers. Be careful.",
+      "Да, они близнецы. С искателями приключений они довольно бесцеремонны. Будь осторожен."
+    ],
+    [
+      "Yellow Cat",
+      "Жёлтый кот"
+    ],
+    [
+      "Yes, diamonds!! You are a smart guy, you are free to go.",
+      "Да, бриллианты!! Ты смышлёный парень, можешь идти."
+    ],
+    [
+      "Yes, she's dead, a statue",
+      "Да, она мертва, превратилась в статую."
+    ],
+    [
+      "Yesterday I got shot by an arrow",
+      "Вчера в меня попала стрела."
+    ],
+    [
+      "Yesterday is history, tomorrow is a mystery, and today is a gift. That's why it's called the \"present.\"",
+      "Вчера — история, завтра — загадка, а сегодня — подарок. Именно поэтому настоящее и называется «подарком»."
+    ],
+    [
+      "Yesterday, I had such a massive one I thought I was gone",
+      "Вчера у меня был такой огромный, что я подумал — мне конец."
+    ],
+    [
+      "Yes… you know… those that make you feel like you're out of your body. Here, there is one left in my pocket, you can have it.",
+      "Да... Ну знаешь... Те, от которых кажется, будто покидаешь собственное тело. Вот, у меня в кармане осталась одна штука, можешь забрать."
+    ],
+    [
+      "Yet, I've not disclosed what that is... how can you make such a promise?",
+      "Но я ведь ещё не рассказал, что именно это такое... Как ты можешь давать такое обещание?"
+    ],
+    [
+      "Yet, a part of me hesitated, curious about what you might achieve if I let you live.",
+      "И всё же какая-то часть меня сомневалась: мне было интересно, чего ты сможешь добиться, если я оставлю тебя в живых."
+    ],
+    [
+      "Yeti Puppy",
+      "Детёныш йети"
+    ],
+    [
+      "Yoga Rug",
+      "Коврик для йоги"
+    ],
+    [
+      "You",
+      "Ты"
+    ],
+    [
+      "You accidentally dug up a witch doctor. The outcome is obvious; he curses you for eternity. But at least you get to keep his skull, might be useful for something.",
+      "Ты случайно откопал колдуна. Итог очевиден: он проклинает тебя на веки вечные. Зато ты можешь оставить себе его череп — вдруг пригодится."
+    ],
+    [
+      "You ain't? But you ain't got no choice, dude, it's in your script...",
+      "Не хочешь? Но у тебя нет выбора, приятель, так написано в сценарии..."
+    ],
+    [
+      "You all",
+      "Вы все"
+    ],
+    [
+      "You all underestimate me, but I've run several marathons.",
+      "Вы все меня недооцениваете, но я пробежал несколько марафонов."
+    ],
+    [
+      "You and me together, we're gonna get even with those selfish Gods!",
+      "Вместе мы отомстим этим эгоистичным богам!"
+    ],
+    [
+      "You approach and notice that the fire was recently put out. Before the owner comes back, you enter the cabin and carry everything you can. Luckily no one saw you.",
+      "Ты подходишь и замечаешь, что огонь недавно потушили. Пока хозяин не вернулся, ты забираешься в хижину и выносишь всё, что можешь. К счастью, никто тебя не заметил."
+    ],
+    [
+      "You approach as if you intended to help. As you approach, the smell of blood gets stronger and stronger. You go through his pockets quickly, but suddenly one of your legs starts to move. Frightened, you run and on the way you end up losing some of your coins.",
+      "Ты подходишь, делая вид, что хочешь помочь. Чем ближе ты становишься, тем сильнее запах крови. Ты быстро обыскиваешь его карманы, но вдруг одна из его ног начинает двигаться. Испугавшись, ты убегаешь и по дороге теряешь несколько монет."
+    ],
+    [
+      "You approach carefully, but when you try to pick the diamond up, your hand gets stuck in a hot, gooey liquid. It looks like he is having fun... dragons really like gold. Your hand starts to melt and you run away to wash them.",
+      "Ты осторожно приближаешься, но, когда пытаешься поднять алмаз, твоя рука застревает в горячей липкой жидкости. Похоже, ему весело... драконы и правда обожают золото. Твоя рука начинает плавиться, и ты убегаешь, чтобы смыть эту гадость."
+    ],
+    [
+      "You approach the chest and notice that someone has already opened it. Luckily someone forgot a diamond in it.",
+      "Ты подходишь к сундуку и замечаешь, что кто-то уже открыл его. К счастью, кто-то забыл внутри алмаз."
+    ],
+    [
+      "You are a HERO!!!! Everyone loves you! +5 FAME per day.",
+      "ТЫ ГЕРОЙ!!!! Все тебя обожают! +5 к СЛАВЕ в день."
+    ],
+    [
+      "You are all the same ... pff!",
+      "Вы все одинаковые... Пф!"
+    ],
+    [
+      "You are amazing, I want to be an adventurer just like you. Could you give me some coins to buy a new sword?",
+      "Ты потрясающий! Я хочу стать таким же искателем приключений, как ты. Не дашь мне немного монет на новый меч?"
+    ],
+    [
+      "You are an adventurer, right? And you are soooo beautiful! My name is Helga, it's a pleasure to meet you! I work at the new bar that just opened!",
+      "Ты ведь искатель приключений, верно? И ты такой красивы-ы-ый! Меня зовут Хельга, очень приятно познакомиться! Я работаю в недавно открывшемся баре!"
+    ],
+    [
+      "You are aware of the danger and just leaves. It is not worth dying for money.",
+      "Ты понимаешь, насколько это опасно, и просто уходишь. Деньги не стоят того, чтобы умирать."
+    ],
+    [
+      "You are cursed! Your eyes don't stop bleeding and people are afraid of you. -20 FOLLOWERS per day.",
+      "Ты проклят! Из твоих глаз не перестаёт течь кровь, и люди боятся тебя. -20 ПОСЛЕДОВАТЕЛЕЙ в день."
+    ],
+    [
+      "You are even more handsome.......Ok, enough with the small talk.",
+      "Ты стал ещё красивее....... Ладно, хватит болтать."
+    ],
+    [
+      "You are famous among all kingdoms, your stories are told by everyone. I even made a song about your adventures, would you like to hear?",
+      "Ты знаменит во всех королевствах, о твоих подвигах рассказывают повсюду. Я даже сочинил песню о твоих приключениях. Хочешь послушать?"
+    ],
+    [
+      "You are fascinated by the chest! Imagining all kinds of treasures that may be inside it. But as you know, every treasure has some creature protecting it. And it was no different this time. A dragon appears from behind the trees and spits a giant fireball towards you. You try to escape but get caught by the explosion.",
+      "Ты зачарован сундуком и представляешь, какие сокровища могут скрываться внутри. Но, как ты знаешь, каждое сокровище охраняет какое-нибудь существо. И на этот раз всё оказалось так же. Из-за деревьев появляется дракон и извергает в тебя огромный огненный шар. Ты пытаешься убежать, но попадаешь под взрыв."
+    ],
+    [
+      "You are going to pay for it, mark my words! Grrr...",
+      "Ты за это заплатишь, запомни мои слова! Гр-р-р..."
+    ],
+    [
+      "You are lucky to still be alive! It was a good fight, I will talk to you again when you recover!",
+      "Тебе повезло, что ты ещё жив! Хороший был бой. Поговорим снова, когда ты поправишься!"
+    ],
+    [
+      "You are making a big mistake!",
+      "Ты совершаешь огромную ошибку!"
+    ],
+    [
+      "You are married! Your life will not be the same from now on. But at least you'll be able to keep your sword warm.",
+      "Ты женат! С этого момента твоя жизнь уже не будет прежней. Зато тебе всегда будет кому согреть меч."
+    ],
+    [
+      "You are not a vindictive person. You ignore the note and keep walking.",
+      "Ты не злопамятный человек. Ты игнорируешь записку и продолжаешь путь."
+    ],
+    [
+      "You are not the only one who knows how to use a sword.",
+      "Ты не единственный, кто умеет обращаться с мечом."
+    ],
+    [
+      "You are right, I can... ic!... find another one. There is more wuman in the world than shrimp in the sea... ic!",
+      "Ты прав, я могу... ик!... найти другую. В мире больше ж-женщин, чем креветок в море... ик!"
+    ],
+    [
+      "You are right, I will never catch a mermaid. Thank you for being a true friend.",
+      "Ты прав, мне никогда не поймать русалку. Спасибо, что оказался настоящим другом."
+    ],
+    [
+      "You are right, you are a HERO... And heroes need to make sacrifices! Don't worry, I won't tell anyone it was you.",
+      "Ты прав, ты ГЕРОЙ... А героям приходится приносить жертвы! Не волнуйся, я никому не скажу, что это был ты."
+    ],
+    [
+      "You are temporarily drunk. You can't see well and can't walk in a straight line.",
+      "Ты временно пьян. Ты плохо видишь и не можешь идти прямо."
+    ],
+    [
+      "You are temporarily poisoned. The pain is unbearable and you bleed through every hole. -3 LIFE per day.",
+      "Ты временно отравлен. Боль невыносима, и кровь течёт изо всех отверстий. -3 к ЖИЗНИ в день."
+    ],
+    [
+      "You are the light of the world, everyone wants to be you and always drawing crowds. Has the Ability to see a Card of Success.",
+      "Ты — свет мира, все хотят быть похожими на тебя, и вокруг тебя всегда собираются толпы. Даёт способность видеть Карту успеха."
+    ],
+    [
+      "You are very brave, a real dragon slayer. I will introduce you to my beautiful daughter!",
+      "Ты очень храбрый, настоящий убийца драконов. Я познакомлю тебя со своей прекрасной дочерью!"
     ]
   ]
 }
