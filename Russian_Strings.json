@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 1305,
+  "translated_entries": 1355,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -5224,6 +5224,206 @@
     [
       "FOCUS YOU NEED THE RADAR",
       "СОСРЕДОТОЧЬСЯ, ТЕБЕ НУЖЕН РАДАР"
+    ],
+    [
+      "FOCUS, YOU HAVE A TOURNAMENT TO FIGHT",
+      "СОСРЕДОТОЧЬСЯ, ТЕБЕ ПРЕДСТОИТ СРАЖАТЬСЯ НА ТУРНИРЕ"
+    ],
+    [
+      "FOLLOWERS",
+      "ПОСЛЕДОВАТЕЛИ"
+    ],
+    [
+      "FOR A LIMITED TIME",
+      "ОГРАНИЧЕННОЕ ВРЕМЯ"
+    ],
+    [
+      "FRAUD",
+      "МОШЕННИЧЕСТВО"
+    ],
+    [
+      "FREEZE! The city's closed to newcomers.",
+      "Стоять! Город закрыт для чужаков."
+    ],
+    [
+      "FRENZIED AND VIOLENT BERSERKER DWARF",
+      "ОБЕЗУМЕВШИЙ И ЖЕСТОКИЙ ГНОМ-БЕРСЕРК"
+    ],
+    [
+      "FROM TODAY ON, A NEW WORLD ORDER WILL RULE THE KINGDOM!",
+      "С ЭТОГО ДНЯ В КОРОЛЕВСТВЕ БУДЕТ ПРАВИТЬ НОВЫЙ МИРОВОЙ ПОРЯДОК!"
+    ],
+    [
+      "FUCK HIM!",
+      "К ЧЁРТУ ЕГО!"
+    ],
+    [
+      "FUCK U",
+      "ПОШЁЛ ТЫ"
+    ],
+    [
+      "FUCK U I LOVE HER",
+      "ПОШЁЛ ТЫ, Я ЛЮБЛЮ ЕЁ"
+    ],
+    [
+      "FUCK YOU FISHERMAN",
+      "ДА ПОШЁЛ ТЫ, РЫБАК"
+    ],
+    [
+      "FUCKING SLY GOAT",
+      "ЧЁРТОВ ХИТРЫЙ КОЗЁЛ"
+    ],
+    [
+      "FULL INVENTORY!",
+      "ИНВЕНТАРЬ ЗАПОЛНЕН!"
+    ],
+    [
+      "FURNITURES",
+      "МЕБЕЛЬ"
+    ],
+    [
+      "FUUUUUUUUUUUUUUUUUUU.....SION... HAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "ФЬЮЮЮЮЮЮЮЮЮЮЮЮЮЮ...ЖН... ХАААААААААААААААААААААААА"
+    ],
+    [
+      "Fabulous! Less talking for me. Here, take this baby bison. Trust me, he's one of a kind. Shower him with love, alright?",
+      "Великолепно! Мне меньше болтать. Держи этого маленького бизона. Поверь, такого больше нигде не найти. Окружи его любовью, хорошо?"
+    ],
+    [
+      "Face the army of skeletons in the valley of death",
+      "Сразись с армией скелетов в долине смерти"
+    ],
+    [
+      "Facing signs? Just take the road less traveled by them.",
+      "Не знаешь, куда идти по указателям? Просто выбери дорогу, по которой они не ходят."
+    ],
+    [
+      "Fake Hero?",
+      "Лже-герой?"
+    ],
+    [
+      "Fake hero",
+      "Лже-герой"
+    ],
+    [
+      "Fame",
+      "Слава"
+    ],
+    [
+      "Family photo",
+      "Семейная фотография"
+    ],
+    [
+      "Fan Art painting",
+      "Картина фан-арта"
+    ],
+    [
+      "Fancy a beating, huh?",
+      "Хочешь получить по заслугам, а?"
+    ],
+    [
+      "Fancy a cup of tea? My dear friend and noble knight. Or you more of a coffee person?",
+      "Не желаешь чашечку чая, мой дорогой друг и благородный рыцарь? Или ты предпочитаешь кофе?"
+    ],
+    [
+      "Fancy some pirate-hunting? We share the booty 50/50. Oh, and I even got this \"Most Wanted\" poster to start us off.",
+      "Не хочешь поохотиться на пиратов? Добычу поделим пополам. А ещё у меня есть плакат «Разыскивается», чтобы начать поиски."
+    ],
+    [
+      "Farmer",
+      "Фермер"
+    ],
+    [
+      "Father",
+      "Отец"
+    ],
+    [
+      "Father my wife is faithful?",
+      "Отец, моя жена мне верна?"
+    ],
+    [
+      "Feared by all who face it, it can devour fallen enemies, gaining +1 MAX LIFE with each victory. Collect all parts to obtain unlimited power.",
+      "Его боятся все, кто осмеливается ему противостоять. Он пожирает поверженных врагов, получая +1 к МАКС. ЗДОРОВЬЮ за каждую победу. Собери все части, чтобы обрести безграничную силу."
+    ],
+    [
+      "Feed it",
+      "Накормить"
+    ],
+    [
+      "Feed the skeleton dragon",
+      "Накормить дракона-скелета"
+    ],
+    [
+      "Feed the sword with Fame to achieve its full potential and unlock its unique skill!",
+      "Накорми меч Славой, чтобы раскрыть весь его потенциал и открыть уникальное умение!"
+    ],
+    [
+      "Feed the sword with coins to achieve its full potential and unlock its unique skill!",
+      "Накорми меч монетами, чтобы раскрыть весь его потенциал и открыть уникальное умение!"
+    ],
+    [
+      "Feed the sword with followers to achieve its full potential and unlock its unique skill!",
+      "Накорми меч последователями, чтобы раскрыть весь его потенциал и открыть уникальное умение!"
+    ],
+    [
+      "Feel free to hop on, but, like, be careful, okay? Treat me like the royalty I am.",
+      "Можешь забраться, но, пожалуйста, будь осторожен, ладно? Обращайся со мной как с особой королевской крови."
+    ],
+    [
+      "Feel free to play as long as you like to tie up any loose ends.",
+      "Можешь играть сколько угодно, чтобы завершить все оставшиеся дела."
+    ],
+    [
+      "Feel the celestial touch as the gods massage every inch of your legs! <color=green>(Increases player speed by 50%)</color>",
+      "Ощути небесное прикосновение: боги промассируют каждый сантиметр твоих ног! <color=green>(Увеличивает скорость игрока на 50%)</color>"
+    ],
+    [
+      "Feelin' tea instead? If tea's what you want, tea's what you'll get.",
+      "Может, лучше чаю? Хочешь чай — будет тебе чай."
+    ],
+    [
+      "Feeling blessed, right? That's the aura of a Valkyrie.",
+      "Чувствуешь благословение, верно? Это аура валькирии."
+    ],
+    [
+      "Feeling confident you know it all and prepped for the quiz?",
+      "Уверен, что всё знаешь и готов к викторине?"
+    ],
+    [
+      "Feeling the aftermath; perhaps age and alcohol are not the best friends.",
+      "Вот тебе и последствия... Пожалуй, возраст и алкоголь не лучшие друзья."
+    ],
+    [
+      "FeelsWeirdMan",
+      "Как-то странно, чувак"
+    ],
+    [
+      "Female strawberry flavored melted ice cream",
+      "Растаявшее клубничное мороженое в женском обличье"
+    ],
+    [
+      "Fibbing might be kinder; spare him the agony",
+      "Лучше солгать — избавь его от мучений."
+    ],
+    [
+      "Fight me",
+      "Сразись со мной"
+    ],
+    [
+      "Final Boss",
+      "Финальный босс"
+    ],
+    [
+      "Finally found ya! The time traveler dude told me you're chasin' down those Gods.",
+      "Наконец-то нашёл тебя! Тот тип из будущего рассказал мне, что ты охотишься на богов."
+    ],
+    [
+      "Finally my life is going to change, it seems they will be giving out free bread and salami at the arena.",
+      "Наконец-то моя жизнь изменится! Похоже, на арене будут бесплатно раздавать хлеб и салями."
+    ],
+    [
+      "Finally the big day is here. Today I'll carve my name in history. I hope your wife is watching.",
+      "Наконец настал великий день. Сегодня я впишу своё имя в историю. Надеюсь, твоя жена смотрит."
     ]
   ]
 }
