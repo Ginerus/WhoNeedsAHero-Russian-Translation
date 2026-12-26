@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 1205,
+  "translated_entries": 1255,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -4824,6 +4824,206 @@
     [
       "END OF ACT 1 (1/3)",
       "КОНЕЦ АКТА 1 (1/3)"
+    ],
+    [
+      "END OF ACT 2 (2/3)",
+      "КОНЕЦ АКТА 2 (2/3)"
+    ],
+    [
+      "END OF STORY (2/2)",
+      "КОНЕЦ ИСТОРИИ (2/2)"
+    ],
+    [
+      "ENLIGHT ME",
+      "ПРОСВЕТИ МЕНЯ"
+    ],
+    [
+      "ENLIGHTEN ME LORD!",
+      "ПРОСВЕТИ МЕНЯ, ГОСПОДИ!"
+    ],
+    [
+      "ENTER",
+      "ВОЙТИ"
+    ],
+    [
+      "EVERYONE RAISE YOUR HANDS",
+      "ВСЕ ПОДНИМИТЕ РУКИ"
+    ],
+    [
+      "EVERYONE raise your hands and send your energy",
+      "ВСЕ ПОДНИМИТЕ РУКИ И ПЕРЕДАЙТЕ СВОЮ ЭНЕРГИЮ"
+    ],
+    [
+      "EWWW GROSS",
+      "ФУУУ, МЕРЗОСТЬ"
+    ],
+    [
+      "EXCLUSIVE",
+      "ЭКСКЛЮЗИВ"
+    ],
+    [
+      "HAT!",
+      "ШЛЯПА!"
+    ],
+    [
+      "EXCLUSIVE MOUNT!",
+      "ЭКСКЛЮЗИВНЫЙ СКАЧОК!"
+    ],
+    [
+      "EXPAND",
+      "РАСШИРИТЬ"
+    ],
+    [
+      "EXPAND HOME",
+      "РАСШИРИТЬ ДОМ"
+    ],
+    [
+      "EXTRA EXTRA! Festival in the Capital of Veldor! The God of Abundance will appear for the first time in millennia!",
+      "СВЕЖИЕ НОВОСТИ! Фестиваль в столице Велдора! Бог Изобилия появится впервые за тысячелетия!"
+    ],
+    [
+      "East",
+      "Восток"
+    ],
+    [
+      "Easy enough, right? Just say \"Yeah\" if you're good to go.",
+      "Всё просто, верно? Просто скажи «Да», если готов."
+    ],
+    [
+      "Eat a piece",
+      "Съесть кусочек"
+    ],
+    [
+      "Eat her",
+      "Съесть её"
+    ],
+    [
+      "Edward",
+      "Эдвард"
+    ],
+    [
+      "Eexorcises",
+      "Изгоняет демонов"
+    ],
+    [
+      "Egg",
+      "Яйцо"
+    ],
+    [
+      "Either the password was a miss, or the queen's gone and changed it.",
+      "Либо пароль неверный, либо королева успела его изменить."
+    ],
+    [
+      "Elder Group",
+      "Группа старейшин"
+    ],
+    [
+      "Elder Sister of the Dead Giant",
+      "Старшая сестра мёртвого великана"
+    ],
+    [
+      "Elemental Sword: Darkness",
+      "Стихийный меч: Тьма"
+    ],
+    [
+      "Elemental Sword: Fire",
+      "Стихийный меч: Огонь"
+    ],
+    [
+      "Elemental Sword: Fire and Ice",
+      "Стихийный меч: Огонь и лёд"
+    ],
+    [
+      "Elemental Sword: Ice",
+      "Стихийный меч: Лёд"
+    ],
+    [
+      "Elemental Sword: Neutral",
+      "Стихийный меч: Нейтральный"
+    ],
+    [
+      "Elf Demon Girls",
+      "Девушки-эльфийки и демоницы"
+    ],
+    [
+      "Elf Wedding Ring",
+      "Свадебное кольцо эльфов"
+    ],
+    [
+      "Embrace the role of the villain, taking down any heroes in your path",
+      "Прими роль злодея и уничтожай всех героев на своём пути."
+    ],
+    [
+      "Emo",
+      "Эмо"
+    ],
+    [
+      "Empty Hallway",
+      "Пустой коридор"
+    ],
+    [
+      "Empty Queue",
+      "Пустая очередь"
+    ],
+    [
+      "Empty Shelf",
+      "Пустая полка"
+    ],
+    [
+      "Empty Supply",
+      "Запасы исчерпаны"
+    ],
+    [
+      "Empty slot",
+      "Пустой слот"
+    ],
+    [
+      "Enchanted Elder",
+      "Заколдованный старейшина"
+    ],
+    [
+      "Enchanted Elder Group",
+      "Группа заколдованных старейшин"
+    ],
+    [
+      "Enchanted by the chest, you willingly empty your pockets into it, then—it clamps shut. It's scammed its way to legendary status through sheer deception.",
+      "Очарованный сундуком, ты добровольно выкладываешь в него всё содержимое карманов. И тут он захлопывается! Благодаря обману этот сундук и приобрёл свою легендарную славу."
+    ],
+    [
+      "End of path! You insane?",
+      "Тупик! Ты что, с ума сошёл?"
+    ],
+    [
+      "Enjoy yourself",
+      "Развлекайся"
+    ],
+    [
+      "Enlightened Buddha",
+      "Просветлённый Будда"
+    ],
+    [
+      "Enough about me. How can I repay you? I am a king; nothin's out of reach.",
+      "Хватит обо мне. Как я могу тебя отблагодарить? Я король — для меня нет ничего невозможного."
+    ],
+    [
+      "Enough with the pestering.",
+      "Хватит приставать."
+    ],
+    [
+      "Enter",
+      "Войти"
+    ],
+    [
+      "Enter the Succubus torture room",
+      "Войти в пыточную суккуба"
+    ],
+    [
+      "Enter through the window",
+      "Войти через окно"
+    ],
+    [
+      "Entry is yours but unnecessary. As an enlightened soul, happiness is already yours, making the Tower of Happiness redundant. Onwards you go, joyful and satisfied.",
+      "Ты можешь войти, но в этом нет необходимости. Как просветлённая душа, ты уже обрёл счастье, поэтому Башня Счастья тебе ни к чему. Ты отправляешься дальше — радостный и довольный."
     ]
   ]
 }
