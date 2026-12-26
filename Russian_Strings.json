@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 1755,
+  "translated_entries": 1805,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -7024,6 +7024,206 @@
     [
       "Here are some coins as a reward for your accomplishment.",
       "Вот немного монет в награду за твои достижения."
+    ],
+    [
+      "Here is your payment. Thank you.",
+      "Вот твоя плата. Спасибо."
+    ],
+    [
+      "Here lives",
+      "Здесь живёт"
+    ],
+    [
+      "Here you go. Better if you dont ask questions",
+      "Вот. Лучше не задавай вопросов."
+    ],
+    [
+      "Here's a gold cross! If you're religious, feel free to rock it; if not, no worries—just cash it in.",
+      "Вот золотой крест! Если ты верующий, можешь носить его с гордостью. Если нет — ничего страшного, просто продай его."
+    ],
+    [
+      "Here's a hint: starts with \"behind\" and ends with \"the bar.\"",
+      "Вот подсказка: начинается со слова «за» и заканчивается словами «барной стойкой»."
+    ],
+    [
+      "Here's a one-time deal: Drop your weapons, live to see another day, and get rich in the process. Interested?",
+      "Предлагаю сделку, которая бывает раз в жизни: сложи оружие, останешься жив и заодно разбогатеешь. Заинтересован?"
+    ],
+    [
+      "Here's a single clue for you: “Mind where you tread.”",
+      "Вот тебе единственная подсказка: «Смотри под ноги»."
+    ],
+    [
+      "Here's some gold coins to keep you on my side.",
+      "Вот немного золотых монет, чтобы ты оставался на моей стороне."
+    ],
+    [
+      "Here's that tea you wanted...",
+      "Вот тот чай, который ты хотел..."
+    ],
+    [
+      "Here's the God of Happiness's head, as promised.",
+      "Вот голова Бога Счастья, как и обещал."
+    ],
+    [
+      "Here's the payment.",
+      "Вот оплата."
+    ],
+    [
+      "Here's your cup of coffee, my dear friend and noble knight.",
+      "Вот твоя чашка кофе, мой дорогой друг и благородный рыцарь."
+    ],
+    [
+      "Here, I'll split the payment with you.",
+      "На, разделю с тобой плату."
+    ],
+    [
+      "Here, I'm right in front of you.",
+      "Я здесь, прямо перед тобой."
+    ],
+    [
+      "Here, come closer. I let you take a bite...",
+      "Иди сюда, подойди поближе. Я позволю тебе откусить кусочек..."
+    ],
+    [
+      "Here, keep half! But don't tell anyone, I don't want to be executed. Even because I don't even have a neck anymore...",
+      "На, оставь себе половину! Только никому не говори: я не хочу, чтобы меня казнили. Тем более у меня уже даже шеи нет..."
+    ],
+    [
+      "Here, now leave, you’re bothering me.",
+      "Вот, а теперь уходи, ты мне мешаешь."
+    ],
+    [
+      "Here, take all my coins, I've got no more room for them.",
+      "На, забирай все мои монеты, мне их уже некуда складывать."
+    ],
+    [
+      "Here, take these coins and keep shut.",
+      "Вот, возьми эти монеты и держи язык за зубами."
+    ],
+    [
+      "Here, take this baby Ifrit, you'll know how to care for it better than I would.",
+      "На, забирай этого маленького ифрита. Ты будешь заботиться о нём лучше меня."
+    ],
+    [
+      "Here, the Father sent this bison calf for you. Look after him well, and when he's grown, he'll guide you to the Father's abode.",
+      "Вот, Отец прислал тебе этого бизончика. Хорошо заботься о нём, и когда он вырастет, то приведёт тебя к обители Отца."
+    ],
+    [
+      "Here, the remaining amount you're owed. Please step aside; I've issues to sort.",
+      "Вот оставшаяся часть твоего вознаграждения. Пожалуйста, отойди в сторону — мне нужно уладить кое-какие дела."
+    ],
+    [
+      "Here, this one's on the house.",
+      "Вот, это за счёт заведения."
+    ],
+    [
+      "Here, to prove that I'm not lying, take these gold coins I already transmuted before I came here.",
+      "Вот, чтобы доказать, что я не лгу, возьми эти золотые монеты. Я превратил их ещё до того, как пришёл сюда."
+    ],
+    [
+      "Here, use these coins to book a session. Mental well-being is crucial.",
+      "Вот, используй эти монеты, чтобы записаться на сеанс. Душевное здоровье очень важно."
+    ],
+    [
+      "Hero",
+      "Герой"
+    ],
+    [
+      "Hero Wizard",
+      "Волшебник-герой"
+    ],
+    [
+      "Hero's Statue",
+      "Статуя героя"
+    ],
+    [
+      "Hero, it seems you're disconnected. For story generation, an internet connection is vital. Please reconnect! Need assistance checking your connectivity?",
+      "Герой, похоже, соединение с интернетом потеряно. Для генерации истории необходимо подключение к сети. Пожалуйста, подключись снова! Нужна помощь с проверкой соединения?"
+    ],
+    [
+      "Hero, our apologies, but we're facing issues connecting to our database. Would you like to try reconnecting? (If the issue persists after reconnection attempts, consider restarting the app or your device.)",
+      "Герой, приносим извинения, но у нас возникли проблемы с подключением к базе данных. Хочешь попробовать подключиться снова? (Если проблема не исчезнет после нескольких попыток, попробуй перезапустить приложение или устройство.)"
+    ],
+    [
+      "Hero, we're struggling to establish a connection to our database.",
+      "Герой, нам не удаётся установить соединение с базой данных."
+    ],
+    [
+      "Hero, you've used up today's free events. Due to the high cost of ChatGPT-4, we can't provide it for free to everyone :( Consider upgrading to a Premium Hero to play the GPT Mode without limits!",
+      "Герой, ты использовал все бесплатные события на сегодня. Из-за высокой стоимости ChatGPT-4 мы не можем предоставлять его бесплатно всем желающим :( Подумай о переходе на статус Премиум-героя, чтобы играть в режиме GPT без ограничений!"
+    ],
+    [
+      "Hero-san, want to grab 100 Rubies?",
+      "Герой-сан, не хочешь получить 100 рубинов?"
+    ],
+    [
+      "Hero? More like zero",
+      "Герой? Скорее, ноль."
+    ],
+    [
+      "Heroes should care about other people…",
+      "Герои должны заботиться о других..."
+    ],
+    [
+      "Heroes... always so busy.",
+      "Герои... вечно заняты."
+    ],
+    [
+      "Heroes? Nah, they don't get to have all the fun drinks.",
+      "Герои? Да ну, им не достаются все эти весёлые напитки."
+    ],
+    [
+      "Hey",
+      "Эй"
+    ],
+    [
+      "Hey adventurer, my driink... ic! ... is ovar, me ... ic! ... beeg... don't you have some extra goldy coins left? I'll just have one more... ic!",
+      "Эй, искатель приключений, моя выпи-и-ивка... ик!... закончилась, мне... ик!... ещё... Не найдётся ли у тебя лишних золотых монет? Я выпью всего ещё одну... ик!"
+    ],
+    [
+      "Hey there, adventurous soul. It’s me again. I'm just a relic in not-so-old garb. Baked another pie—slice has your name on it.",
+      "Привет, искатель приключений! Это снова я. Всего лишь древняя реликвия в не слишком старой одежде. Я испёк ещё один пирог — кусочек уже ждёт тебя."
+    ],
+    [
+      "Hey there, wanderer! I'm a sweet ol' granny, see? Made a pie for the king and he was all over it. Want a slice yourself?",
+      "Привет, странник! Я добрая старушка, видишь? Испекла пирог для короля, и ему он очень понравился. Хочешь кусочек?"
+    ],
+    [
+      "Hey there... Any luck with that fruit? I might've overindulged a tad and forgot... And speaking of forgetful, where's our chef? Busy chatting up ladies while I slave away?",
+      "Эй... Есть новости насчёт того плода? Кажется, я немного перебрал и всё забыл... Кстати, о забывчивости: где наш повар? Он там с дамами болтает, пока я тут вкалываю?"
+    ],
+    [
+      "Hey you, down here. What are you doing here... looking for someone?",
+      "Эй, ты, внизу! Что ты здесь делаешь... Кого-то ищешь?"
+    ],
+    [
+      "Hey you, it's me again. I need your help. After I used this transformation magic, I can't go back to normal.",
+      "Эй, это снова я. Мне нужна твоя помощь. После того как я использовал эту магию превращения, я не могу вернуться в прежний облик."
+    ],
+    [
+      "Hey you, quick, come over here.",
+      "Эй, ты! Быстро иди сюда."
+    ],
+    [
+      "Hey! Step back! What do you want?",
+      "Эй! Назад! Чего тебе нужно?"
+    ],
+    [
+      "Hey, are you still listening?",
+      "Эй, ты ещё слушаешь?"
+    ],
+    [
+      "Hey, friend! Kept you waiting, huh? Rest easy, the radar's all good, no glitches here.",
+      "Эй, дружище! Заставил тебя ждать, да? Не волнуйся, с радаром всё в порядке, никаких сбоев."
+    ],
+    [
+      "Hey, hey, you there. Don't be afraid. I am an adventurer like you. An assassin is after me, and I had to use transformation magic to hide.",
+      "Эй, эй, ты! Не бойся. Я такой же искатель приключений, как и ты. За мной охотится ассасин, поэтому мне пришлось использовать магию превращения, чтобы спрятаться."
+    ],
+    [
+      "Hey, it's me, Helga. Unfortunately, I got a nasty illness, so I'm prayin' daily for some divine healin'.",
+      "Эй, это я, Хельга. К сожалению, я подхватила скверную болезнь, поэтому каждый день молюсь о божественном исцелении."
     ]
   ]
 }
