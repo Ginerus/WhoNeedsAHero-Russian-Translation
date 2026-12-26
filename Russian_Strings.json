@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 3484,
+  "translated_entries": 3533,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -13940,6 +13940,202 @@
     [
       "POG Guard",
       "ПОГ-СТРАЖНИК"
+    ],
+    [
+      "POG TOURNAMENT",
+      "ПОГ-турнир"
+    ],
+    [
+      "POOOG",
+      "ПО-О-ОГ"
+    ],
+    [
+      "PPPOOGG",
+      "ПППО-О-ОГ"
+    ],
+    [
+      "PRAISE THE MOON!",
+      "СЛАВЬ ЛУНУ!"
+    ],
+    [
+      "PRAISE THE SUN!",
+      "СЛАВЬ СОЛНЦЕ!"
+    ],
+    [
+      "PREMIUM ACCOUNT!",
+      "ПРЕМИУМ-АККАУНТ!"
+    ],
+    [
+      "PRESS SPACE TO CONTINUE",
+      "НАЖМИ ПРОБЕЛ, ЧТОБЫ ПРОДОЛЖИТЬ"
+    ],
+    [
+      "PRIVACY POLICY",
+      "ПОЛИТИКА КОНФИДЕНЦИАЛЬНОСТИ"
+    ],
+    [
+      "PROBABILITY\nOF SUCCESS:",
+      "ВЕРОЯТНОСТЬ\nУСПЕХА:"
+    ],
+    [
+      "PUMBAA",
+      "ПУМБА"
+    ],
+    [
+      "PUNCH HIM",
+      "УДАРИТЬ ЕГО"
+    ],
+    [
+      "Paaaapa! I made a new friend, his name is Rupert. Rupert the Boar. We're the bestest friends.",
+      "Па-а-апа! Я завёл нового друга, его зовут Руперт. Руперт Кабан. Мы лучшие друзья."
+    ],
+    [
+      "Package of Feathers",
+      "Набор перьев"
+    ],
+    [
+      "Pale",
+      "Бледный"
+    ],
+    [
+      "Panties drenched in strawberry essence, with a delightful and sweet aroma.",
+      "Трусики, пропитанные клубничной эссенцией и источающие восхитительный сладкий аромат."
+    ],
+    [
+      "Paradise Adam",
+      "Райский Адам"
+    ],
+    [
+      "Parge Lenis",
+      "Парге Ленис"
+    ],
+    [
+      "Part of me still ponders if that was truly his most brilliant idea…",
+      "Часть меня всё ещё сомневается, действительно ли это была его самая блестящая идея..."
+    ],
+    [
+      "Pass right through",
+      "Пройти насквозь"
+    ],
+    [
+      "Patience is a virtue...",
+      "Терпение — добродетель..."
+    ],
+    [
+      "Pay attention now, for what I'm about to say is the truth...",
+      "А теперь слушай внимательно: то, что я собираюсь сказать, — правда..."
+    ],
+    [
+      "Pay me",
+      "Заплати мне"
+    ],
+    [
+      "Peculiar",
+      "Странный"
+    ],
+    [
+      "Pegasus",
+      "Пегас"
+    ],
+    [
+      "Pentagram\"",
+      "Пентаграмма\""
+    ],
+    [
+      "People already know you got bullied by the Giant, your fame is decreasing! We should get revenge!",
+      "Люди уже знают, что великан тебя избил, и твоя слава падает! Нам нужно отомстить!"
+    ],
+    [
+      "People of Grimar",
+      "Жители Гримара"
+    ],
+    [
+      "People say it is hiding under the sea. Its light is so strong that the demons cry in a fetal position when they see it.",
+      "Говорят, оно спрятано под водой. Его свет настолько силён, что демоны при виде него плачут, свернувшись в позу эмбриона."
+    ],
+    [
+      "People say you better not turn your back on him.",
+      "Говорят, лучше не поворачиваться к нему спиной."
+    ],
+    [
+      "PepeLaugh",
+      "PepeLaugh"
+    ],
+    [
+      "PepePls",
+      "PepePls"
+    ],
+    [
+      "Perfect for a candlelit dinner for two. Who should be my first victim?",
+      "Идеально подходит для ужина при свечах на двоих. Кто станет моей первой жертвой?"
+    ],
+    [
+      "Perfect for creating a romantic atmosphere in your bedroom.",
+      "Идеально подходит для создания романтической атмосферы в спальне."
+    ],
+    [
+      "Perfect for serving a delicious dinner. What else would it be used for?....",
+      "Идеально подходит для подачи вкусного ужина. Для чего ещё это может пригодиться?...."
+    ],
+    [
+      "Perfect for those who are afraid of the dark.",
+      "Идеально подходит тем, кто боится темноты."
+    ],
+    [
+      "Perfect to put next to the bed and not miss the time. A legitimate alarm clock on silent mode.",
+      "Отлично подходит для установки рядом с кроватью, чтобы не пропустить время. Настоящий будильник в беззвучном режиме."
+    ],
+    [
+      "Perfect! I hope your backpack is packed with essentials. Things are about to heat up from now.",
+      "Отлично! Надеюсь, твой рюкзак набит всем необходимым. Дальше будет жарко."
+    ],
+    [
+      "Perfect, I'll be back when I get new results, see you!",
+      "Отлично, вернусь, когда получу новые результаты. До встречи!"
+    ],
+    [
+      "Perfect, now I have everything I need. But don't worry, the demons are nice.",
+      "Прекрасно, теперь у меня есть всё необходимое. Но не волнуйся, демоны хорошие."
+    ],
+    [
+      "Perhaps another time will do.",
+      "Может быть, в другой раз."
+    ],
+    [
+      "Perhaps do you require any hauting services? For a small price I'll scare some people for you.",
+      "Может, тебе нужны услуги по запугиванию? За небольшую плату я кого-нибудь напугаю."
+    ],
+    [
+      "Perhaps he's been kidnapped and they're selling him as a mount?",
+      "Может, его похитили и теперь продают в качестве скакуна?"
+    ],
+    [
+      "Perhaps my baby is watching me?",
+      "Может, мой малыш наблюдает за мной?"
+    ],
+    [
+      "Perhaps the crown fits after all. I've got a slew of ideas to uplift the kingdom. Thanks for having my back.",
+      "Похоже, корона мне всё-таки подходит. У меня полно идей, как поднять королевство. Спасибо, что поддержал меня."
+    ],
+    [
+      "Perhaps you could apply it on my gluteus maximus; it's a tad expansive for me to handle alone.",
+      "Может, нанесёшь это на мою большую ягодичную мышцу? Одному мне с ней немного не справиться."
+    ],
+    [
+      "Petite Aquarium",
+      "Маленький аквариум"
+    ],
+    [
+      "PhereTheQueen",
+      "PhereTheQueen"
+    ],
+    [
+      "Phew, thought you were a killer. Pass me the shampoo, will you?",
+      "Фух, я уж подумал, что ты убийца. Передашь мне шампунь?"
+    ],
+    [
+      "Phoenix",
+      "Феникс"
     ]
   ]
 }
