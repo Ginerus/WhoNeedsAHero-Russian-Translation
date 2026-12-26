@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 3583,
+  "translated_entries": 3631,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -14336,6 +14336,198 @@
     [
       "Potato Sack",
       "Мешок картошки"
+    ],
+    [
+      "Potion Kit",
+      "Набор зелий"
+    ],
+    [
+      "Potion made with animal sperm. Temporarily increases your strength by +2.",
+      "Зелье из животной спермы. Временно увеличивает твою силу на +2."
+    ],
+    [
+      "Potion made with lots of animal sperm. Temporarily increases your strength by +3.",
+      "Зелье из большого количества животной спермы. Временно увеличивает твою силу на +3."
+    ],
+    [
+      "Potion with a dense red liquid. It is recommended to shake before drinking. Heals your health at +3 points.",
+      "Зелье с густой красной жидкостью. Перед употреблением рекомендуется встряхнуть. Восстанавливает 3 очка здоровья."
+    ],
+    [
+      "Potion with a lot of dense red liquid. It is recommended to shake before drinking. Heals your health at +7 points.",
+      "Зелье с большим количеством густой красной жидкости. Перед употреблением рекомендуется встряхнуть. Восстанавливает 7 очков здоровья."
+    ],
+    [
+      "Powered by <color=#129fe5>ChatGPT-4</color>",
+      "Работает на базе <color=#129fe5>ChatGPT-4</color>"
+    ],
+    [
+      "Praise the Sun",
+      "Славь солнце"
+    ],
+    [
+      "Pray",
+      "Молиться"
+    ],
+    [
+      "Pray for him",
+      "Помолиться за него"
+    ],
+    [
+      "Pray to the creator of the universes",
+      "Помолиться Создателю вселенных"
+    ],
+    [
+      "Prejudice, seriously? is this the Dark Ages?",
+      "Предрассудки? Серьёзно? Мы что, в Средневековье?"
+    ],
+    [
+      "Prepare a mystical soup",
+      "Приготовить мистический суп"
+    ],
+    [
+      "Presents",
+      "Подарки"
+    ],
+    [
+      "Preserving integrity",
+      "Сохранение целостности"
+    ],
+    [
+      "Pretty please, make me your pet! Puuuur.",
+      "Ну пожа-а-алуйста, сделай меня своим питомцем! Мур-р-р."
+    ],
+    [
+      "Pretty sure I've seen it all, except for the Troll Forest up ahead—that was my final stop.",
+      "Кажется, я уже всё повидал, кроме Леса троллей впереди. Туда я так и не добрался."
+    ],
+    [
+      "Prevent a bar fight",
+      "Предотвратить драку в баре"
+    ],
+    [
+      "Prevent a comet from colliding with Earth",
+      "Не допустить столкновения кометы с Землёй"
+    ],
+    [
+      "Priest",
+      "Священник"
+    ],
+    [
+      "Princess",
+      "Принцесса"
+    ],
+    [
+      "Princess?",
+      "Принцесса?"
+    ],
+    [
+      "Princess’ Horse",
+      "Лошадь принцессы"
+    ],
+    [
+      "Prisoner",
+      "Заключённый"
+    ],
+    [
+      "Proceed",
+      "Продолжить"
+    ],
+    [
+      "Programmers",
+      "Программисты"
+    ],
+    [
+      "<color=white>Ramon Carvalho\nPidro Soft</color>",
+      "<color=white>Рамон Карвалью\nPidro Soft</color>"
+    ],
+    [
+      "Programming",
+      "Программирование"
+    ],
+    [
+      "Proof that you killed the giant's brother! Who is next?",
+      "Доказательство того, что ты убил брата великана! Кто следующий?"
+    ],
+    [
+      "Proper nutrition is key, especially in your growth phase.",
+      "Правильное питание очень важно, особенно в период роста."
+    ],
+    [
+      "Props for the spirit! But I'm giving you a free pass today.",
+      "Уважаю твой настрой! Но сегодня я пропущу тебя бесплатно."
+    ],
+    [
+      "Prove who's the real boss around here",
+      "Докажи, кто здесь настоящий босс"
+    ],
+    [
+      "Psh, I wasn't keen on it in the first place…",
+      "Пф, да мне и изначально не очень-то хотелось..."
+    ],
+    [
+      "Pull",
+      "Потянуть"
+    ],
+    [
+      "Pull the princess's carriage",
+      "Тянуть карету принцессы"
+    ],
+    [
+      "Punish me",
+      "Накажи меня"
+    ],
+    [
+      "Pups are Earth's little angels, constantly bringing joy to our lives.",
+      "Щенки — маленькие ангелы на Земле, которые постоянно приносят радость в нашу жизнь."
+    ],
+    [
+      "Pure Sugar Axe",
+      "Топор из чистого сахара"
+    ],
+    [
+      "Purple",
+      "Фиолетовый"
+    ],
+    [
+      "Push",
+      "Толкнуть"
+    ],
+    [
+      "Pussy…",
+      "Киска..."
+    ],
+    [
+      "Put in some effort",
+      "Приложить усилия"
+    ],
+    [
+      "Put out Helga's fire",
+      "Потушить огонь Хельги"
+    ],
+    [
+      "Put something on",
+      "Что-нибудь надеть"
+    ],
+    [
+      "QUACK QUACK",
+      "КРЯ-КРЯ"
+    ],
+    [
+      "QUEEN OF GRIMAR",
+      "КОРОЛЕВА ГРИМАРА"
+    ],
+    [
+      "QUEEN'S PACK",
+      "НАБОР КОРОЛЕВЫ"
+    ],
+    [
+      "DIFFICULTY:",
+      "СЛОЖНОСТЬ:"
+    ],
+    [
+      "QUEST BOARD",
+      "ДОСКА ЗАДАНИЙ"
     ]
   ]
 }
