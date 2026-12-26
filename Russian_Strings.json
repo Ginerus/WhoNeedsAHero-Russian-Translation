@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 1005,
+  "translated_entries": 1055,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -4024,6 +4024,206 @@
     [
       "Delicious Gum",
       "Вкусная жвачка"
+    ],
+    [
+      "Delicious, isn’t it? We’re running low on the secret spice, though. Don’t worry, a restock from the underworld market is on its way.",
+      "Вкусно, правда? Правда, наши запасы секретной приправы на исходе. Не волнуйся, новая партия уже в пути с рынка преисподней."
+    ],
+    [
+      "Demon Blood",
+      "Кровь демона"
+    ],
+    [
+      "Demon Elf Girls Panties",
+      "Трусики девушек-демонов и эльфиек"
+    ],
+    [
+      "Demon Horde",
+      "Орда демонов"
+    ],
+    [
+      "Demon King",
+      "Король демонов"
+    ],
+    [
+      "Demon Wings",
+      "Крылья демона"
+    ],
+    [
+      "Depressed",
+      "Подавленный"
+    ],
+    [
+      "Describe in a funny and absurd way how you accomplished this task, in no more than 40 words. Remember, use 'you' to refer to the player.",
+      "Опиши в смешной и абсурдной форме, как ты выполнил это задание, не более чем в 40 словах. Помни: обращайся к игроку на «ты»."
+    ],
+    [
+      "Describe in a funny and absurd way how you have done this failure in a maximum of 40 words. Remember, use 'you' to refer to the player.",
+      "Опиши в смешной и абсурдной форме, как ты потерпел эту неудачу, не более чем в 40 словах. Помни: обращайся к игроку на «ты»."
+    ],
+    [
+      "Desecrated Tomb",
+      "Осквернённая гробница"
+    ],
+    [
+      "Designer threads only for me.",
+      "Я ношу только дизайнерскую одежду."
+    ],
+    [
+      "Destroy",
+      "Уничтожить"
+    ],
+    [
+      "Devil's Fruit?",
+      "Дьявольский фрукт?"
+    ],
+    [
+      "Devil's thing.",
+      "Штуковина дьявола."
+    ],
+    [
+      "Devourer Armor",
+      "Броня Пожирателя"
+    ],
+    [
+      "Devourer's Armor",
+      "Броня Пожирателя"
+    ],
+    [
+      "Devourer's Blade",
+      "Клинок Пожирателя"
+    ],
+    [
+      "Devourer's Sword",
+      "Меч Пожирателя"
+    ],
+    [
+      "Diabrete Wings.",
+      "Крылья бесёнка."
+    ],
+    [
+      "Diamond",
+      "Алмаз"
+    ],
+    [
+      "Did he bury the brother’s head?",
+      "Он закопал голову брата?"
+    ],
+    [
+      "Did he bury the other head?",
+      "Он закопал другую голову?"
+    ],
+    [
+      "Did he go north? Thank you, I owe you one!",
+      "Он пошёл на север? Спасибо, я твой должник!"
+    ],
+    [
+      "Did she do that?",
+      "Это сделала она?"
+    ],
+    [
+      "Did she just twist her neck?",
+      "Она что, только что свернула себе шею?"
+    ],
+    [
+      "Did something happen to the princess?",
+      "С принцессой что-то случилось?"
+    ],
+    [
+      "Did you catch sight of my sister anywhere?",
+      "Ты случайно не видел где-нибудь мою сестру?"
+    ],
+    [
+      "Did you catch that? A 50m Beast Titan needs to throw us up to the clouds?",
+      "Ты уловил суть? Нам нужен 50-метровый Титан, который подбросит нас к облакам?"
+    ],
+    [
+      "Did you come up with this plan before I did? Obviously, my apologies for ever doubting you!",
+      "Ты придумал этот план раньше меня? Ну конечно! Прошу прощения, что вообще в тебе сомневался!"
+    ],
+    [
+      "Did you find any Mermaids there?",
+      "Ты нашёл там русалок?"
+    ],
+    [
+      "Did you find her?",
+      "Ты нашёл её?"
+    ],
+    [
+      "Did you find him? Did you find my son?",
+      "Ты нашёл его? Нашёл моего сына?"
+    ],
+    [
+      "Did you find out? Have you discovered who my real father is?",
+      "Ты выяснил? Узнал, кто мой настоящий отец?"
+    ],
+    [
+      "Did you hear about the tragedy that happened? It looks like a snake swallowed the farmer, it was hidden in his basket.",
+      "Ты слышал о случившейся трагедии? Похоже, змея проглотила фермера — она пряталась в его корзине."
+    ],
+    [
+      "Did you hear what I said? It's a direct order from the King.... Or maybe we should split the payment and say we've been robbed...",
+      "Ты слышал, что я сказал? Это прямой приказ короля... Хотя, может, разделим плату и скажем, что нас ограбили..."
+    ],
+    [
+      "Did you kill that slave?",
+      "Ты убил того раба?"
+    ],
+    [
+      "Did you kill the rats? Thank you very much, adventurer, now people can go back to church and confess their sins. May Jesus protect you!",
+      "Ты убил крыс? Огромное спасибо, искатель приключений! Теперь люди снова могут ходить в церковь и исповедовать свои грехи. Да защитит тебя Иисус!"
+    ],
+    [
+      "Did you know cats always land on their feet? It doesn't matter how high we fall from.",
+      "Ты знал, что кошки всегда приземляются на лапы? Неважно, с какой высоты мы падаем."
+    ],
+    [
+      "Did you know that a Mermaid's kiss can heal any wound? Even heartaches?",
+      "Ты знал, что поцелуй русалки может исцелить любую рану? Даже душевную?"
+    ],
+    [
+      "Did you murder my little sibling? YOU DID, DIDN’T YOU?!",
+      "Ты убил моего младшего брата или сестру? УБИЛ, ДА?!"
+    ],
+    [
+      "Did you see Jimmy around? I've been searching for centuries and I can't find him. His little brother doesn't stop crying. Any idea where he is?",
+      "Ты не видел поблизости Джимми? Я ищу его уже целую вечность и никак не могу найти. Его младший брат не перестаёт плакать. Не знаешь, где он?"
+    ],
+    [
+      "Did you see a green clown wearing an egg hat? I was hired to kill him, but I can't find him. If you find out where he is, I will share the money with you.",
+      "Ты не видел зелёного клоуна в шапке-яйце? Меня наняли его убить, но я никак не могу его найти. Если узнаешь, где он, я поделюсь с тобой деньгами."
+    ],
+    [
+      "Did you see those headless rats? It must be someone extremely strong to be able to defeat them. Did it happen to be you?",
+      "Ты видел тех крыс без голов? Победить их мог только кто-то невероятно сильный. Неужели это был ты?"
+    ],
+    [
+      "Didn't I warn you? Deities are far from reliable.",
+      "Разве я тебя не предупреждал? На богов положиться нельзя."
+    ],
+    [
+      "Didn't my daughter please you? Apparently you don't like the chubby ones. It is okay, I already expected this.",
+      "Моя дочь тебе не понравилась? Видимо, тебе не по душе полненькие. Ничего страшного, я этого и ожидал."
+    ],
+    [
+      "Didn't see",
+      "Не видел"
+    ],
+    [
+      "Didn't you hear what I said?",
+      "Ты не слышал, что я сказал?"
+    ],
+    [
+      "Didn't you hear what I said? She's super dangerous...",
+      "Ты не слышал, что я сказал? Она очень опасна..."
+    ],
+    [
+      "Dig him up.",
+      "Откопай его."
+    ],
+    [
+      "Dig to the center of the Earth",
+      "Копать до центра Земли"
     ]
   ]
 }
