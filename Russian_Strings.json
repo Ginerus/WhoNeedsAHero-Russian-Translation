@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 5348,
+  "translated_entries": 5398,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -21396,6 +21396,206 @@
     [
       "don't be like that, you're just a bum",
       "Не будь таким, ты же просто бездельник."
+    ],
+    [
+      "don't dig",
+      "Не копай"
+    ],
+    [
+      "don't do that",
+      "Не делай этого"
+    ],
+    [
+      "don't fall for it",
+      "Не попадись на это"
+    ],
+    [
+      "don't help him",
+      "Не помогай ему"
+    ],
+    [
+      "don't let him kill the boars",
+      "Не дай ему убить кабанов"
+    ],
+    [
+      "don't mess with him",
+      "Не связывайся с ним"
+    ],
+    [
+      "don't tell him",
+      "Не говори ему"
+    ],
+    [
+      "don't tug on that",
+      "Не дёргай за это"
+    ],
+    [
+      "dont be afraid",
+      "Не бойся"
+    ],
+    [
+      "dont bother him",
+      "Не беспокой его"
+    ],
+    [
+      "dont buy anything, she wants your followers",
+      "Ничего не покупай, ей нужны твои последователи."
+    ],
+    [
+      "dont cry",
+      "Не плачь"
+    ],
+    [
+      "dont go",
+      "Не уходи"
+    ],
+    [
+      "dont look",
+      "Не смотри"
+    ],
+    [
+      "dont look you’re gonna die",
+      "Не смотри, ты погибнешь."
+    ],
+    [
+      "dont mess with him",
+      "Не связывайся с ним"
+    ],
+    [
+      "dont talk shit",
+      "Не неси чушь"
+    ],
+    [
+      "dont trust her",
+      "Не доверяй ей"
+    ],
+    [
+      "dont trust him",
+      "Не доверяй ему"
+    ],
+    [
+      "dont trust him, he always get lost",
+      "Не доверяй ему, он постоянно теряется."
+    ],
+    [
+      "dont you have a pickaxe?",
+      "Разве у тебя нет кирки?"
+    ],
+    [
+      "dragonblade",
+      "Клинок дракона"
+    ],
+    [
+      "dragons are just so powerful",
+      "Драконы невероятно сильны."
+    ],
+    [
+      "dragons are living legends",
+      "Драконы — живые легенды."
+    ],
+    [
+      "dragons aren't real",
+      "Драконов не существует."
+    ],
+    [
+      "dreaming of my own personal Julieto here",
+      "Мечтаю о своём собственном Джульетто."
+    ],
+    [
+      "dude",
+      "Чувак"
+    ],
+    [
+      "dude shut up",
+      "Чувак, заткнись"
+    ],
+    [
+      "e",
+      "е"
+    ],
+    [
+      "easy win",
+      "Лёгкая победа"
+    ],
+    [
+      "el cabron",
+      "Засранец"
+    ],
+    [
+      "end him",
+      "Прикончи его"
+    ],
+    [
+      "epic depilation adventure",
+      "Эпическое приключение по удалению волос"
+    ],
+    [
+      "father is the devil",
+      "Отец — дьявол"
+    ],
+    [
+      "ff",
+      "фф"
+    ],
+    [
+      "fffffff",
+      "ффффффф"
+    ],
+    [
+      "finish her off",
+      "Добей её"
+    ],
+    [
+      "first time seeing one up close",
+      "Впервые вижу такого вблизи."
+    ],
+    [
+      "flunked math",
+      "Провалил математику"
+    ],
+    [
+      "focus",
+      "Сосредоточься"
+    ],
+    [
+      "forge a new weapon",
+      "Выковать новое оружие"
+    ],
+    [
+      "forge a new weapon!",
+      "Выкуй новое оружие!"
+    ],
+    [
+      "forge my heart",
+      "Выкуй моё сердце"
+    ],
+    [
+      "from who?",
+      "От кого?"
+    ],
+    [
+      "fuck I know this one",
+      "Чёрт, я это знаю."
+    ],
+    [
+      "fuck my boss, he's an ass",
+      "К чёрту моего начальника, он придурок."
+    ],
+    [
+      "fuck my girl Im single now",
+      "Переспи с моей девушкой, я теперь свободен."
+    ],
+    [
+      "fuck the king",
+      "К чёрту короля"
+    ],
+    [
+      "fuck this guys",
+      "К чёрту этих парней"
+    ],
+    [
+      "fuck you",
+      "Пошёл ты"
     ]
   ]
 }
