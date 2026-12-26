@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 4008,
+  "translated_entries": 4058,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -16036,6 +16036,206 @@
     [
       "Strike first before he strikes.",
       "Ударь первым, пока он не ударил тебя."
+    ],
+    [
+      "Strolling",
+      "Прогулка"
+    ],
+    [
+      "Study",
+      "Учиться"
+    ],
+    [
+      "Succubus",
+      "Суккуб"
+    ],
+    [
+      "Such a tiny worm",
+      "Такой крошечный червяк"
+    ],
+    [
+      "Sucker?",
+      "Простак?"
+    ],
+    [
+      "Suigetsu",
+      "Суйгецу"
+    ],
+    [
+      "Summon the Demon Lord to spit on him",
+      "Призвать Повелителя демонов, чтобы плюнуть в него"
+    ],
+    [
+      "Sunken Ancient Construction",
+      "Затонувшее древнее сооружение"
+    ],
+    [
+      "Super Rare Chest",
+      "Сверхредкий сундук"
+    ],
+    [
+      "Super hot and smells great. Oooh yeaah.",
+      "Очень горячее и прекрасно пахнет. О-о-о да-а-а."
+    ],
+    [
+      "Supreme Potion",
+      "Элитное зелье"
+    ],
+    [
+      "Sure",
+      "Конечно"
+    ],
+    [
+      "Surfable Shark",
+      "Акула для сёрфинга"
+    ],
+    [
+      "Surrender at this moment, and your life remains yours. Your thoughts?",
+      "Сдайся прямо сейчас, и сохранишь свою жизнь. Что скажешь?"
+    ],
+    [
+      "Survive an electrical shock",
+      "Пережить удар током"
+    ],
+    [
+      "Survive in the God's arena",
+      "Выжить на арене бога"
+    ],
+    [
+      "Survived the snowstorm, did you? You've gotta be from that legendary sun-breathing family, huh?",
+      "Пережил метель, значит? Ты, должно быть, из той легендарной семьи, владеющей Дыханием Солнца, да?"
+    ],
+    [
+      "Sushiman",
+      "Сушимен"
+    ],
+    [
+      "Suspicious Chest",
+      "Подозрительный сундук"
+    ],
+    [
+      "Suspicious Eye",
+      "Подозрительный глаз"
+    ],
+    [
+      "Swan",
+      "Лебедь"
+    ],
+    [
+      "Sweet Dreams.",
+      "Сладких снов."
+    ],
+    [
+      "Sweets are my weakness.",
+      "Сладости — моя слабость."
+    ],
+    [
+      "Swordsman",
+      "Мечник"
+    ],
+    [
+      "Symbolizes the Hero's kindness, a true warrior of the people. <color=green>(+7 FAME per day)</color>",
+      "Символизирует доброту героя — настоящего защитника народа. <color=green>(+7 к СЛАВЕ в день)</color>"
+    ],
+    [
+      "Symbolizes the friendship between two great pals.",
+      "Символизирует дружбу двух верных приятелей."
+    ],
+    [
+      "TAILS!!... Music to my ears.",
+      "РЕШКА!!... Музыка для моих ушей."
+    ],
+    [
+      "TAKE MY ENERGY",
+      "ЗАБИРАЙ МОЮ ЭНЕРГИЮ"
+    ],
+    [
+      "TAP ON SCREEN TO CONTINUE",
+      "КОСНИСЬ ЭКРАНА, ЧТОБЫ ПРОДОЛЖИТЬ"
+    ],
+    [
+      "TELL HIM THE TRUTH,",
+      "СКАЖИ ЕМУ ПРАВДУ,"
+    ],
+    [
+      "TELL ME YOU'VE SEEN A BABY STONE OUT THERE!!?!",
+      "СКАЖИ МНЕ, ЧТО ТЫ ВИДЕЛ ТАМ КАМЕШКА-МАЛЫША!!?!"
+    ],
+    [
+      "THANK YOU VERY MUCH FOR THE SUPPORT, HERO! WE WILL CONTINUE UPDATING AND BRINGING MORE CONTENT! OUR JOURNEY IS JUST BEGINNING! AND DON'T FORGET TO CHECK OUT OUR OTHER GAME, HERO HERO CLICKER - IDLE, A GAME THAT TAKES PLACE IN THE SAME UNIVERSE AS WHO NEEDS A HERO?",
+      "ОГРОМНОЕ СПАСИБО ЗА ПОДДЕРЖКУ, ГЕРОЙ! МЫ ПРОДОЛЖИМ ВЫПУСКАТЬ ОБНОВЛЕНИЯ И ДОБАВЛЯТЬ НОВЫЙ КОНТЕНТ! НАШЕ ПУТЕШЕСТВИЕ ТОЛЬКО НАЧИНАЕТСЯ! И НЕ ЗАБУДЬ ПОЗНАКОМИТЬСЯ С НАШЕЙ ДРУГОЙ ИГРОЙ HERO HERO CLICKER — IDLE, ДЕЙСТВИЕ КОТОРОЙ ПРОИСХОДИТ В ТОЙ ЖЕ ВСЕЛЕННОЙ, ЧТО И WHO NEEDS A HERO?"
+    ],
+    [
+      "THATS TOO MUCH FOR ME",
+      "ДЛЯ МЕНЯ ЭТО СЛИШКОМ МНОГО"
+    ],
+    [
+      "THAT’S SO NO BALANCED!",
+      "ЭТО СОВЕРШЕННО НЕСБАЛАНСИРОВАННО!"
+    ],
+    [
+      "THE GOAT",
+      "ВЕЛИЧАЙШИЙ ВСЕХ ВРЕМЁН"
+    ],
+    [
+      "THE JUICE IS COMING OUT",
+      "СОК ВЫТЕКАЕТ"
+    ],
+    [
+      "THE KING!",
+      "КОРОЛЬ!"
+    ],
+    [
+      "THE SCOREBOARD IS UPDATED EVERY 15 MINUTES",
+      "ТАБЛИЦА РЕЗУЛЬТАТОВ ОБНОВЛЯЕТСЯ КАЖДЫЕ 15 МИНУТ"
+    ],
+    [
+      "THERAPY NOW",
+      "ТЕРАПИЯ НЕМЕДЛЕННО"
+    ],
+    [
+      "THERE WE GO! The heck with the creator, the heck with the vids. But I gotta charge you a lil' somethin' to bring you back still.",
+      "ВОТ И ВСЁ! К чёрту создателя, к чёрту видео. Но за возвращение к жизни я всё же возьму с тебя немного денег."
+    ],
+    [
+      "THERE WE GO! The heck with the creator. I won’t charge anything to revive you",
+      "ВОТ И ВСЁ! К чёрту создателя. Я ничего не возьму за твоё воскрешение."
+    ],
+    [
+      "THEY MARRIED",
+      "ОНИ ПОЖЕНИЛИСЬ"
+    ],
+    [
+      "THIS HERO'S A PHONY, DITCH HIM",
+      "ЭТОТ ГЕРОЙ — САМОЗВАНЕЦ, БРОСЬ ЕГО"
+    ],
+    [
+      "THIS IS REALLY PISSING ME OFF!",
+      "ЭТО МЕНЯ УЖАСНО БЕСИТ!"
+    ],
+    [
+      "THIS IS YOUR END!!!",
+      "ТЕБЕ КОНЕЦ!!!"
+    ],
+    [
+      "THIS SMELLS OF ASS.",
+      "ЭТО ВОНЯЕТ ЗАДНИЦЕЙ."
+    ],
+    [
+      "THREAT: GOD LEVEL",
+      "УРОВЕНЬ УГРОЗЫ: БОЖЕСТВЕННЫЙ"
+    ],
+    [
+      "TO WIN THE SKELETON DRAGON WING",
+      "ЧТОБЫ ПОЛУЧИТЬ КРЫЛО ДРАКОНА-СКЕЛЕТА"
+    ],
+    [
+      "TOO MUCH PRESSION",
+      "СЛИШКОМ БОЛЬШОЕ ДАВЛЕНИЕ"
+    ],
+    [
+      "TOTAL HOAX",
+      "ПОЛНЫЙ ОБМАН"
     ]
   ]
 }
