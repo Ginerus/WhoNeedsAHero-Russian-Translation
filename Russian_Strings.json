@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 6122,
+  "translated_entries": 6157,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -24492,6 +24492,146 @@
     [
       "……………...and it's done! I talked to my dad and he allowed. See you.",
       "……………...Ну вот и всё! Я поговорил с папой, и он разрешил. До встречи."
+    ],
+    [
+      "+",
+      "+"
+    ],
+    [
+      "=",
+      "="
+    ],
+    [
+      "FIRST",
+      "ПЕРВЫЙ"
+    ],
+    [
+      "I even have the coordinates on how to get there. Do you have a piece of paper for me to write down the coordinates?",
+      "У меня даже есть координаты, как туда добраться. У тебя найдётся листок, чтобы я мог их записать?"
+    ],
+    [
+      "PURCHASE!",
+      "КУПИТЬ!"
+    ],
+    [
+      "\"A cunning bird of prey never shows its claws.\"",
+      "«Хитрая хищная птица никогда не показывает когтей»."
+    ],
+    [
+      "\"A treasure chest brimming with gold sitting in the open on the road.\" (Suspicious, to say the least)",
+      "«Сундук, доверху набитый золотом, стоит прямо посреди дороги». (Как минимум подозрительно.)"
+    ],
+    [
+      "\"After training, my maid and I took two of them to the kitchen, while I cleaned their swords, my maid accidentally spilled honey on herself.\"",
+      "«После тренировки мы с моей служанкой отвели двоих из них на кухню. Пока я чистил их мечи, служанка случайно облилась мёдом»."
+    ],
+    [
+      "\"After training, my maid and I took two of them to...\" If you're eager to hear more, it'll cost you 5000 coins.",
+      "«После тренировки мы с моей служанкой отвели двоих из них...» Если хочешь узнать продолжение, это будет стоить 5000 монет."
+    ],
+    [
+      "\"Dear diary, today I watched the knights of the realm train with their magnificent swords, it was a delight.\"",
+      "«Дорогой дневник, сегодня я наблюдала, как рыцари королевства тренировались со своими великолепными мечами. Это было восхитительно»."
+    ],
+    [
+      "\"Entering Troll Forest\"",
+      "«Вход в Лес троллей»"
+    ],
+    [
+      "\"Entering the Forest of Ignorant Mushrooms\"",
+      "«Вход в Лес невежественных грибов»"
+    ],
+    [
+      "\"Forest of Trolls ahead\"",
+      "«Впереди Лес троллей»"
+    ],
+    [
+      "\"He who plays with fire courts the devil.\" You remember your great-great-grandmother's wise words and continue your journey.",
+      "«Кто играет с огнём, тот заигрывает с дьяволом». Ты вспоминаешь мудрые слова своей прапрабабушки и продолжаешь путь."
+    ],
+    [
+      "\"I decided to clean my maid up, but ended up stuck to her. The knights had to use their swords to help us.\"",
+      "«Я решил помочь служанке отмыться, но в итоге сам к ней прилип. Рыцарям пришлось использовать мечи, чтобы нас разъединить»."
+    ],
+    [
+      "\"If you control your thoughts, you control your life. Never allow anyone's actions to disrupt your serenity.\"",
+      "«Если ты контролируешь свои мысли, ты контролируешь свою жизнь. Никогда не позволяй чужим поступкам нарушать твоё спокойствие»."
+    ],
+    [
+      "\"It appears that a piece of the Devourer's Armor is inside this object. Is it safe to take?\"",
+      "«Похоже, внутри этого предмета находится часть брони Пожирателя. Безопасно ли её забрать?»"
+    ],
+    [
+      "\"Legendary Hammer of the great forge master! Strength +10\"",
+      "«Легендарный молот великого мастера кузни! Сила +10»"
+    ],
+    [
+      "\"Mile 62,137\"",
+      "«Миля 62 137»"
+    ],
+    [
+      "\"My own conscience\"",
+      "«Моя собственная совесть»"
+    ],
+    [
+      "\"She seems to understand what you said, maybe you two are long-time friends.\"",
+      "«Похоже, она понимает твои слова. Может, вы давние друзья»."
+    ],
+    [
+      "\"Stay silent\"",
+      "«Молчать»"
+    ],
+    [
+      "\"The Tower of Happiness unveils itself to you, recognizing your enlightened state.\"",
+      "«Башня Счастья открывается перед тобой, признавая твоё просветлённое состояние»."
+    ],
+    [
+      "\"The little piggy is one tough cookie, you get bitten on the shin but still manage to mount her. But she's too heavy to carry you, so she just lies down and keeps eating her bread. Maybe she needs to go on a diet before becoming a mount.\"",
+      "«Этот поросёнок — крепкий орешек: он кусает тебя за голень, но ты всё же умудряешься на него забраться. Однако он слишком тяжёлый, чтобы тебя везти, поэтому просто ложится и продолжает есть хлеб. Может, ему стоит похудеть, прежде чем становиться скакуном»."
+    ],
+    [
+      "\"There's a juicy-looking apple perched high up in the tree.\"",
+      "«На верхушке дерева висит аппетитное на вид яблоко»."
+    ],
+    [
+      "\"Thievery's no hero's tool; greatness doesn't come from what you snatch.\"",
+      "«Воровство не красит героя; величие не достигается грабежом»."
+    ],
+    [
+      "\"What comes from the earth, must return to it. Such is the cycle of life.\"",
+      "«Всё, что вышло из земли, должно в неё вернуться. Таков круговорот жизни»."
+    ],
+    [
+      "\"What the hell is that? That's my leg!\"",
+      "«Какого чёрта это такое? Да это же моя нога!»"
+    ],
+    [
+      "\"Where am I now?\"",
+      "«Где я теперь?»"
+    ],
+    [
+      "\"You've accepted defeat, and now it's time to turn a new leaf in your life\"",
+      "«Ты смирился с поражением, и теперь пришло время начать новую главу своей жизни»."
+    ],
+    [
+      "\"You've found the hidden treasure that the Farmer hid.\"",
+      "«Ты нашёл сокровище, которое спрятал фермер»."
+    ],
+    [
+      "(...)",
+      "(...)"
+    ],
+    [
+      "(A knight defending an empty throne...)",
+      "(Рыцарь охраняет пустой трон...)"
+    ],
+    [
+      "(A throne room?)",
+      "(Тронный зал?)"
+    ],
+    [
+      "(A treasure chest? I think today is my lucky day!)",
+      "(Сундук с сокровищами? Кажется, сегодня мой счастливый день!)"
     ]
   ]
 }
