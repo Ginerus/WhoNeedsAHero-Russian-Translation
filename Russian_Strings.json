@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 1105,
+  "translated_entries": 1155,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -4424,6 +4424,206 @@
     [
       "Does he like boys?",
       "Ему нравятся парни?"
+    ],
+    [
+      "Does he serve breakfast in bed?",
+      "Он подаёт завтрак в постель?"
+    ],
+    [
+      "Does it taste good now? Maybe you should help me next time... We are going to need a lot more where this came from.",
+      "Теперь вкусно? Может, в следующий раз поможешь мне... Нам понадобится ещё очень много этого."
+    ],
+    [
+      "Does love tastes different?",
+      "У любви другой вкус?"
+    ],
+    [
+      "Does she loves me back? What should I do? Is it love that I'm feeling?",
+      "Она тоже меня любит? Что мне делать? Неужели это любовь, которую я чувствую?"
+    ],
+    [
+      "Does taking a peek count as betrayal?",
+      "Считается ли предательством просто взглянуть?"
+    ],
+    [
+      "Does that make me a slave?",
+      "Значит, я теперь раб?"
+    ],
+    [
+      "Does that make sense to you?",
+      "Тебе это понятно?"
+    ],
+    [
+      "Does the queen have milk?",
+      "У королевы есть молоко?"
+    ],
+    [
+      "Doesn't it feel good? Don't you feel the wind blowing in your favor?",
+      "Разве не приятно? Чувствуешь, как ветер дует тебе в спину?"
+    ],
+    [
+      "Doesn't she have a boyfriend already though?",
+      "Но разве у неё уже нет парня?"
+    ],
+    [
+      "Dog holding Sword",
+      "Собака с мечом"
+    ],
+    [
+      "Dolly",
+      "Долли"
+    ],
+    [
+      "Don you touch my Mama! (He's just a baby, I'll just knock him out)",
+      "Не тронь мою маму! (Он ещё совсем малыш, я просто вырублю его.)"
+    ],
+    [
+      "Don't be afraid, I already told you that I don't eat meat anymore. After years of meditation I was able to control my anxiety. You should try it sometime.",
+      "Не бойся, я же говорил, что больше не ем мясо. После многих лет медитации мне удалось справиться со своей тревожностью. Тебе тоже стоит попробовать."
+    ],
+    [
+      "Don't be afraid, I don't eat meat anymore. After years of meditation I was able to control my anxiety. You should try it sometime.",
+      "Не бойся, я больше не ем мясо. После многих лет медитации мне удалось справиться со своей тревожностью. Тебе тоже стоит попробовать."
+    ],
+    [
+      "Don't be afraid, I don't eat meat anymore. After years of meditation I was able to control my anxiety. You should try it sometime. Wanna try?",
+      "Не бойся, я больше не ем мясо. После многих лет медитации мне удалось справиться со своей тревожностью. Тебе тоже стоит попробовать. Хочешь?"
+    ],
+    [
+      "Don't be sad, no one could defeat him. Maybe next time! ",
+      "Не грусти, никто не смог бы его победить. Может быть, в следующий раз! "
+    ],
+    [
+      "Don't be shy, I know you have a burning desire inside of you!",
+      "Не стесняйся, я знаю, что внутри тебя пылает желание!"
+    ],
+    [
+      "Don't do anything stupid or else you're the one I'm going to execute. ",
+      "Не делай глупостей, иначе казню именно тебя. "
+    ],
+    [
+      "Don't forget your sword, you never know when you're gonna be in danger...",
+      "Не забудь меч: никогда не знаешь, когда тебе может грозить опасность..."
+    ],
+    [
+      "Don't forget, I wear the crown here. I demand a knight, and your blade? Perfect fit for this queen.",
+      "Не забывай, здесь корона на моей голове. Мне нужен рыцарь, и твой клинок? То, что надо для этой королевы."
+    ],
+    [
+      "Don't forget, every action has a consequence…",
+      "Не забывай: у каждого поступка есть последствия..."
+    ],
+    [
+      "Don't give up",
+      "Не сдавайся"
+    ],
+    [
+      "Don't hesitate!",
+      "Не медли!"
+    ],
+    [
+      "Don't kill me",
+      "Не убивай меня"
+    ],
+    [
+      "Don't let her trick you",
+      "Не дай ей себя обмануть"
+    ],
+    [
+      "Don't make him mad",
+      "Не зли его"
+    ],
+    [
+      "Don't play dumb!",
+      "Не прикидывайся дурачком!"
+    ],
+    [
+      "Don't say you've got dollar signs in your eyes for our priced-up scalps?",
+      "Только не говори, что ты уже прикидываешь, сколько заработаешь на наших головах!"
+    ],
+    [
+      "Don't stress it though, we're a team now and we'll figure out a way to get our hands on it.",
+      "Но не переживай: теперь мы команда и обязательно придумаем, как заполучить это."
+    ],
+    [
+      "Don't take too long, please...",
+      "Пожалуйста, не задерживайся..."
+    ],
+    [
+      "Don't tell him where Juliet is",
+      "Не говори ему, где Джульетта."
+    ],
+    [
+      "Don't tell me you've used up all your potions? We're just getting started.",
+      "Только не говори, что ты уже израсходовал все зелья! Мы ведь только начали."
+    ],
+    [
+      "Don't turn your back",
+      "Не поворачивайся спиной"
+    ],
+    [
+      "Don't turn your back on us!",
+      "Не отворачивайся от нас!"
+    ],
+    [
+      "Don't waste this second chance! See you later.",
+      "Не упусти этот второй шанс! До встречи."
+    ],
+    [
+      "Don't worry about what's been and what will be. There's an old saying that goes:",
+      "Не переживай о прошлом и будущем. Есть старая поговорка:"
+    ],
+    [
+      "Don't worry, I don't bite… Only if you ask...",
+      "Не волнуйся, я не кусаюсь... Только если сам попросишь..."
+    ],
+    [
+      "Don't worry, I won't be the one landing the final blow!",
+      "Не волнуйся, последний удар нанесу не я!"
+    ],
+    [
+      "Don't worry, I'll keep my word if you win.",
+      "Не волнуйся, если ты победишь, я сдержу слово."
+    ],
+    [
+      "Don't worry, he was already dead when I borrowed his bones. I have feelings too, you know?",
+      "Не волнуйся, он уже был мёртв, когда я одолжил его кости. У меня тоже есть чувства, знаешь ли."
+    ],
+    [
+      "Don't worry, his accuracy rate is only 5%.",
+      "Не волнуйся, точность у него всего 5%."
+    ],
+    [
+      "Don't worry, you'll get used to the smell.",
+      "Не волнуйся, ты привыкнешь к запаху."
+    ],
+    [
+      "Don't you have a heart? Everyday adventurers like you try to kill me in search of items, but I have feelings too, did you know?",
+      "У тебя совсем нет сердца? Каждый день такие искатели приключений, как ты, пытаются убить меня ради добычи. Но у меня тоже есть чувства, знаешь ли!"
+    ],
+    [
+      "Don't you have a spare mushroom? Here, I can pay in advance.",
+      "У тебя нет запасного гриба? Вот, я могу заплатить заранее."
+    ],
+    [
+      "Don't you want to live forever? You could be a God.",
+      "Разве ты не хочешь жить вечно? Ты мог бы стать богом."
+    ],
+    [
+      "Done with women, done with heartbreak. Princess went for Mr. Buff Orc...",
+      "С женщинами покончено, с разбитым сердцем тоже. Принцесса выбрала Мистера Накачанного Орка..."
+    ],
+    [
+      "Done, 111 innocent people reaped for your conscience.",
+      "Готово: 111 невинных душ собраны для успокоения твоей совести."
+    ],
+    [
+      "Donkey or an Aardvark?",
+      "Осёл или трубкозуб?"
+    ],
+    [
+      "Dont buy, save money",
+      "Не покупай, копи деньги"
     ]
   ]
 }
