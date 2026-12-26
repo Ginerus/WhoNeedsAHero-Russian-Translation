@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 2504,
+  "translated_entries": 2554,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -10020,6 +10020,206 @@
     [
       "Ice and Fire",
       "Лёд и огонь"
+    ],
+    [
+      "Icy Wind",
+      "Ледяной ветер"
+    ],
+    [
+      "Ideal for making partitions in your kitchen or house!",
+      "Идеально подходит для перегородок на кухне или в доме!"
+    ],
+    [
+      "If God creates something better, it's with him",
+      "Если Бог и создаёт что-то лучше, то только вместе с ним."
+    ],
+    [
+      "If I had a better bow maybe I could capture it. Don't you have a few coins left?",
+      "Если бы у меня был лук получше, возможно, я смог бы его поймать. У тебя не осталось нескольких монет?"
+    ],
+    [
+      "If I had known, we could have taken a shortcut.",
+      "Если бы я знал, мы могли бы срезать путь."
+    ],
+    [
+      "If I make a pact with the devil to go to heaven, will I go to heaven or hell?",
+      "Если я заключу сделку с дьяволом, чтобы попасть в рай, я окажусь в раю или в аду?"
+    ],
+    [
+      "If I meditate, will I shine?",
+      "Если я буду медитировать, то начну сиять?"
+    ],
+    [
+      "If I nail this homework, mom gives the green light for some fun. Tag in?",
+      "Если я отлично выполню домашнее задание, мама разрешит мне развлечься. Составишь компанию?"
+    ],
+    [
+      "If I tell you, you won't believe me.",
+      "Если я тебе расскажу, ты не поверишь."
+    ],
+    [
+      "If coffee's what you're after, coffee's what you'll get.",
+      "Хочешь кофе — будет тебе кофе."
+    ],
+    [
+      "If he decides to tell me the location of the third totem I will let you know.",
+      "Если он решит рассказать мне, где находится третий тотем, я дам тебе знать."
+    ],
+    [
+      "If it weren't for you, I wouldn't have escaped, as I promised here is your reward. I only had to plunder a few travelers.",
+      "Если бы не ты, я бы не сбежал. Как и обещал, вот твоя награда. Мне всего-то пришлось ограбить нескольких путников."
+    ],
+    [
+      "If it's all the same, you know what I'm talkin' about.",
+      "Всё как обычно, понимаешь, о чём я."
+    ],
+    [
+      "If my wife cheated on me, that's on her. The universe will do its job, right? It's the law of cause and effect.",
+      "Если жена мне изменила, это её проблемы. Вселенная сама всё расставит по местам, верно? Таков закон причины и следствия."
+    ],
+    [
+      "If only they knew that complaining just brings more negativity, they'd be more thankful for life.",
+      "Если бы они знали, что жалобы притягивают лишь больше негатива, то были бы благодарнее за жизнь."
+    ],
+    [
+      "If only you'd taken care of the King... then we could have had some quiet time together.",
+      "Если бы ты только разобрался с королём... Тогда мы могли бы немного побыть наедине."
+    ],
+    [
+      "If she managed to carry the princess, she is ready to carry anything!",
+      "Если она смогла нести принцессу, значит, ей по силам нести что угодно!"
+    ],
+    [
+      "If there is something better than eating, I am not aware of it. Dining table to gather family and friends.",
+      "Если и есть что-то лучше еды, то я об этом не знаю. Обеденный стол, за которым собираются семья и друзья."
+    ],
+    [
+      "If there's a shred of truth to your tale, then lead the way.",
+      "Если в твоём рассказе есть хоть капля правды, тогда веди нас."
+    ],
+    [
+      "If there's someone who can ride this dragon, it's you.",
+      "Если кто и способен оседлать этого дракона, так это ты."
+    ],
+    [
+      "If you are here to participate in the great tournament of heroes, I advise you to turn back.",
+      "Если ты пришёл участвовать в Великом турнире героев, советую тебе повернуть назад."
+    ],
+    [
+      "If you are reading this message, please contact me on Discord, I'd love to hear your thoughts and thank you directly.",
+      "Если ты читаешь это сообщение, пожалуйста, свяжись со мной в Discord. Я буду рад узнать твоё мнение и лично поблагодарить тебя."
+    ],
+    [
+      "If you back out now, I can spare your life, what do you say?",
+      "Если отступишь сейчас, я пощажу тебя. Что скажешь?"
+    ],
+    [
+      "If you change your mind let me know. I'll go ahead and cut some heads now.",
+      "Если передумаешь, дай мне знать. А пока пойду кое-кому головы поотрубаю."
+    ],
+    [
+      "If you change your mind, my secret hideout for ruling the world is in the city sewers.",
+      "Если передумаешь, моё тайное убежище, откуда я собираюсь править миром, находится в городской канализации."
+    ],
+    [
+      "If you could rate the game, I'd be very grateful for your kindness, it will help me a lot in my journey too.",
+      "Если оценишь игру, я буду очень благодарен. Это тоже сильно поможет мне на моём пути."
+    ],
+    [
+      "If you destroy the magical totem that just appeared, I promise I can heal your wounds.",
+      "Если уничтожишь только что появившийся магический тотем, обещаю исцелить твои раны."
+    ],
+    [
+      "If you don't risk your life, you can't create a future",
+      "Если не рисковать жизнью, будущего не построить."
+    ],
+    [
+      "If you don't want to, unfortunately I'll have to kill you and that's GAME OVER... No one should know I'm dirty. What do you say?",
+      "Если не хочешь, мне, к сожалению, придётся тебя убить, и тогда ИГРА ОКОНЧЕНА... Никто не должен узнать, что я замарал руки. Ну что скажешь?"
+    ],
+    [
+      "If you drink, don't ride! Here, this potion is for you!",
+      "Выпил — не садись верхом! Вот, это зелье для тебя!"
+    ],
+    [
+      "If you ever see him, let him know I'm waiting.",
+      "Если когда-нибудь его увидишь, передай, что я жду."
+    ],
+    [
+      "If you find it, bring it to me. Meanwhile, enjoy the Library. All books here are first editions.",
+      "Если найдёшь его, принеси мне. А пока наслаждайся библиотекой. Все книги здесь — первые издания."
+    ],
+    [
+      "If you find out any way, please tell me. I have a lot of gold and I can afford it.",
+      "Если узнаешь какой-нибудь способ, пожалуйста, расскажи мне. У меня много золота, я могу себе это позволить."
+    ],
+    [
+      "If you find them, tell them I said hi.",
+      "Если найдёшь их, передавай привет от меня."
+    ],
+    [
+      "If you give me 3000 gold coins, I can bless you to become stronger. What do you say? You're going to need it.",
+      "Если дашь мне 3000 золотых монет, я благословлю тебя и сделаю сильнее. Что скажешь? Тебе это понадобится."
+    ],
+    [
+      "If you give me your best friend's soul, I can heal your whole life. What do you say? ",
+      "Если отдашь мне душу своего лучшего друга, я смогу полностью восстановить твоё здоровье. Что скажешь? "
+    ],
+    [
+      "If you maybe want a bite before the lions, perhaps you can increase your life that way. I was a royal knight after all!",
+      "Если хочешь перекусить перед тем, как тебя скормят львам, возможно, так ты сможешь увеличить запас здоровья. Я ведь всё-таки был королевским рыцарем!"
+    ],
+    [
+      "If you pay",
+      "Если заплатишь"
+    ],
+    [
+      "If you see him around, could you get rid of him? I can't handle another betrayal.",
+      "Если увидишь его поблизости, не мог бы ты от него избавиться? Я не переживу ещё одного предательства."
+    ],
+    [
+      "If you see the blacksmith around, don't tell him I'm here, he can't see me like this.",
+      "Если увидишь поблизости кузнеца, не говори ему, что я здесь. Он не должен видеть меня таким."
+    ],
+    [
+      "If you want I can use my fireball and end with his suffering. BUUUT... it will be very expensive, what do you say?",
+      "Если хочешь, я могу использовать Огненный шар и прекратить его мучения. НООО... это будет очень дорого. Что скажешь?"
+    ],
+    [
+      "If you want, you can give me a punch for taking so long.",
+      "Если хочешь, можешь ударить меня за то, что я так долго возился."
+    ],
+    [
+      "If you're set on the dark side, I could show you the ropes. Just know there's no going back.",
+      "Если ты решил встать на сторону тьмы, я могу обучить тебя всему необходимому. Только знай: обратного пути не будет."
+    ],
+    [
+      "If you've got a backside, you've got worries",
+      "Есть задница — будут и проблемы."
+    ],
+    [
+      "If your reputation means so much to you, you could simply dispose of the turtle and claim the victory. No one would know, except for me.",
+      "Если тебе так дорога твоя репутация, можешь просто избавиться от черепахи и объявить себя победителем. Никто ничего не узнает... кроме меня."
+    ],
+    [
+      "Ignorant Mushroom",
+      "Невежественный гриб"
+    ],
+    [
+      "Ignorant Mushrooms",
+      "Невежественные грибы"
+    ],
+    [
+      "Ignore",
+      "Игнорировать"
+    ],
+    [
+      "Illuminate me, I know",
+      "Просвети меня, я знаю"
+    ],
+    [
+      "Im feeling the energy",
+      "Я чувствую эту энергию"
     ]
   ]
 }
