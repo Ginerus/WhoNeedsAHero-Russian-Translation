@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 955,
+  "translated_entries": 1005,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -3824,6 +3824,206 @@
     [
       "DON'T LOOK AT ME, DON'T LOOK AT MEEEEEE!",
       "НЕ СМОТРИ НА МЕНЯ, НЕ СМОТРИ НА МЕЕЕЕНЯ!"
+    ],
+    [
+      "DON'T TURN YOUR BACK ON HIM",
+      "НЕ ПОВОРАЧИВАЙСЯ К НЕМУ СПИНОЙ"
+    ],
+    [
+      "DON'T YOU DARE KILL HER",
+      "ДАЖЕ НЕ ДУМАЙ ЕЁ УБИВАТЬ"
+    ],
+    [
+      "DONT GIVE UP YOU AR EOUR HERO",
+      "НЕ СДАВАЙСЯ, ТЫ НАШ ГЕРОЙ"
+    ],
+    [
+      "DONT MISS!",
+      "НЕ ПРОПУСТИ!"
+    ],
+    [
+      "DORI ME",
+      "ДОРИ МЕ"
+    ],
+    [
+      "DORIME!",
+      "ДОРИМЕ!"
+    ],
+    [
+      "DOUBLE COINS AND RUBIES ON ",
+      "УДВОЕНИЕ МОНЕТ И РУБИНОВ ВКЛЮЧЕНО "
+    ],
+    [
+      "DRAGON",
+      "ДРАКОН"
+    ],
+    [
+      "DRAGON'S PACK",
+      "НАБОР ДРАКОНА"
+    ],
+    [
+      "DRAGON, LOOK OUT!",
+      "ДРАКОН, БЕРЕГИСЬ!"
+    ],
+    [
+      "DRINK NOW AND BOOST YOUR STRENGTH BY +99!",
+      "ВЫПЕЙ СЕЙЧАС И УВЕЛИЧЬ СИЛУ НА +99!"
+    ],
+    [
+      "DRINK SOME SPERM",
+      "ВЫПЕЙ НЕМНОГО СПЕРМЫ"
+    ],
+    [
+      "DRINKING, WASTING, WISHING",
+      "ПЬЁМ, ТРАТИМ, ЗАГАДЫВАЕМ ЖЕЛАНИЯ"
+    ],
+    [
+      "Daaaaaaddy!!!",
+      "Па-а-а-аапочка!!!"
+    ],
+    [
+      "Dad says you're not quite good enough to enter the kingdom of heaven yet. Keep at it, though; goodness has its rewards.",
+      "Папа говорит, что ты пока недостаточно хорош, чтобы попасть в Царство Небесное. Но продолжай стараться: добрые поступки вознаграждаются."
+    ],
+    [
+      "Dad? Is that you?",
+      "Папа? Это ты?"
+    ],
+    [
+      "Daddy",
+      "Папочка"
+    ],
+    [
+      "Daddy always said to be thankful daily, so I'm always okay.",
+      "Папочка всегда говорил, что нужно каждый день быть благодарным, поэтому у меня всегда всё хорошо."
+    ],
+    [
+      "Daddy told me not to talk to strangers.",
+      "Папочка велел мне не разговаривать с незнакомцами."
+    ],
+    [
+      "Dagger",
+      "Кинжал"
+    ],
+    [
+      "Daily Reward",
+      "Ежедневная награда"
+    ],
+    [
+      "Damn it! Where are those idiots from my crew? Can't they follow a damn map? Now I'm going to have to waste my time looking for them.",
+      "Чёрт возьми! Где эти идиоты из моей команды? Неужели они не могут следовать проклятой карте? Теперь мне придётся тратить время на их поиски."
+    ],
+    [
+      "Damn thieves, always trying to steal my merchandise. This time they stole my mushrooms, what will they steal next?",
+      "Проклятые воры, всё время пытаются украсть мой товар. На этот раз стащили грибы. Что они украдут в следующий раз?"
+    ],
+    [
+      "Dance with a goblin",
+      "Танцевать с гоблином"
+    ],
+    [
+      "Dangerous?",
+      "Опасно?"
+    ],
+    [
+      "Dangerous? My ex was dangerous.",
+      "Опасно? Вот моя бывшая была опасной."
+    ],
+    [
+      "Dark Elder",
+      "Тёмный старейшина"
+    ],
+    [
+      "Dark Mage",
+      "Тёмный маг"
+    ],
+    [
+      "Dark Wings",
+      "Тёмные крылья"
+    ],
+    [
+      "Dead Duelist",
+      "Мёртвый дуэлянт"
+    ],
+    [
+      "Dead Father",
+      "Мёртвый отец"
+    ],
+    [
+      "Death",
+      "Смерть"
+    ],
+    [
+      "Death Knight",
+      "Рыцарь смерти"
+    ],
+    [
+      "Death Knight's Blade",
+      "Клинок рыцаря смерти"
+    ],
+    [
+      "Death Knight's Sword",
+      "Меч рыцаря смерти"
+    ],
+    [
+      "Death Note",
+      "Тетрадь смерти"
+    ],
+    [
+      "Death, the Unemployed",
+      "Смерть, безработная"
+    ],
+    [
+      "Decode the old script",
+      "Расшифровать древнюю надпись"
+    ],
+    [
+      "Decrypt",
+      "Расшифровать"
+    ],
+    [
+      "Deep",
+      "Глубоко"
+    ],
+    [
+      "Default",
+      "По умолчанию"
+    ],
+    [
+      "Defeat the King of Dragons",
+      "Победить Короля драконов"
+    ],
+    [
+      "Defeat the Orc on the bridge",
+      "Победить орка на мосту"
+    ],
+    [
+      "Defeat the blind mercenaries",
+      "Победить слепых наёмников"
+    ],
+    [
+      "Defeat the headless hydra",
+      "Победить безголовую гидру"
+    ],
+    [
+      "Defeat the invisible army",
+      "Победить невидимую армию"
+    ],
+    [
+      "Defeat the zombies in the cursed cemetery",
+      "Победить зомби на проклятом кладбище"
+    ],
+    [
+      "Delete",
+      "Удалить"
+    ],
+    [
+      "Delicious",
+      "Вкусно"
+    ],
+    [
+      "Delicious Gum",
+      "Вкусная жвачка"
     ]
   ]
 }
