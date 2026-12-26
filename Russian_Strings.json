@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 4651,
+  "translated_entries": 4701,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -18608,6 +18608,206 @@
     [
       "What do you know? You wield a sword, not a fishing rod...",
       "Да что ты знаешь? Ты владеешь мечом, а не удочкой..."
+    ],
+    [
+      "What do you know? You're not a fisherman...",
+      "Да что ты знаешь? Ты же не рыбак..."
+    ],
+    [
+      "What do you mean, no? At least snatch up this Ifrit pup I stumbled upon; might double as a personal heater!",
+      "Что значит «нет»? Хотя бы забери этого малыша-ифрита, которого я случайно нашёл. Он может стать твоей персональной грелкой!"
+    ],
+    [
+      "What do you think about becoming immortal now?",
+      "Что скажешь насчёт того, чтобы стать бессмертным?"
+    ],
+    [
+      "What do you think about having infinite money? I know that this time I can find a way!",
+      "Как тебе идея получить бесконечные деньги? На этот раз я точно найду способ!"
+    ],
+    [
+      "What do you think of my genjutsu? It's a technique for creating illusions and deceiving the weak!",
+      "Как тебе моё гендзюцу? Это техника создания иллюзий и обмана слабаков!"
+    ],
+    [
+      "What do you think sis? Or maybe we should get his balls and make a necklace out of them...",
+      "Как думаешь, сестрёнка? Может, лучше отрезать ему яйца и сделать из них ожерелье..."
+    ],
+    [
+      "What do you want? Money? We have money.",
+      "Чего ты хочешь? Денег? У нас есть деньги."
+    ],
+    [
+      "What do you want? You're in my way.",
+      "Чего тебе нужно? Ты мне мешаешь."
+    ],
+    [
+      "What does it taste like?",
+      "Каково это на вкус?"
+    ],
+    [
+      "What for? Just one drink, promise. Not hooked like before...",
+      "Зачем? Всего одна кружка, обещаю. Я больше не зависим, как раньше..."
+    ],
+    [
+      "What goes around comes around.",
+      "Что посеешь, то и пожнёшь."
+    ],
+    [
+      "What have I spent my 7 lives on?! Stress must take a toll, right? Bet I'm on my last one...",
+      "На что я потратил все свои семь жизней?! Стресс ведь сказывается, верно? Держу пари, эта жизнь у меня последняя..."
+    ],
+    [
+      "What is it?",
+      "Что это?"
+    ],
+    [
+      "What is the male of goat?",
+      "Как называется самец козы?"
+    ],
+    [
+      "What is your fighting power?",
+      "Какова твоя боевая мощь?"
+    ],
+    [
+      "What means that symbol?",
+      "Что означает этот символ?"
+    ],
+    [
+      "What more do you seek? Was beheading insufficient? Now you wish to shatter my head? I've repented and won't lay a finger on anyone again.",
+      "Чего тебе ещё нужно? Обезглавливания было недостаточно? Теперь ты хочешь раздробить мне голову? Я раскаялся и больше никого пальцем не трону."
+    ],
+    [
+      "What part of \"rest in peace\" don't you get?",
+      "Какая часть фразы «покойся с миром» тебе непонятна?"
+    ],
+    [
+      "What say we dethrone the New King and exchange vows?",
+      "Как насчёт свергнуть Нового короля и обменяться клятвами?"
+    ],
+    [
+      "What should I do with this?",
+      "Что мне с этим делать?"
+    ],
+    [
+      "What should we do with him?",
+      "Что нам с ним делать?"
+    ],
+    [
+      "What the fuck was that?",
+      "Какого чёрта это было?"
+    ],
+    [
+      "What you're gonna do tonight?",
+      "Что ты собираешься делать сегодня вечером?"
+    ],
+    [
+      "What you're gonna witness right now is a once-in-a-lifetime thing. 3... 2... 1...",
+      "То, что ты сейчас увидишь, случается раз в жизни. 3... 2... 1..."
+    ],
+    [
+      "What's got you spooked?",
+      "Что тебя так напугало?"
+    ],
+    [
+      "What's he got under the blanket?",
+      "Что у него под одеялом?"
+    ],
+    [
+      "What's on my mind?",
+      "О чём я думаю?"
+    ],
+    [
+      "What's stopping you from having a twin brother just like you hiding somewhere?",
+      "Что мешает тебе иметь брата-близнеца, который где-нибудь прячется?"
+    ],
+    [
+      "What's that in your pocket?",
+      "Что это у тебя в кармане?"
+    ],
+    [
+      "What's that smell? Have you been drinking?",
+      "Что это за запах? Ты пил?"
+    ],
+    [
+      "What's that smell??? Did you crap yourself?",
+      "Что это за запах??? Ты что, обделался?"
+    ],
+    [
+      "What's that sound? WHO GOES THERE???",
+      "Что это за звук? КТО ИДЁТ???"
+    ],
+    [
+      "What's the big deal? I'm not selling anything illegal.",
+      "В чём проблема? Я не продаю ничего незаконного."
+    ],
+    [
+      "What's the deal with this water? Doesn't scream \"inviting\", does it?",
+      "Что не так с этой водой? Не очень-то она располагает к купанию, верно?"
+    ],
+    [
+      "What's the deal? I'm not a boar, I just use the blood of these golden piglets to craft legendary weapons.",
+      "В чём дело? Я не кабан, просто использую кровь этих золотых поросят для создания легендарного оружия."
+    ],
+    [
+      "What's the plan?",
+      "Каков план?"
+    ],
+    [
+      "What's the problem? But that's ok, 200 gold coins solves your problems. Until later.",
+      "В чём проблема? Но ничего страшного: 200 золотых монет всё решат. До встречи."
+    ],
+    [
+      "What's this? Aware that was my spouse you were getting cozy with?",
+      "Это ещё что? Ты ведь в курсе, что заигрывал с моей супругой?"
+    ],
+    [
+      "What's this? Did it come out of a cow's butt or did someone drop it?",
+      "Что это такое? Оно вывалилось из коровьей задницы или кто-то его уронил?"
+    ],
+    [
+      "What's with the lies? Oh, humans...",
+      "К чему эта ложь? Ох уж эти люди..."
+    ],
+    [
+      "What's your name?",
+      "Как тебя зовут?"
+    ],
+    [
+      "What?",
+      "Что?"
+    ],
+    [
+      "What? Can you see me? I'm invisible, no one should be able to see me…",
+      "Что? Ты меня видишь? Я же невидимка, никто не должен меня видеть..."
+    ],
+    [
+      "What? I didn't do anything...",
+      "Что? Я ничего не делал..."
+    ],
+    [
+      "What? I think that's enough booze for you now, better head home.",
+      "Что? Думаю, с тебя уже хватит выпивки. Лучше отправляйся домой."
+    ],
+    [
+      "What? I'm not on call 24/7. Need to see a doc today, this pimple on my face won't stop growing.",
+      "Что? Я не могу работать круглосуточно. Мне сегодня нужно к врачу — прыщ на лице никак не перестаёт расти."
+    ],
+    [
+      "What?! The butler deceived me? Off with his head!",
+      "Что?! Дворецкий меня обманул? Отрубить ему голову!"
+    ],
+    [
+      "When I heard you've reached the finals, I had to see it for myself! I'm cheering for you! Here, take these muffins with you!",
+      "Когда я услышал, что ты вышел в финал, мне захотелось увидеть всё своими глазами! Я болею за тебя! Вот, возьми с собой эти кексы!"
+    ],
+    [
+      "When I was still human, I vaguely remember my mother cooking…",
+      "Когда я ещё был человеком, смутно помню, как готовила моя мама..."
+    ],
+    [
+      "When it's a rare chest, you've got no choice but to open it, consequences be damned. Inside, treasures beyond imagination await.",
+      "Когда перед тобой редкий сундук, остаётся только открыть его, будь что будет. Внутри ждут несметные сокровища."
     ]
   ]
 }
