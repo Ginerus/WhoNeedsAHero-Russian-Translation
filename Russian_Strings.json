@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 2804,
+  "translated_entries": 2854,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -11220,6 +11220,206 @@
     [
       "KIILLL HIM!",
       "УБЕЙ ЕГО!"
+    ],
+    [
+      "KILL HIM",
+      "УБЕЙ ЕГО"
+    ],
+    [
+      "KILL THIS USELESS KING",
+      "УБЕЙ ЭТОГО БЕСПОЛЕЗНОГО КОРОЛЯ"
+    ],
+    [
+      "KING KING KING DING DING DONG",
+      "КОРОЛЬ, КОРОЛЬ, КОРОЛЬ, ДИНЬ-ДИНЬ-ДОН"
+    ],
+    [
+      "KING'S PACK",
+      "НАБОР КОРОЛЯ"
+    ],
+    [
+      "KISSS HER",
+      "ПОЦЕЛУЙ ЕЁ"
+    ],
+    [
+      "KISSS me",
+      "ПОЦЕЛУЙ МЕНЯ"
+    ],
+    [
+      "KKKWKEWKE",
+      "КККВЕКВЕКЕ"
+    ],
+    [
+      "KWEWK",
+      "КВЕК"
+    ],
+    [
+      "Keep going, you'll see his wanted poster up ahead.",
+      "Продолжай идти, впереди увидишь его плакат с розыском."
+    ],
+    [
+      "Keep it down, don’t wake the dead",
+      "Тише, не разбуди мертвецов."
+    ],
+    [
+      "Keep it on the down-low, will ya? Here's some coins; don't go blabbin' that I said Troll Forest is up ahead.",
+      "Только держи это в секрете, ладно? Вот немного монет. И не вздумай разболтать, что впереди находится Лес троллей."
+    ],
+    [
+      "Keep up the hunt, and I’ll keep up the faith!",
+      "Продолжай охоту, а я продолжу верить в тебя!"
+    ],
+    [
+      "Keep your eyes peeled on the streets, night time's the worst… With the king gone, it's thief central.",
+      "Будь начеку на улицах, ночью особенно опасно... Король исчез, и теперь город кишит ворами."
+    ],
+    [
+      "Keeping it for the right moment. You ever gift a ring to anyone?",
+      "Приберегаю его для подходящего момента. Ты когда-нибудь дарил кому-нибудь кольцо?"
+    ],
+    [
+      "Kept mutterin': \"Someone ki... Killed my br... br... brothers slain, who did it? ME CRUSH!!\"",
+      "Всё бормотал: «Кто-то уби... Убил моих бр... бр... братьев! Кто это сделал? Я РАЗДАВЛЮ ЕГО!!»"
+    ],
+    [
+      "Kick",
+      "Пнуть"
+    ],
+    [
+      "Kicked off my soap venture and now people are ghosting. What gives? Prejudice or is showering out of vogue?",
+      "Я запустил свой мыльный бизнес, а теперь люди меня игнорируют. В чём дело? Предрассудки или принимать душ уже не модно?"
+    ],
+    [
+      "Kicking the chest reveals its true Mimic nature. It scoffs at your rudeness.",
+      "Пнув сундук, ты раскрываешь его истинную природу мимика. Он презрительно фыркает в ответ на твою грубость."
+    ],
+    [
+      "Kill the king",
+      "Убить короля"
+    ],
+    [
+      "Kill you",
+      "Убить тебя"
+    ],
+    [
+      "Killer Feline",
+      "Кошачий убийца"
+    ],
+    [
+      "Kin of the Mimic",
+      "Сородич мимика"
+    ],
+    [
+      "King Frog with Wings",
+      "Король-лягушка с крыльями"
+    ],
+    [
+      "King of the Seas",
+      "Король морей"
+    ],
+    [
+      "King's Crown",
+      "Корона короля"
+    ],
+    [
+      "King's Son",
+      "Сын короля"
+    ],
+    [
+      "Kiss",
+      "Поцелуй"
+    ],
+    [
+      "Kitchen Floor",
+      "Пол на кухне"
+    ],
+    [
+      "Kitchen floor to divide the rooms in your house.",
+      "Кухонный пол для разделения комнат в твоём доме."
+    ],
+    [
+      "Kitty, former assassin leader",
+      "Котик, бывший глава ассасинов"
+    ],
+    [
+      "Knight",
+      "Рыцарь"
+    ],
+    [
+      "Knight without Dignity",
+      "Рыцарь без достоинства"
+    ],
+    [
+      "Knight's Armor",
+      "Рыцарская броня"
+    ],
+    [
+      "Knowledge is for everyone",
+      "Знания доступны каждому"
+    ],
+    [
+      "Knowledge is power.",
+      "Знание — сила."
+    ],
+    [
+      "Known as the Master Smith, it forged an Amulet that made the Gods vulnerable...",
+      "Известный как Мастер-кузнец, он выковал амулет, который сделал богов уязвимыми..."
+    ],
+    [
+      "Kobold Carpet",
+      "Ковёр с кобольдом"
+    ],
+    [
+      "Kobolds",
+      "Кобольды"
+    ],
+    [
+      "Kulindin",
+      "Кулиндин"
+    ],
+    [
+      "LARGE PACKAGE",
+      "БОЛЬШАЯ ПОСЫЛКА"
+    ],
+    [
+      "LATIRE",
+      "LATIRE"
+    ],
+    [
+      "LATIREMO",
+      "LATIREMO"
+    ],
+    [
+      "LEAVE",
+      "УЙТИ"
+    ],
+    [
+      "LEETLTLTSL GO",
+      "ПОГНАЛИ!"
+    ],
+    [
+      "LEGENDARY PICKAXE",
+      "ЛЕГЕНДАРНАЯ КИРКА"
+    ],
+    [
+      "LETS GET DRUNK HELLLYEAHHA",
+      "ДАВАЙ НАПЬЁМСЯ, ДАААА!"
+    ],
+    [
+      "LETS GO",
+      "ПОГНАЛИ"
+    ],
+    [
+      "LETS GO!!!",
+      "ПОГНАЛИ!!!"
+    ],
+    [
+      "LEVEL UP",
+      "НОВЫЙ УРОВЕНЬ"
+    ],
+    [
+      "LEVEL:",
+      "УРОВЕНЬ:"
     ]
   ]
 }
