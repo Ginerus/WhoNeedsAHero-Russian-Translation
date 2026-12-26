@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 1055,
+  "translated_entries": 1105,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -4224,6 +4224,206 @@
     [
       "Dig to the center of the Earth",
       "Копать до центра Земли"
+    ],
+    [
+      "Dig up",
+      "Раскопать"
+    ],
+    [
+      "Diglett",
+      "Диглетт"
+    ],
+    [
+      "Dimensional Portal",
+      "Межпространственный портал"
+    ],
+    [
+      "Dimere dimere",
+      "Димере димере"
+    ],
+    [
+      "Dining table after a family fight... Family, such a precious thing!",
+      "Обеденный стол после семейной ссоры... Семья — такая бесценная вещь!"
+    ],
+    [
+      "Dinning Table",
+      "Обеденный стол"
+    ],
+    [
+      "Disappointing, given our long journey. Yet, future opportunities await.",
+      "Разочаровывает после такого долгого путешествия. Но впереди нас ждут новые возможности."
+    ],
+    [
+      "Ditched school, did ya? C'mon, even I had that one in the bag, just seeing if you were on your toes.",
+      "Прогулял школу, да? Да ладно, даже я бы справился с этим заданием. Просто проверял, не потерял ли ты хватку."
+    ],
+    [
+      "Dive in headfirst",
+      "Нырнуть головой вперёд"
+    ],
+    [
+      "Dive in, leave the jitters behind",
+      "Ныряй, отбрось страхи"
+    ],
+    [
+      "Divine alert, time to bolt",
+      "Божественная тревога! Пора удирать."
+    ],
+    [
+      "Divulge your knowledge regarding the scroll, and we pledge our support.",
+      "Поделись своими знаниями о свитке, и мы обещаем тебе помочь."
+    ],
+    [
+      "Do I have to?",
+      "Это обязательно?"
+    ],
+    [
+      "Do a magic!",
+      "Сотвори магию!"
+    ],
+    [
+      "Do me a solid and purchase a few soaps, so I avoid hitting rock bottom financially.",
+      "Выручи меня и купи несколько кусков мыла, чтобы я окончательно не разорился."
+    ],
+    [
+      "Do mimics get down?",
+      "Мимики тоже умеют зажигать?"
+    ],
+    [
+      "Do not disturb me further.",
+      "Больше меня не беспокой."
+    ],
+    [
+      "Do not waste this new chance! See you.",
+      "Не упусти этот новый шанс! До встречи."
+    ],
+    [
+      "Do we have?",
+      "У нас есть?"
+    ],
+    [
+      "Do what you gotta do.",
+      "Делай что должен."
+    ],
+    [
+      "Do you accept? Will you marry me?",
+      "Ты согласен? Выйдешь за меня замуж?"
+    ],
+    [
+      "Do you agree with that?",
+      "Ты с этим согласен?"
+    ],
+    [
+      "Do you believe in life after death?",
+      "Ты веришь в жизнь после смерти?"
+    ],
+    [
+      "Do you happen to have an axe with you? I hope not!",
+      "У тебя случайно нет с собой топора? Надеюсь, что нет!"
+    ],
+    [
+      "Do you have a family?",
+      "У тебя есть семья?"
+    ],
+    [
+      "Do you have any advice for me?",
+      "Можешь дать мне совет?"
+    ],
+    [
+      "Do you know how many degrees it is out here? I won't let you catch a cold without your armor on, we're friends.",
+      "Ты знаешь, сколько здесь градусов? Не позволю тебе простудиться без брони. Мы же друзья."
+    ],
+    [
+      "Do you know my name?",
+      "Ты знаешь, как меня зовут?"
+    ],
+    [
+      "Do you know what people are talking about you out there? For a few coins I can tell you.",
+      "Знаешь, что о тебе говорят люди? За пару монет я всё расскажу."
+    ],
+    [
+      "Do you know where the legendary armor is? If you know, I can look it up for you.",
+      "Ты знаешь, где находится легендарная броня? Если скажешь, я могу её поискать."
+    ],
+    [
+      "Do you know why we assassins decided to follow this path?",
+      "Знаешь, почему мы, ассасины, выбрали этот путь?"
+    ],
+    [
+      "Do you like boys or girls? Don’t lie to me.",
+      "Тебе нравятся парни или девушки? Не лги мне."
+    ],
+    [
+      "Do you like elven girls?",
+      "Тебе нравятся девушки-эльфийки?"
+    ],
+    [
+      "Do you like it too? Elves are second only to mermaids in milk production.",
+      "Тебе тоже нравится? По количеству молока эльфийки уступают только русалкам."
+    ],
+    [
+      "Do you like my staff? I made it with the spine of my little brother.",
+      "Тебе нравится мой посох? Я сделал его из позвоночника младшего брата."
+    ],
+    [
+      "Do you love me?",
+      "Ты меня любишь?"
+    ],
+    [
+      "Do you remember me? I was the knight of the kingdom of Grimar, the king's right-hand man.",
+      "Ты меня помнишь? Я был рыцарем королевства Гримар, правой рукой короля."
+    ],
+    [
+      "Do you see anyone else around?",
+      "Ты видишь здесь ещё кого-нибудь?"
+    ],
+    [
+      "Do you smell that?",
+      "Чувствуешь этот запах?"
+    ],
+    [
+      "Do you trust me?",
+      "Ты мне доверяешь?"
+    ],
+    [
+      "Do you understand what I'm saying?",
+      "Ты понимаешь, что я говорю?"
+    ],
+    [
+      "Do you wanna play on hard mode (if you like being punished) or on very hard mode (Life Simulator)?",
+      "Хочешь играть на высокой сложности (если любишь страдать) или на очень высокой (симулятор жизни)?"
+    ],
+    [
+      "Do you want advice to save the kingdom and return home for just a few gold coins?",
+      "Хочешь узнать, как спасти королевство и вернуться домой, всего за несколько золотых монет?"
+    ],
+    [
+      "Do you want an advice? Just a few gold coins.",
+      "Хочешь совет? Всего за пару золотых монет."
+    ],
+    [
+      "Do you want to know what destiny has for you? Just look at my third eye and I'll show you.",
+      "Хочешь узнать, что уготовила тебе судьба? Просто взгляни на мой третий глаз, и я всё покажу."
+    ],
+    [
+      "Do you want to know what fate has in store for you? Just look into my third eye and I'll show you.",
+      "Хочешь узнать, что приготовила для тебя судьба? Просто загляни в мой третий глаз, и я всё покажу."
+    ],
+    [
+      "Dodge",
+      "Уклониться"
+    ],
+    [
+      "Does he have a girlfriend?",
+      "У него есть девушка?"
+    ],
+    [
+      "Does he know how to punch?",
+      "Он умеет драться кулаками?"
+    ],
+    [
+      "Does he like boys?",
+      "Ему нравятся парни?"
     ]
   ]
 }
