@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 3152,
+  "translated_entries": 3202,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -12612,6 +12612,206 @@
     [
       "<color=white>Alan Medeiros \n\nZapSplat</color>",
       "<color=white>Алан Медейрос \n\nZapSplat</color>"
+    ],
+    [
+      "Must reevaluate my plans... Seeing my head on display isn't my idea of fun.",
+      "Нужно пересмотреть свои планы... Видеть собственную голову выставленной напоказ — не моё представление о веселье."
+    ],
+    [
+      "Mwwwaah! Taaaaank yaaah, adventurer!",
+      "Муа-а! Спаси-и-ибо тебе, искатель приключений!"
+    ],
+    [
+      "My apologies for the Mountain, he sometimes blurts out nonsense.",
+      "Прошу прощения за Гору. Иногда он несёт всякую чушь."
+    ],
+    [
+      "My bad, noble buddy. If coffee's what you want, coffee's what you'll get.",
+      "Моя ошибка, благородный друг. Хочешь кофе — будет тебе кофе."
+    ],
+    [
+      "My bones thank you!",
+      "Мои кости благодарят тебя!"
+    ],
+    [
+      "My booty's got more to show",
+      "Моей попке есть что показать."
+    ],
+    [
+      "My dad said it's time for me to start a new family. So I'm here to ask you to marry me!",
+      "Папа сказал, что мне пора завести новую семью. Поэтому я пришёл попросить тебя выйти за меня замуж!"
+    ],
+    [
+      "My dad's not been around, by any chance, you noticed him?",
+      "Ты случайно не видел моего папу? Его давно нет рядом."
+    ],
+    [
+      "My eyes are bleeding! DO SOMETHING!",
+      "У МЕНЯ ГЛАЗА КРОВОТОЧАТ! СДЕЛАЙ ЧТО-НИБУДЬ!"
+    ],
+    [
+      "My gold cross was swiped! Wait, what's that in your hand?",
+      "Мой золотой крест украли! Погоди, а что это у тебя в руке?"
+    ],
+    [
+      "My gold's on the butler – always had that sneaky look.",
+      "Моё золото у дворецкого — он всегда выглядел подозрительно."
+    ],
+    [
+      "My grandma is a virgin",
+      "Моя бабушка — девственница."
+    ],
+    [
+      "My grandma's inheritance",
+      "Наследство моей бабушки"
+    ],
+    [
+      "My gut tells me we were friends.",
+      "Чутьё подсказывает мне, что мы были друзьями."
+    ],
+    [
+      "My hammer is your hammer!",
+      "Мой молот — твой молот!"
+    ],
+    [
+      "My hands",
+      "Мои руки"
+    ],
+    [
+      "My heart feels so light, wonder why?",
+      "На душе так легко. Интересно, почему?"
+    ],
+    [
+      "My heeeeeeeeeero!",
+      "Мой герооооой!"
+    ],
+    [
+      "My hero! Your timing is impeccable, coming right when I was pondering what the fuck to do.",
+      "Мой герой! Ты появился как раз вовремя — я как раз думал, какого чёрта мне делать."
+    ],
+    [
+      "My ice cream just took a dive behind us, mind scooping it up for me?",
+      "Моё мороженое только что упало позади нас. Не подберёшь его для меня?"
+    ],
+    [
+      "My instincts were right about disposing of you at first sight.",
+      "Моя интуиция не подвела: надо было избавиться от тебя при первой же встрече."
+    ],
+    [
+      "My little prince has this idea of challenging gods and dashed from the castle. Ring any bells?",
+      "Мой маленький принц решил бросить вызов богам и сбежал из замка. Тебе это о чём-нибудь говорит?"
+    ],
+    [
+      "My lucky day, huh? A fearless hottie like you standing up to my divine vibe.",
+      "Вот это удача, да? Такая бесстрашная красотка, как ты, бросает вызов моей божественной ауре."
+    ],
+    [
+      "My mother is exactly 10,000 years old, if you help me find her, she might be able to assist you.",
+      "Моей матери ровно 10 000 лет. Если поможешь мне её найти, возможно, она сможет помочь и тебе."
+    ],
+    [
+      "My name on Discord is \"hnrqfaitta\". See you!",
+      "Моё имя в Discord — «hnrqfaitta». До встречи!"
+    ],
+    [
+      "My partner's pregnant too",
+      "Моя партнёрша тоже беременна."
+    ],
+    [
+      "My place in hell is already reserved",
+      "Моё место в аду уже забронировано."
+    ],
+    [
+      "My sales are doing very well. All thanks to you. Here, accept this gift as a thank you.",
+      "Мои дела идут превосходно. И всё благодаря тебе. Вот, прими этот подарок в знак благодарности."
+    ],
+    [
+      "My savior, what brings you here?",
+      "Мой спаситель, что привело тебя сюда?"
+    ],
+    [
+      "My shield broke while I was facing an Asian zombie, would you lend me some coins to fix it?",
+      "Мой щит сломался во время битвы с азиатским зомби. Не одолжишь мне немного монет на ремонт?"
+    ],
+    [
+      "My son will be a hokage",
+      "Мой сын станет Хокаге."
+    ],
+    [
+      "My spot in Hell must already be reserved.",
+      "Моё место в аду, должно быть, уже забронировано."
+    ],
+    [
+      "My visions never fail.",
+      "Мои видения никогда не подводят."
+    ],
+    [
+      "My wife got lost yesterday, she arrived late at night",
+      "Моя жена вчера заблудилась и вернулась только поздно ночью."
+    ],
+    [
+      "My wife is bugging me to get my teeth fixed... I'm so tired of it.",
+      "Жена постоянно пилит меня, чтобы я починил зубы... Как же я от этого устал."
+    ],
+    [
+      "My wife left me, I drank too much.",
+      "Жена бросила меня, потому что я слишком много пил."
+    ],
+    [
+      "My wife thinks our two kids are disguised as a helpless old lady to steal and poison innocent people. Can you believe that?",
+      "Жена считает, что наши двое детей переодеваются в беспомощную старушку, чтобы воровать и травить невинных людей. Можешь в это поверить?"
+    ],
+    [
+      "My wife? Now she truly terrifies me",
+      "Моя жена? Вот теперь мне действительно страшно."
+    ],
+    [
+      "Myyyyy Heero!!!! <3<3<3<3",
+      "Мой герооооой!!!! <3<3<3<3"
+    ],
+    [
+      "NEW GAME",
+      "НОВАЯ ИГРА"
+    ],
+    [
+      "NEW GAME MODE UNLOCKED",
+      "ОТКРЫТ НОВЫЙ ИГРОВОЙ РЕЖИМ"
+    ],
+    [
+      "NEW SWORD",
+      "НОВЫЙ МЕЧ"
+    ],
+    [
+      "NEW WEAPON!",
+      "НОВОЕ ОРУЖИЕ!"
+    ],
+    [
+      "NEZUKO, I LOVE YOU",
+      "НЕЗУКО, Я ЛЮБЛЮ ТЕБЯ"
+    ],
+    [
+      "NIIIIIIIIIICE",
+      "ОТЛИЧНООООО"
+    ],
+    [
+      "NO DO NOT",
+      "НЕТ, НЕ НАДО"
+    ],
+    [
+      "NO FEAR JUST GO",
+      "НЕ БОЙСЯ, ПРОСТО ИДИ"
+    ],
+    [
+      "NO MORE ALCOHOOL",
+      "БОЛЬШЕ НИКАКОГО АЛКОГОЛЯ"
+    ],
+    [
+      "NO,",
+      "НЕТ,"
+    ],
+    [
+      "FUCK YOU",
+      "ПОШЁЛ ТЫ"
     ]
   ]
 }
