@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 1855,
+  "translated_entries": 1905,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -7424,6 +7424,206 @@
     [
       "Hold on, we'll have our revenge soon enough! First we need to check the dragon's radar and find out its location.",
       "Погоди, мы ещё отомстим! Сначала нужно проверить радар дракона и выяснить, где он находится."
+    ],
+    [
+      "Hold up, before we dive into this Gods' Saga business, I gotta ask you something.",
+      "Погоди, прежде чем мы ввяжемся во всю эту историю с богами, мне нужно кое-что у тебя спросить."
+    ],
+    [
+      "Hold up, lemme just give the others a heads up real quick.",
+      "Погоди, дай я быстренько предупрежу остальных."
+    ],
+    [
+      "Hold up, no need to get defensive. I'm here with an offer: be my right-hand.",
+      "Постой, не нужно так защищаться. Я пришёл с предложением: стань моей правой рукой."
+    ],
+    [
+      "Hold up, you have to dampen an ancient scroll before its texts become visible.",
+      "Постой, древний свиток нужно смочить, чтобы проявился текст."
+    ],
+    [
+      "Homunculus",
+      "Гомункул"
+    ],
+    [
+      "Hoodless Executioner",
+      "Палач без капюшона"
+    ],
+    [
+      "Hop on my hand, I’ll toss you like you're one of the Eldians.",
+      "Запрыгивай мне на ладонь, и я подброшу тебя, как одного из элдийцев."
+    ],
+    [
+      "Hope we'll be neighbors.",
+      "Надеюсь, мы станем соседями."
+    ],
+    [
+      "Horse",
+      "Лошадь"
+    ],
+    [
+      "Hot Spring",
+      "Горячий источник"
+    ],
+    [
+      "Hourglass",
+      "Песочные часы"
+    ],
+    [
+      "How 'bout I toss you out a window to test that theory, eh?",
+      "Может, выбросить тебя из окна и проверить твою теорию, а?"
+    ],
+    [
+      "How about I craft a fresh weapon for you?",
+      "Как насчёт того, чтобы я выковал для тебя новое оружие?"
+    ],
+    [
+      "How about I reveal a quicker route? It'd be a real time-saver.",
+      "Может, я покажу тебе более короткий путь? Это сэкономит немало времени."
+    ],
+    [
+      "How about a sip of hero-doom? Wait, what? Clearly you misheard. I said herbal bloom tea! Are you fucking deaf?",
+      "Не хочешь глоточек «геройской погибели»? Что? Ты явно ослышался. Я сказал — травяной чай! Ты что, глухой, чёрт возьми?"
+    ],
+    [
+      "How about a sword fight?",
+      "Как насчёт поединка на мечах?"
+    ],
+    [
+      "How about it... considering letting me out?",
+      "Ну как... может, подумаешь о том, чтобы выпустить меня?"
+    ],
+    [
+      "How about it? Give it a thought.",
+      "Ну что скажешь? Подумай."
+    ],
+    [
+      "How about riding me? For a few gold coins I can take you for a walk in the snowy mountains! ",
+      "Как насчёт прокатиться на мне? За несколько золотых монет я отвезу тебя на прогулку по заснеженным горам! "
+    ],
+    [
+      "How about some soap magic for that glow-up? Skin like a baby's bottom guaranteed!",
+      "Как насчёт мыльной магии для преображения? Гарантирую кожу нежнее детской попки!"
+    ],
+    [
+      "How about we make a shadow contract?",
+      "Может, заключим теневой договор?"
+    ],
+    [
+      "How about we show the New King the exit and then walk down the aisle? Tempting proposition, isn't it?",
+      "Может, укажем Новому королю на выход, а потом пройдёмся к алтарю? Соблазнительное предложение, не так ли?"
+    ],
+    [
+      "How about you run for the position of Queen of the Underworld?",
+      "Как насчёт того, чтобы побороться за титул Королевы подземного мира?"
+    ],
+    [
+      "How about you take the reins and become the next Underworld King? What do you say?",
+      "Может, возьмёшь бразды правления и станешь следующим Королём подземного мира? Что скажешь?"
+    ],
+    [
+      "How come? Everyone is feeling this reek coming from you.",
+      "С чего бы? Все чувствуют, как от тебя несёт."
+    ],
+    [
+      "How could you? I was not the one behind the attacks.",
+      "Как ты мог? Это не я стоял за нападениями."
+    ],
+    [
+      "How dare you betray me! You heartless bitch!",
+      "Как ты посмела предать меня! Бессердечная стерва!"
+    ],
+    [
+      "How dare you defy my master, the Hero of the Wizards? If you wanna go ahead, you'll have to defeat me first!",
+      "Как ты смеешь бросать вызов моему господину, Герою волшебников? Если хочешь пройти дальше, сперва победи меня!"
+    ],
+    [
+      "How dare you speak to Queen Grimar without permission??? (Maybe I should enslave you…)",
+      "Как ты смеешь обращаться к королеве Гримара без разрешения??? (Может, стоит сделать тебя рабом...)"
+    ],
+    [
+      "How dare you?",
+      "Как ты смеешь?"
+    ],
+    [
+      "How did the guard let you walk into the city like that? I'm going to talk to my friend Godwin, maybe he has some spare armor for you.",
+      "Как стражник вообще позволил тебе войти в город в таком виде? Поговорю со своим другом Годвином — может, у него найдётся для тебя запасная броня."
+    ],
+    [
+      "How did you climb up here? I’m busy right now, an entity of pure evil seeks to descend upon the earth, and I must stop it.",
+      "Как ты сюда забрался? Я сейчас занят: на землю пытается спуститься воплощение чистого зла, и я должен его остановить."
+    ],
+    [
+      "How did you get here? I was coming to fetch you.",
+      "Как ты сюда попал? Я как раз шёл за тобой."
+    ],
+    [
+      "How do I get in?",
+      "Как мне туда попасть?"
+    ],
+    [
+      "How do I know you're not hiding a twin brother somewhere?",
+      "Откуда мне знать, что ты где-нибудь не прячешь брата-близнеца?"
+    ],
+    [
+      "How do I reincarnate as a dwarf troll next time?",
+      "Как мне в следующей жизни переродиться гномом-троллем?"
+    ],
+    [
+      "How do you even sleep at night?",
+      "Как ты вообще спишь по ночам?"
+    ],
+    [
+      "How much are you willing to pay for the forbidden fruit?",
+      "Сколько ты готов заплатить за запретный плод?"
+    ],
+    [
+      "How much?",
+      "Сколько?"
+    ],
+    [
+      "How old is she again?",
+      "Сколько ей лет, напомни?"
+    ],
+    [
+      "How self-centered.",
+      "Какой эгоист."
+    ],
+    [
+      "How unusual to see a soul here, especially with the Titan's aim being off for so long.",
+      "Как необычно встретить здесь душу, особенно учитывая, что Титан уже так давно не может попасть в цель."
+    ],
+    [
+      "How will you feel when we touch our tongues? Maybe you fall in love.",
+      "Что ты почувствуешь, когда наши языки соприкоснутся? Может, влюбишься."
+    ],
+    [
+      "How will you feel when we touch our tongues? Maybe you'd fall in love.",
+      "Что ты почувствуешь, когда наши языки соприкоснутся? Вдруг ты влюбишься."
+    ],
+    [
+      "How's everything?",
+      "Как дела?"
+    ],
+    [
+      "How?",
+      "Как?"
+    ],
+    [
+      "How? No one has ever beaten him before! You must have cheated. Here, this is your payment for the victory! ",
+      "Как?! Никто никогда не побеждал его! Ты, должно быть, жульничал. Вот твоя награда за победу! "
+    ],
+    [
+      "How? WHO TOLD YOU ABOUT THAT?",
+      "Как?! КТО ТЕБЕ ОБ ЭТОМ РАССКАЗАЛ?"
+    ],
+    [
+      "However, I omitted a detail: weapons are off the table. It's all about the brawl.",
+      "Однако я упустил одну деталь: оружие запрещено. Только рукопашная."
+    ],
+    [
+      "However, I’m an exxxxxception. Come closssser and I'll sssshow you why.",
+      "Но я — ииисключение. Подойди поблиииже, и я тебе покажу почему."
     ]
   ]
 }
