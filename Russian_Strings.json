@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 6098,
+  "translated_entries": 6122,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -24396,6 +24396,102 @@
     [
       "your lover?",
       "Твой возлюбленный?"
+    ],
+    [
+      "zip it",
+      "Заткнись"
+    ],
+    [
+      "zoro>all",
+      "Зоро > все"
+    ],
+    [
+      "zoro?",
+      "Зоро?"
+    ],
+    [
+      "‘12939i090kd",
+      "‘12939i090kd"
+    ],
+    [
+      "“\"Dear Executioner <3. I know you wear this hood because you’re ugly as hell, but I love you with all my heart! My hammer will always be yours. With love, John the Blacksmith”",
+      "“\"Дорогой палач <3. Я знаю, что ты носишь этот капюшон, потому что ты чертовски уродлив, но я люблю тебя всем сердцем! Мой молот всегда будет твоим. С любовью, Джон Кузнец\""
+    ],
+    [
+      "“A dead adventurer, it seems that he was ambushed while setting up a camp”",
+      "“Мёртвый искатель приключений. Похоже, на него напали, пока он разбивал лагерь.”"
+    ],
+    [
+      "“A powerful energy is emanating from deep inside that diant pile of shit, as if it wants to devour you…”",
+      "“Из глубины этой гигантской кучи дерьма исходит мощная энергия, словно она хочет тебя поглотить...”"
+    ],
+    [
+      "“A straw hat? Maybe some pirate dropped it here?”",
+      "“Соломенная шляпа? Может, какой-нибудь пират обронил её здесь?”"
+    ],
+    [
+      "“BEEEEH”.",
+      "“БЕЕЕЕ”. "
+    ],
+    [
+      "“It looks like they were struck by Lightning. Perhaps the universal 'Cause and Effect' law really exists.”",
+      "“Похоже, в них ударила молния. Возможно, универсальный закон причины и следствия действительно существует.”"
+    ],
+    [
+      "“Once upon a time there was a human and a horse. One day they went out to dinner, had sex and a centaur baby was born.” Now it all makes sense, thanks!",
+      "“Жили-были человек и лошадь. Однажды они отправились на ужин, занялись сексом, и у них родился ребёнок-кентавр.” Теперь всё понятно, спасибо!"
+    ],
+    [
+      "“Roses are red and violets are blue, you just died and lost your teeth too” OOOH! it looks like I accidentally recited a forbidden spell…",
+      "“Розы красные, фиалки синие, ты только что умер и зубы потерял тоже”. О-О-О! Похоже, я случайно произнёс запретное заклинание..."
+    ],
+    [
+      "“Stones don't hold grudges or anger. They are grateful to have met you.\"",
+      "“Камни не затаивают обид и не испытывают злости. Они благодарны, что встретили тебя.\""
+    ],
+    [
+      "“The Stone family gathered, but they were murdered in broad daylight”",
+      "“Семейство Камней собралось вместе, но их убили средь бела дня.”"
+    ],
+    [
+      "“They can't hear you, but they can feel the warmth of your heart. They are grateful to have met you.\"",
+      "“Они не слышат тебя, но чувствуют тепло твоего сердца. Они благодарны, что встретили тебя.\""
+    ],
+    [
+      "”Lorem ipsum dolor sit amet, consectetur adipiscing elit”",
+      "”Lorem ipsum dolor sit amet, consectetur adipiscing elit”"
+    ],
+    [
+      "”WHAT'S HAPPENING? WHY AM I MELTING?” You ate the blue mushroom and now you are hallucinating.",
+      "”ЧТО ПРОИСХОДИТ? ПОЧЕМУ Я ТАЮ?” Ты съел синий гриб, и теперь у тебя галлюцинации."
+    ],
+    [
+      "…",
+      "…"
+    ],
+    [
+      "…!",
+      "…!"
+    ],
+    [
+      "……. almost there…….",
+      "……. почти готово……. "
+    ],
+    [
+      "…………...beep beep……….......Your fighting power is………….……....beep beep………..….….7!",
+      "…………...бип-бип……….......Твоя боевая мощь составляет………….……....бип-бип………..….….7!"
+    ],
+    [
+      "……………. shut up, I need to concentrate! ………",
+      "……………. заткнись, мне нужно сосредоточиться! ………"
+    ],
+    [
+      "……………...Done! I talked to my dad and he allowed. See you.",
+      "……………...Готово! Я поговорил с папой, и он разрешил. До встречи."
+    ],
+    [
+      "……………...and it's done! I talked to my dad and he allowed. See you.",
+      "……………...Ну вот и всё! Я поговорил с папой, и он разрешил. До встречи."
     ]
   ]
 }
