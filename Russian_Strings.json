@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 6048,
+  "translated_entries": 6098,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -24196,6 +24196,206 @@
     [
       "wp",
       "Хорошая игра"
+    ],
+    [
+      "wtf",
+      "Какого чёрта"
+    ],
+    [
+      "wtf hahaha",
+      "Какого чёрта, ахаха"
+    ],
+    [
+      "wtf?",
+      "Что за чёрт?"
+    ],
+    [
+      "wtf??",
+      "Какого чёрта??"
+    ],
+    [
+      "wtf???",
+      "Какого чёрта???"
+    ],
+    [
+      "wtfu",
+      "Какого чёрта"
+    ],
+    [
+      "xd",
+      "XD"
+    ],
+    [
+      "xd xd xd xd",
+      "XD XD XD XD"
+    ],
+    [
+      "yea i hate the king",
+      "Да, я ненавижу короля."
+    ],
+    [
+      "yea just run",
+      "Да, просто беги."
+    ],
+    [
+      "yeah",
+      "Да"
+    ],
+    [
+      "yeah hire him he can help u",
+      "Да, найми его, он может тебе помочь."
+    ],
+    [
+      "yeah im poor and its king fault",
+      "Да, я беден, и это вина короля."
+    ],
+    [
+      "yeah probably my favourite theme",
+      "Да, пожалуй, моя любимая тема."
+    ],
+    [
+      "yeah, but he's a simp",
+      "Да, но он подкаблучник."
+    ],
+    [
+      "yeah, she can give you anything",
+      "Да, она может дать тебе всё, что угодно."
+    ],
+    [
+      "yeah, totally",
+      "Да, конечно."
+    ],
+    [
+      "yeeeah",
+      "Да-а-а"
+    ],
+    [
+      "yes dont buy",
+      "Да, не покупай."
+    ],
+    [
+      "yo",
+      "Йо"
+    ],
+    [
+      "you are our hero",
+      "Ты наш герой"
+    ],
+    [
+      "you can do it",
+      "Ты справишься"
+    ],
+    [
+      "you can win, I believe you",
+      "Ты можешь победить, я в тебя верю."
+    ],
+    [
+      "you can win, you're our hero",
+      "Ты можешь победить, ты наш герой."
+    ],
+    [
+      "you cant win this tournament",
+      "Ты не можешь выиграть этот турнир."
+    ],
+    [
+      "you can’t win",
+      "Ты не победишь."
+    ],
+    [
+      "you couldn't even kill an ant",
+      "Ты даже муравья убить не смог."
+    ],
+    [
+      "you drunk?",
+      "Ты пьян?"
+    ],
+    [
+      "you got this!",
+      "Ты справишься!"
+    ],
+    [
+      "you just can't trust goats",
+      "Козлам просто нельзя доверять."
+    ],
+    [
+      "you know the answer if u ask",
+      "Ты знаешь ответ, если спросишь."
+    ],
+    [
+      "you need a better sword",
+      "Тебе нужен меч получше."
+    ],
+    [
+      "you need a sacred sword",
+      "Тебе нужен священный меч."
+    ],
+    [
+      "you need to win",
+      "Ты должен победить."
+    ],
+    [
+      "you should be friends",
+      "Вам стоит подружиться."
+    ],
+    [
+      "you should be the king",
+      "Ты должен стать королём."
+    ],
+    [
+      "you should give up",
+      "Тебе стоит сдаться."
+    ],
+    [
+      "you should help im",
+      "Тебе стоит ему помочь."
+    ],
+    [
+      "you should kneel",
+      "Тебе следует встать на колени."
+    ],
+    [
+      "you should run",
+      "Тебе следует бежать."
+    ],
+    [
+      "you should trust him",
+      "Тебе стоит ему доверять."
+    ],
+    [
+      "you will shine!",
+      "Ты будешь сиять!"
+    ],
+    [
+      "you'll need a lot sperm pot",
+      "Тебе понадобится много зелья со спермой."
+    ],
+    [
+      "you're all weirdos",
+      "Вы все чудаки."
+    ],
+    [
+      "you're going straight to limbo",
+      "Ты отправишься прямиком в лимб."
+    ],
+    [
+      "you're gonna get toasted",
+      "Тебе конец."
+    ],
+    [
+      "you're the out of place one",
+      "Это ты здесь чужой."
+    ],
+    [
+      "your bag is not full?",
+      "Твоя сумка ещё не полная?"
+    ],
+    [
+      "your brother in law",
+      "Твой шурин"
+    ],
+    [
+      "your lover?",
+      "Твой возлюбленный?"
     ]
   ]
 }
