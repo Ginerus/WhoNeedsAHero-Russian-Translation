@@ -587,7 +587,7 @@ MonoBehaviour:
     - Term: CANT CONTINUE GAME
       TermType: 0
       Languages:
-      - "Unable to load your saved data in the Cloud. Check your internet and restart the game again.\n\nIf you wish to continue, you may lose your saved data in the cloud. Do you want to continue anyway?"
+      - "Не удалось загрузить сохранённые данные из облака. Проверь подключение к интернету и перезапусти игру.\n\nЕсли продолжить, сохранённые данные в облаке могут быть потеряны. Всё равно хочешь продолжить?"
       - "Nao foi possivel carregar seus dados salvos na Nuvem. Verique sua internet e reinicie o jogo novamente.\n\nCaso queira continuar, voce pode perder seus dados salvos na nuvem. Deseja continuar mesmo assim?"
       - "No fue posible cargar tus datos guardados en la Nube. Verifica tu internet y reinicia el juego de nuevo.\n\nEn caso de que quieras continuar, puedes perder tus datos guardados en la nube. ¿Deseas continuar de todos modos?"
       - "आपके क्लाउड में सहेजे गए डेटा को लोड करने में असमर्थ। कृपया अपना इंटरनेट जांचें और गेम को फिर से शुरू करें।\r\n\nयदि आप जारी रखना चाहते हैं, तो आपके क्लाउड में सहेजे गए डेटा खो सकते हैं। क्या आप फिर भी जारी रखना चाहते हैं?"
@@ -2657,7 +2657,7 @@ MonoBehaviour:
     - Term: NO
       TermType: 0
       Languages:
-      - No
+      - "Нет"
       - Não
       - No
       - नहीं।
@@ -3629,7 +3629,7 @@ MonoBehaviour:
     - Term: TRY_AGAIN
       TermType: 0
       Languages:
-      - "TRY\nAGAIN"
+      - "ПОПРОБОВАТЬ\nСНОВА"
       - "TENTAR\nDE NOVO"
       - "INTENTAR\nDE NUEVO"
       - "पुनः प्रयास\nकरें"
@@ -3980,7 +3980,7 @@ MonoBehaviour:
     - Term: YES
       TermType: 0
       Languages:
-      - Yes
+      - "Да"
       - Sim
       - Si
       - हाँ
@@ -10118,7 +10118,7 @@ MonoBehaviour:
     - Term: Chat/G-CABRA-9
       TermType: 0
       Languages:
-      - yes
+      - "да"
       - '??????'
       - por supuesto
       - '??????'
@@ -12971,7 +12971,7 @@ MonoBehaviour:
     - Term: Chat/G-VACA-14
       TermType: 0
       Languages:
-      - no
+      - "нет"
       - quem quer prova do meu mumu?
       - ¿quién quiere prueba de mi mumu?
       - मेरे मुमू की प्रमाणित होने के क्या जबरदस्ती चाहते हैं?
@@ -27983,7 +27983,7 @@ MonoBehaviour:
     - Term: Common/CHRISTMAS4
       TermType: 0
       Languages:
-      - "EXCLUSIVE\nHAT!"
+      - "ЭКСКЛЮЗИВНАЯ\nШЛЯПА!"
       - "CHAPÉU\nEXCLUSIVO!"
       - "SOMBRERO\nEXCLUSIVO!"
       - "विशेष\r\nटोपी!"
@@ -29315,7 +29315,7 @@ MonoBehaviour:
     - Term: Common/MISSION_BOARD_DEV
       TermType: 0
       Languages:
-      - "IN DEVELOPMENT...\n\nAVAILABLE SOON."
+      - "В РАЗРАБОТКЕ...\n\nСКОРО БУДЕТ ДОСТУПНО."
       - "EM DESENVOLVIMENTO...\n\nDISPONÍVEL EM BREVE."
       - "EN DESARROLLO...\n\n\nDISPONIBLE PRONTO."
       - "विकास में...\r\n\r\nजल्द उपलब्ध होगा।"
@@ -29432,7 +29432,7 @@ MonoBehaviour:
     - Term: Common/NO-FUCK-YOU
       TermType: 0
       Languages:
-      - "NO,\nFUCK YOU"
+      - "НЕТ,\nПОШЁЛ ТЫ"
       - "NÃO,\nFODA-SE"
       - "NO,\nTE JODES"
       - नहीं, चुतिया।
@@ -29648,7 +29648,7 @@ MonoBehaviour:
     - Term: Common/PRESENTS_FALL_WARNING
       TermType: 0
       Languages:
-      - "<color=#FDBB1E>Gifts</color> fall from the sky starting from <color=#FDBB1E>level 17</color>.\nTo <color=#FDBB1E>change weapons</color>, unlock your house and use the <color=#FDBB1E>furniture</color>: Change Sword."
+      - "<color=#FDBB1E>Подарки</color> падают с неба начиная с <color=#FDBB1E>17-го уровня</color>.\nЧтобы <color=#FDBB1E>сменить оружие</color>, открой свой дом и воспользуйся <color=#FDBB1E>мебелью</color>: «Сменить меч»."
       - "<color=#FDBB1E>PRESENTES</color> CAEM DO CÉU A PARTIR DO <color=#FDBB1E>NÍVEL 17</color>.\nPARA <color=#FDBB1E>TROCAR DE ARMA</color>, LIBERE A SUA CASA E USE O <color=#FDBB1E>MÓVEL</color>: MUDAR ESPADA."
       - "<color=#FDBB1E>Regalos</color> caen del cielo a partir del <color=#FDBB1E>nivel 17</color>.\nPara <color=#FDBB1E>cambiar de arma</color>, libera tu casa y usa el <color=#FDBB1E>mueble</color>: Cambiar Espada."
       - "<color=#FDBB1E>उपहार</color> आकाश से गिरते हैं <color=#FDBB1E>स्तर 17</color> से शुरू होकर।\n<color=#FDBB1E>हथियार बदलने</color> के लिए, अपने घर को मुक्त करें और <color=#FDBB1E>फर्नीचर</color> का उपयोग करें: तलवार बदलें।"
@@ -30206,7 +30206,7 @@ MonoBehaviour:
     - Term: Common/WAIT-DRAGON-WAKE
       TermType: 0
       Languages:
-      - "Loading your data.\nWait in silence so you dont awaken the dragon..."
+      - "Загружаем твои данные.\nСиди тихо, чтобы не разбудить дракона..."
       - "Carregando seus dados.\nAguarde em silêncio para não acordar o dragão..."
       - "Cargando tus datos.\nEspera en silencio para no despertar al dragón..."
       - "अपना डेटा लोड हो रहा है।\nड्रैगन को जगाने के लिए मौन में प्रतीक्षा करें ..."
@@ -30278,7 +30278,7 @@ MonoBehaviour:
     - Term: Common/WISH3_DESC
       TermType: 0
       Languages:
-      - "50.000 Gold +\n4x Furniture Pile of Gold"
+      - "50 000 золота +\n4 предмета мебели «Золотая куча»"
       - "50.000 de Ouro +\n4x Móvel Pilha de Ouro"
       - "50.000 de Oro +\n4x Mueble Pila de Oro"
       - "50.000 सोना +\n4x सोने का ढेर वाला फर्नीचर"
@@ -30359,7 +30359,7 @@ MonoBehaviour:
     - Term: Common/accept_quest
       TermType: 0
       Languages:
-      - "ACCEPT\nQUEST"
+      - "ПРИНЯТЬ\nЗАДАНИЕ"
       - "ACEITAR\nMISSÃO"
       - "ACEPTAR\r\nMISIÓN"
       - "मिशन\r\nस्वीकारें"
@@ -30485,7 +30485,7 @@ MonoBehaviour:
     - Term: Common/mission_dif
       TermType: 0
       Languages:
-      - "QUEST\nDIFFICULTY:"
+      - "СЛОЖНОСТЬ\nЗАДАНИЯ:"
       - "DIFICULDADE\nDA MISSÃO:"
       - "DIFICULTAD\r\nDE LA MISIÓN:"
       - "मिशन\r\nकठिनाई:"
@@ -63902,7 +63902,7 @@ MonoBehaviour:
     - Term: Credits/CREDIT-TITLE2
       TermType: 0
       Languages:
-      - "Programmers\n<color=white>Ramon Carvalho\nPidro Soft</color>"
+      - "Программисты\n<color=white>Ramon Carvalho\nPidro Soft</color>"
       - "Programadores\n<color=white>Ramon Carvalho\nPidro Soft</color>"
       - "Programadores\n<color=white>Ramon Carvalho\nPidro Soft</color>"
       - "कार्यक्रमकर्ता\nरामोन कार्वाल्हो\nपिड्रो सॉफ्ट"
@@ -63911,7 +63911,7 @@ MonoBehaviour:
     - Term: Credits/CREDIT-TITLE3
       TermType: 0
       Languages:
-      - "Artist and Game Designer\n<color=white>Henrique Faitta</color>"
+      - "Художник и гейм-дизайнер\n<color=white>Henrique Faitta</color>"
       - "Artista e Game Designer\n<color=white>Henrique Faitta</color>"
       - "Artista y Diseño de Juego\n<color=white>Henrique Faitta</color>"
       - "कलाकार और गेम डिज़ाइनर\n<color=white>हेनरिक फैटा</color>"
@@ -63920,7 +63920,7 @@ MonoBehaviour:
     - Term: Credits/CREDIT-TITLE4
       TermType: 0
       Languages:
-      - "Music and Sound Effects\n<color=white>Alan Medeiros \r\nZapSplat</color>"
+      - "Музыка и звуковые эффекты\n<color=white>Alan Medeiros \r\nZapSplat</color>"
       - "Música e Efeitos Sonoros\n<color=white>Alan Medeiros \nZapSplat</color>"
       - "Música y Efectos de Sonido\n<color=white>Alan Medeiros \r\nZapSplat</color>"
       - "संगीत और ध्वनि प्रभाव\nएलन मेडेरोस\nज़ैपस्प्लैट"
@@ -63929,7 +63929,7 @@ MonoBehaviour:
     - Term: Credits/CREDIT-TITLE5
       TermType: 0
       Languages:
-      - "Special Thanks to the Heroes\n<color=white>Niqula, Saitama, King Dragon, \nMonei, LordThoran, Aras\nWolfSolitario, Matooso, \nNi, Arthursan, Bruno Trezzi\nVicente Giacomini, Starklee\nColie, Yuri Vinicius (Dino.39X)\nRanvus, Sakuta, zeroBell\nZinc.orporate, Dragmar, Flamey\nZakepmeh,Wolfsolitario,omateco\nlekefoda, Des, NPC, luqwe\nAbraham-TJ, Draco, Dajani\nArleking, Junu, ManuKVI, Atumdelata321\nreteautergam, souz, LuiH02, HonkDog\nFelos, Babuzinn, Kissol, Moneiu,\nDennisBR, Okami The Creator,\nGabrielpess, ANTONIOCRAZY600\nhelin, Pc, DARK442ST, manoel\nSushi, Dio Brandowski, Davi\nJuuJ, Zephyr, Scahlen, Sir Keithhhh\nRafaelPT, Bobercules, akires1573\nAkcrai, guaxilin, Dio-Chad, pipe690\nShádou_o_urisso, GkZz, Hestia\nCyrius Bernardo, tio rex, Negan\nFIDDLEMYSTICK, Snowy, Mathzzz\nChecko, Aisaka, Kaiky_99, Deep\nreinowberry, HECTORG505, kuzu\nEl Perrito Super Gordito, alem0849\ngod_hakai, shadow_kvz, coolgamer14344\ncaiots, ultascooby__doo123, Tatsukisa\ngustwastaken, sam, Breno, PandaCRAZY\nMaxi, Voidziin, irineu, m_i_k_e_y3, milo103\nthomazshelby22, kavetum, King Dragon\nracoonboy149, STARKLEE, Luan\nRonaldo Convertido, JPBR0912, Tarima\nAaronRdz36, GUILHERME 2077\npendejosaurio, BELL, Mclovin Edu\nviniackermankkj, NobodySpecial, Hiro\nNatan, batatabatata_, batata, koromin123\nluffyzin, nubis_br, gañil, erick_2.0\nabajurcadeirante, Liatris(Praise the Moon)\nDroid, maga du bem, Metazoanglob3\nDR. ButSex, J4ckiwi, toni_boladao,\nI_have_a_mental_disorder, dnkk7\nkingzinho, Jason5466, DuckyBoi\nGabrielcomun, joseotaku123, Ary,\nCapitão Ghost, Andrew(Andy), fznXM\nbrunin7936, i_am_noob572814, zack\nlucky18, floridaman, Pedro(pito),xdbro__\nnightmare, vargo1224, Asadore, Ghost\ndudu_gg, Popcat, shimura146, UrhanGOD1724\nmiranha cuiabano, my name is dinosaru\ngabgamer33, oRaposa, kingCRB_\nTenebrosus(ÉoPop), plingo9622\nDiego Costa7777, Touka, Marcelino\nséculo perdido, hakedbyangel\nkayck5485, SR CORT, primedark\nICEDEMONFOXY, colie_bd, gustavoxx0\nSleepygoo, Andre, Scottkkj, pedrinhoADM\nJake, Pirinlampo, alguien, KKdvzyn, LUC\nGOD OF INFINITY, john_killer, idot\nkingzera_bjj, eugene lionheart (S-176)\nphobia the squirrelite emperor, Arthur Morgan\nReader, cenci_ferdan, Leonardo, Equallake\nX9Torrado, origami6990, rafael_ar_, Muta Mutic29\nGuiyzer, xtudo, Akira, King, Solidryan, Yatu\nGregory, Zeus, over_power, Bugado\nJeff223.3479, Yan_josefino, El_cojeabuelas3000\nCwolf714, memeenjoyer_01373, Rafael\ndjfjfjkdkdkfjdk, Fear, Alex, Autokiller11, Emebalt\nKaider, Ramiro, Lucas6969, Hillesheim9167\nNatsuninho_, DoumaKing, DUCORTE, freit4s\nEspadachim negro2.0, Nxx, Pedro Henrique\nVini01903, Exray sing, Miguel Vitor Rodrigo\nPaulo Cesar Pedroza, Hikari, Zanelapiz</color>"
+      - "Особая благодарность героям\n<color=white>Niqula, Saitama, King Dragon, \nMonei, LordThoran, Aras\nWolfSolitario, Matooso, \nNi, Arthursan, Bruno Trezzi\nVicente Giacomini, Starklee\nColie, Yuri Vinicius (Dino.39X)\nRanvus, Sakuta, zeroBell\nZinc.</color>"
       - "Agradecimentos aos Heróis\n<color=white>Niqula, Saitama, King Dragon, \nMonei, LordThoran, Aras\nWolfSolitario, Matooso, \nNi, Arthursan, Bruno Trezzi\nVicente Giacomini, Starklee\nColie, Yuri Vinicius (Dino.39X)\nRanvus, Sakuta, zeroBell\nZinc.orporate, Dragmar, Flamey\nZakepmeh,Wolfsolitario,omateco\nlekefoda, Des, NPC, luqwe\nAbraham-TJ, Draco, Dajani\nArleking, Junu, ManuKVI, Atumdelata321\nreteautergam, souz, LuiH02, \nHonkDog, Felos, Babuzinn, Kissol, \nMoneiu, DennisBR, Okami The Creator,\nGabrielpess, ANTONIOCRAZY600\nhelin, Pc, DARK442ST, manoel\nSushi, Dio Brandowski, Davi\nJuuJ, Zephyr, Scahlen, Sir Keithhhh\nRafaelPT, Bobercules, akires1573\nAkcrai, guaxilin, Dio-Chad, pipe690\nShádou_o_urisso, GkZz, Hestia\nCyrius Bernardo, tio rex, Negan\nFIDDLEMYSTICK, Snowy, Mathzzz\nChecko, Aisaka, Kaiky_99, Deep\nreinowberry, HECTORG505, kuzu\nEl Perrito Super Gordito, alem0849\ngod_hakai, shadow_kvz, coolgamer14344\ncaiots, ultascooby__doo123, Tatsukisa\ngustwastaken, sam, Breno, PandaCRAZY\nMaxi, Voidziin, irineu, m_i_k_e_y3, milo103\nthomazshelby22, kavetum, King Dragon\nracoonboy149, STARKLEE, Luan\nRonaldo Convertido, JPBR0912, Tarima\nAaronRdz36, GUILHERME 2077\npendejosaurio, BELL, Mclovin Edu\nviniackermankkj, NobodySpecial, Hiro\nNatan, batatabatata_, batata, koromin123\nluffyzin, nubis_br, gañil, erick_2.0\nabajurcadeirante, Liatris(Praise the Moon)\nDroid, maga du bem, Metazoanglob3\nDR. ButSex, J4ckiwi, toni_boladao,\nI_have_a_mental_disorder, dnkk7\nkingzinho, Jason5466, DuckyBoi\nGabrielcomun, joseotaku123, Ary,\nCapitão Ghost, Andrew(Andy), fznXM\nbrunin7936, i_am_noob572814, zack\nlucky18, floridaman, Pedro(pito),xdbro__\nnightmare, vargo1224, Asadore, Ghost\ndudu_gg, Popcat, shimura146, UrhanGOD1724\nmiranha cuiabano, my name is dinosaru\ngabgamer33, oRaposa, kingCRB_\nTenebrosus(ÉoPop), plingo9622\nDiego Costa7777, Touka, Marcelino\nséculo perdido, hakedbyangel\nkayck5485, SR CORT, primedark\nICEDEMONFOXY, colie_bd, gustavoxx0\nSleepygoo, Andre, Scottkkj, pedrinhoADM\nJake, Pirinlampo, alguien, KKdvzyn, LUC\nGOD OF INFINITY, john_killer, idot\nkingzera_bjj, eugene lionheart (S-176)\nphobia the squirrelite emperor, Arthur Morgan\nReader, cenci_ferdan, Leonardo, Equallake\nX9Torrado, origami6990, rafael_ar_, Muta Mutic29\nGuiyzer, xtudo, Akira, King, Solidryan, Yatu\nGregory, Zeus, over_power, Bugado\nJeff223.3479, Yan_josefino, El_cojeabuelas3000\nCwolf714, memeenjoyer_01373, Rafael\ndjfjfjkdkdkfjdk, Fear, Alex, Autokiller11, Emebalt\nKaider, Ramiro, Lucas6969, Hillesheim9167\nNatsuninho_, DoumaKing, DUCORTE, freit4s\nEspadachim negro2.0, Nxx, Pedro Henrique\nVini01903, Exray sing, Miguel Vitor Rodrigo\nPaulo Cesar Pedroza, Hikari</color>"
       - "Agradecimiento a los Héroes\n<color=white>Niqula, Saitama, King Dragon, \nMonei, LordThoran, Aras\nWolfSolitario, Matooso, \nNi, Arthursan, Bruno Trezzi\nVicente Giacomini, Starklee\nColie, Yuri Vinicius (Dino.39X)\nRanvus, Sakuta, zeroBell\nZinc.orporate, Dragmar, Flamey\nZakepmeh,Wolfsolitario,omateco\nlekefoda, Des, NPC, luqwe\nAbraham-TJ, Draco, Dajani\nArleking, Junu, ManuKVI, Atumdelata321\nreteautergam, souz, LuiH02, HonkDog\nFelos, Babuzinn, Kissol, Moneiu,\nDennisBR, Okami The Creator,\nGabrielpess, ANTONIOCRAZY600\nhelin, Pc, DARK442ST, manoel\nSushi, Dio Brandowski, Davi\nJuuJ, Zephyr, Scahlen, Sir Keithhhh\nRafaelPT, Bobercules, akires1573\nAkcrai, guaxilin, Dio-Chad, pipe690\nShádou_o_urisso, GkZz, Hestia\nCyrius Bernardo, tio rex, Negan\nFIDDLEMYSTICK, Snowy, Mathzzz\nChecko, Aisaka, Kaiky_99, Deep\nreinowberry, HECTORG505, kuzu\nEl Perrito Super Gordito, alem0849\ngod_hakai, shadow_kvz, coolgamer14344\ncaiots, ultascooby__doo123, Tatsukisa\ngustwastaken, sam, Breno, PandaCRAZY\nMaxi, Voidziin, irineu, m_i_k_e_y3, milo103\nthomazshelby22, kavetum, King Dragon\nracoonboy149, STARKLEE, Luan\nRonaldo Convertido, JPBR0912, Tarima\nAaronRdz36, GUILHERME 2077\npendejosaurio, BELL, Mclovin Edu\nviniackermankkj, NobodySpecial, Hiro\nNatan, batatabatata_, batata, koromin123\nluffyzin, nubis_br, gañil, erick_2.0\nabajurcadeirante, Liatris(Praise the Moon)\nDroid, maga du bem, Metazoanglob3\nDR. ButSex, J4ckiwi, toni_boladao,\nI_have_a_mental_disorder, dnkk7\nkingzinho, Jason5466, DuckyBoi\nGabrielcomun, joseotaku123, Ary,\nCapitão Ghost, Andrew(Andy), fznXM\nbrunin7936, i_am_noob572814, zack\nlucky18, floridaman, Pedro(pito),xdbro__\nnightmare, vargo1224, Asadore, Ghost\ndudu_gg, Popcat, shimura146, UrhanGOD1724\nmiranha cuiabano, my name is dinosaru\ngabgamer33, oRaposa, kingCRB_\nTenebrosus(ÉoPop), plingo9622\nDiego Costa7777, Touka, Marcelino\nséculo perdido, hakedbyangel\nkayck5485, SR CORT, primedark\nICEDEMONFOXY, colie_bd, gustavoxx0\nSleepygoo, Andre, Scottkkj, pedrinhoADM\nJake, Pirinlampo, alguien, KKdvzyn, LUC\nGOD OF INFINITY, john_killer, idot\nkingzera_bjj, eugene lionheart (S-176)\nphobia the squirrelite emperor, Arthur Morgan\nReader, cenci_ferdan, Leonardo, Equallake\nX9Torrado, origami6990, rafael_ar_, Muta Mutic29\nGuiyzer, xtudo, Akira, King, Solidryan, Yatu\nGregory, Zeus, over_power, Bugado\nJeff223.3479, Yan_josefino, El_cojeabuelas3000\nCwolf714, memeenjoyer_01373, Rafael\ndjfjfjkdkdkfjdk, Fear, Alex, Autokiller11, Emebalt\nKaider, Ramiro, Lucas6969, Hillesheim9167\nNatsuninho_, DoumaKing, DUCORTE, freit4s\nEspadachim negro2.0, Nxx, Pedro Henrique\nVini01903, Exray sing, Miguel Vitor Rodrigo\nPaulo Cesar Pedroza, Hikari</color>"
       - हीरोज को धन्यवाद
@@ -63938,7 +63938,7 @@ MonoBehaviour:
     - Term: Credits/CREDIT-TITLE6
       TermType: 0
       Languages:
-      - "Special Thanks\n<color=white>Cosmos (God),Saitama, Niqula, (zeroBeta), WolfSolitário, STARKLEE, Yatu, King Dragon</color>"
+      - "Особая благодарность\n<color=white>Cosmos (God),Saitama, Niqula, (zeroBeta), WolfSolitário, STARKLEE, Yatu, King Dragon</color>"
       - "Agradecimento Especial\n<color=white>Cosmos (Deus), Saitama, Niqula, (zeroBeta), WolfSolitário, STARKLEE, Yatu, King Dragon,</color>"
       - "Agradecimiento Especial\n<color=white>Cosmos (Dios)Saitama, Niqula, (zeroBeta), WolfSolitário, STARKLEE, Yatu, King Dragon</color>"
       - "विशेष धन्यवाद\n<color=white>कॉस्मोस, सैतामा, निकुला, वुल्फसोलिटेरी, स्टार्कली, यातु, किंग ड्रैगन,</color>"
@@ -63947,7 +63947,7 @@ MonoBehaviour:
     - Term: Credits/CREDIT-TITLE7
       TermType: 0
       Languages:
-      - "Our Lovely Pets\n<color=white>Mima\nSete\nMamão\nMelão\nNhami\nPretão\nMeninão\nFidget\nRubi\nSafira\nYuka\nBrownie\nKira\nSuki\nManinho\nNego\nPaquinho\nMargot\nPiti</color>"
+      - "Наши любимые питомцы\n<color=white>Mima\nSete\nMamão\nMelão\nNhami\nPretão\nMeninão\nFidget\nRubi\nSafira\nYuka\nBrownie\nKira\nSuki\nManinho\nNego\nPaquinho\nMargot\nPiti</color>"
       - "Nossos Animais de Estimação\n<color=white>Mima\nSete\nMamão\nMelão\nNhami\nPretão\nMeninão\nFidget\nRubi\nSafira\nYuka\nBrownie\nKira\nSuki\nManinho\nNego\nPaquinho\nMargot\nPiti</color>"
       - "Nuestras Mascotas\n<color=white>Mima\nSete\nMamão\nMelão\nNhami\nPretão\nMeninão\nFidget\nRubi\nSafira\nYuka\nBrownie\nKira\nSuki\nManinho\nNego\nPaquinho\nMargot\nPiti</color>"
       - "हमारे पालतू जानवर\nमिमा\nसेते\nममाओ\nमेलों\nन्हामी\nप्रेटाओ\nमेनिनाओ\nफिजेट\nरूबी\nसफायर\nयूका\nब्राउनी\nकिरा\nसुकी\nमनिन्हो\nनेगो\nपाकिन्हो\nमार्गोट\nपिटि"
