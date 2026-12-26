@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 3631,
+  "translated_entries": 3681,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -14528,6 +14528,206 @@
     [
       "QUEST BOARD",
       "ДОСКА ЗАДАНИЙ"
+    ],
+    [
+      "QUIT GAME",
+      "ВЫЙТИ ИЗ ИГРЫ"
+    ],
+    [
+      "Queen and Her Servant",
+      "Королева и её слуга"
+    ],
+    [
+      "Queen of Grimar",
+      "Королева Гримара"
+    ],
+    [
+      "Queen's intimate lingerie.",
+      "Интимное бельё королевы."
+    ],
+    [
+      "Quest failed miserably ...",
+      "Задание с треском провалено..."
+    ],
+    [
+      "Quest successfully completed!",
+      "Задание успешно выполнено!"
+    ],
+    [
+      "Questionable Meal",
+      "Сомнительная еда"
+    ],
+    [
+      "Quick, let's track down the ancient manuscript to uncover that Amulet.",
+      "Скорее, найдём древнюю рукопись, чтобы узнать, где находится этот амулет."
+    ],
+    [
+      "Quick, the priest is in danger!",
+      "Скорее, священник в опасности!"
+    ],
+    [
+      "Quiet, I didn't give you permission to speak. Now, move along, I am your queen.",
+      "Тихо! Я не разрешала тебе говорить. А теперь ступай, я твоя королева."
+    ],
+    [
+      "RAINBOW UNICORN",
+      "РАДУЖНЫЙ ЕДИНОРОГ"
+    ],
+    [
+      "RECOVERY CODE",
+      "КОД ВОССТАНОВЛЕНИЯ"
+    ],
+    [
+      "RELEASE THE LOST SOUL!",
+      "ОСВОБОДИ ПОТЕРЯННУЮ ДУШУ!"
+    ],
+    [
+      "RELENTLESS VILLAIN",
+      "БЕСПОЩАДНЫЙ ЗЛОДЕЙ"
+    ],
+    [
+      "REQUIREMENTS:",
+      "ТРЕБОВАНИЯ:"
+    ],
+    [
+      "REROLL",
+      "ПЕРЕБРОСИТЬ"
+    ],
+    [
+      "RESTORE PURCHASES",
+      "ВОССТАНОВИТЬ ПОКУПКИ"
+    ],
+    [
+      "REWARD:",
+      "НАГРАДА:"
+    ],
+    [
+      "RIDE",
+      "ОСЕДЛАТЬ"
+    ],
+    [
+      "RIIIIIIIIIP",
+      "РРРРРРРРРРРРР"
+    ],
+    [
+      "RIP",
+      "ПОКОЙСЯ С МИРОМ"
+    ],
+    [
+      "RIP Stone Family",
+      "Покойтесь с миром, семейство Камней"
+    ],
+    [
+      "ROLL",
+      "КУВЫРОК"
+    ],
+    [
+      "RUBY MINE",
+      "РУБИНОВАЯ ШАХТА"
+    ],
+    [
+      "RUBY MINING LIMIT OFFLINE:",
+      "ЛИМИТ ДОБЫЧИ РУБИНОВ В ОФЛАЙНЕ:"
+    ],
+    [
+      "RUN",
+      "БЕЖАТЬ"
+    ],
+    [
+      "RUN FOR IT",
+      "СПАСАЙСЯ БЕГОМ"
+    ],
+    [
+      "RUUN!",
+      "БЕГИИИ!"
+    ],
+    [
+      "RUUUUN!",
+      "БЕЕЕГИ!"
+    ],
+    [
+      "Raise your Cosmo!",
+      "ПРОБУДИ СВОЮ КОСМО!"
+    ],
+    [
+      "Ranking",
+      "Рейтинг"
+    ],
+    [
+      "Raphaela",
+      "Рафаэла"
+    ],
+    [
+      "Rare Sweet",
+      "Редкая сладость"
+    ],
+    [
+      "Rat Warrior",
+      "Крыса-воин"
+    ],
+    [
+      "Rate",
+      "Оценить"
+    ],
+    [
+      "Reach 150 followers to know what they are talking about. Good or bad, I don´t know...",
+      "Набери 150 последователей, чтобы узнать, о чём они говорят. Хорошее или плохое — не знаю..."
+    ],
+    [
+      "Reach level 100 to unlock the Quest Board",
+      "Достигни 100-го уровня, чтобы открыть доску заданий."
+    ],
+    [
+      "Reach level 20 to learn \"Mind Reading\" skill and see their deepest and hot desires.",
+      "Достигни 20-го уровня, чтобы освоить навык «Чтение мыслей» и узнать их самые сокровенные и пикантные желания."
+    ],
+    [
+      "Read",
+      "Читать"
+    ],
+    [
+      "Read a book",
+      "Прочитать книгу"
+    ],
+    [
+      "Reality",
+      "Реальность"
+    ],
+    [
+      "Really?",
+      "Правда?"
+    ],
+    [
+      "Really? (I think he likes me! There's no other explanation, we will get married)",
+      "Правда? (Кажется, я ему нравлюсь! Другого объяснения нет. Мы поженимся.)"
+    ],
+    [
+      "Really? I'm clueless too. Regardless, you've succeeded and have attained Enlightenment.",
+      "Правда? Я и сам понятия не имею. Как бы то ни было, ты справился и достиг Просветления."
+    ],
+    [
+      "Really? Must have mixed her up with someone else.",
+      "Правда? Наверное, я перепутал её с кем-то другим."
+    ],
+    [
+      "Really? Today was his birthday, he was 869 years old.",
+      "Правда? Сегодня у него был день рождения, ему исполнилось 869 лет."
+    ],
+    [
+      "Really? We were there moments ago. And how can we get back now? We rocks can't float, we just sink.",
+      "Правда? Мы ведь были там всего минуту назад. И как нам теперь вернуться? Мы, камни, не умеем плавать — мы просто тонем."
+    ],
+    [
+      "Rebuild the church",
+      "Восстановить церковь"
+    ],
+    [
+      "Recently the monsters have destroyed the Kingdom's walls. Would you like to help rebuilding it? ",
+      "Недавно монстры разрушили стены королевства. Не хочешь помочь восстановить их? "
+    ],
+    [
+      "Recover the stolen crown",
+      "Вернуть украденную корону"
     ]
   ]
 }
