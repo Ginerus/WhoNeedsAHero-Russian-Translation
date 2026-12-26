@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 2255,
+  "translated_entries": 2305,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -9024,6 +9024,206 @@
     [
       "I want a beer",
       "Я хочу пива"
+    ],
+    [
+      "I want a beer too!",
+      "Я тоже хочу пива!"
+    ],
+    [
+      "I want a beer!",
+      "Я хочу пива!"
+    ],
+    [
+      "I want a dream therapy",
+      "Я хочу пройти терапию сновидений."
+    ],
+    [
+      "I want a family too",
+      "Я тоже хочу семью."
+    ],
+    [
+      "I want a giiiirlfrieeend =(",
+      "Я хочууу де-е-евушку =("
+    ],
+    [
+      "I want a legendary weapon.",
+      "Я хочу легендарное оружие."
+    ],
+    [
+      "I want a new axe",
+      "Я хочу новый топор."
+    ],
+    [
+      "I want a new sword",
+      "Я хочу новый меч."
+    ],
+    [
+      "I want a turnover now.",
+      "Я хочу слойку прямо сейчас."
+    ],
+    [
+      "I want an omelet with egg now",
+      "Я хочу омлет с яйцом прямо сейчас."
+    ],
+    [
+      "I want coins. Give me coins. Hand me coins.",
+      "Я хочу монет. Дай мне монеты. Ну же, отдай монеты."
+    ],
+    [
+      "I want more",
+      "Я хочу ещё"
+    ],
+    [
+      "I want tea",
+      "Я хочу чаю"
+    ],
+    [
+      "I want to be a hero too",
+      "Я тоже хочу стать героем."
+    ],
+    [
+      "I want to be a hokage someday",
+      "Когда-нибудь я хочу стать Хокаге."
+    ],
+    [
+      "I want to be immortal!",
+      "Я хочу стать бессмертным!"
+    ],
+    [
+      "I want to be rich and buy an island",
+      "Я хочу разбогатеть и купить остров."
+    ],
+    [
+      "I want to die",
+      "Я хочу умереть"
+    ],
+    [
+      "I want to enlighten myself",
+      "Я хочу достичь просветления."
+    ],
+    [
+      "I want to help",
+      "Я хочу помочь"
+    ],
+    [
+      "I want to marry Juliet",
+      "Я хочу жениться на Джульетте."
+    ],
+    [
+      "I want to organize clandestine fights, but for that I need resources... What do you think about helping me?",
+      "Я хочу организовать подпольные бои, но для этого мне нужны средства... Как насчёт того, чтобы помочь мне?"
+    ],
+    [
+      "I want to ride a golden boar!",
+      "Я хочу оседлать золотого кабана!"
+    ],
+    [
+      "I want to see a busty mermaid",
+      "Я хочу увидеть пышногрудую русалку."
+    ],
+    [
+      "I want to see a magic",
+      "Я хочу увидеть магию."
+    ],
+    [
+      "I want to see blood.",
+      "Я хочу увидеть кровь."
+    ],
+    [
+      "I want to spend the rest of my life fishing, but my best rod is broken. Maybe you could get me a new one?",
+      "Я хочу провести остаток жизни за рыбалкой, но моя лучшая удочка сломалась. Может, достанешь мне новую?"
+    ],
+    [
+      "I want to taste your soul! HIHIHI",
+      "Я хочу попробовать твою душу на вкус! ХИ-ХИ-ХИ"
+    ],
+    [
+      "I want your armor. I'll give you 2000 gold coins for it. What do you say?",
+      "Мне нужна твоя броня. Я дам за неё 2000 золотых монет. Что скажешь?"
+    ],
+    [
+      "I wanted to be immortal",
+      "Я хотел быть бессмертным."
+    ],
+    [
+      "I wanted to marry the king’s daughter, she is so beautiful",
+      "Я хотел жениться на дочери короля, она такая красивая."
+    ],
+    [
+      "I was born just with a ball",
+      "Я родился всего лишь с одним яйцом."
+    ],
+    [
+      "I was going to represent the Cactus Kingdom in the tournament, but after losing to you I was thinking that retiring might be better.",
+      "Я собирался представлять Королевство кактусов на турнире, но после поражения от тебя задумался, не лучше ли уйти на пенсию."
+    ],
+    [
+      "I was hired by the King to give a special treatment to all the heroes who are going to participate in the tournament.",
+      "Король нанял меня, чтобы я оказал особые услуги всем героям, которые собираются участвовать в турнире."
+    ],
+    [
+      "I was just in the midst of herb collection when, surprise, big ol' poring sneak attack!",
+      "Я как раз собирал травы, как вдруг — сюрприз! — огромный поринг напал из засады!"
+    ],
+    [
+      "I was kidding, I don't want your money. The important thing is to have peace of mind! Good luck buddy.",
+      "Я пошутил, мне не нужны твои деньги. Главное — душевное спокойствие! Удачи, приятель."
+    ],
+    [
+      "I was passing by the King's Castle and found some good stuffs. Wanna take a look?",
+      "Я проходил мимо королевского замка и нашёл кое-что интересное. Хочешь взглянуть?"
+    ],
+    [
+      "I was sleeping and a crazy alchemist started hitting me with a pickaxe, thinking I was a metal. Can you believe it?",
+      "Я спал, а какой-то сумасшедший алхимик начал бить меня киркой, решив, что я металл. Можешь себе представить?"
+    ],
+    [
+      "I was sleeping on the bench and heard two thieves talking. The mastermind behind the substance is tucked away in the castle's dungeon.",
+      "Я спал на скамейке и услышал разговор двух воров. Главарь, стоящий за распространением вещества, прячется в темнице замка."
+    ],
+    [
+      "I was taking care of my garden when I found this strange fruit.",
+      "Я ухаживал за садом, когда нашёл этот странный фрукт."
+    ],
+    [
+      "I was the lone contender... but hey, never look a gift horse in the mouth, right?",
+      "Я был единственным участником... Но, эй, дарёному коню в зубы не смотрят, верно?"
+    ],
+    [
+      "I was thinking... maybe some of these days... maybe I can hold your sword?",
+      "Я тут подумал... Может, как-нибудь... мне удастся подержать твой меч?"
+    ],
+    [
+      "I was training in a cave to the east and I ended up finding it. But watch out, a dragon lives there.",
+      "Я тренировался в пещере на востоке и случайно нашёл это. Но будь осторожен: там живёт дракон."
+    ],
+    [
+      "I was unaware",
+      "Я не знал."
+    ],
+    [
+      "I was watching you from afar. His biggest mistake was not delivering the final blow and cutting off your head..",
+      "Я наблюдал за тобой издалека. Его главной ошибкой стало то, что он не нанёс последний удар и не отрубил тебе голову.."
+    ],
+    [
+      "I wasn't invited?",
+      "Меня не пригласили?"
+    ],
+    [
+      "I wasn't watching anyone taking a bath, I swear.",
+      "Клянусь, я не подглядывал, как кто-то принимает ванну."
+    ],
+    [
+      "I will not disappoint you!",
+      "Я тебя не подведу!"
+    ],
+    [
+      "I will not disappoint you, trust me. I'll be back as soon as I complete my research. See you.",
+      "Я тебя не подведу, поверь мне. Вернусь, как только закончу исследования. До встречи."
+    ],
+    [
+      "I will not forget that, maybe I will spare your life!",
+      "Я этого не забуду. Может быть, я пощажу твою жизнь!"
     ]
   ]
 }
