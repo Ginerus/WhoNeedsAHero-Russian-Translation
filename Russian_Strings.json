@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 4948,
+  "translated_entries": 4998,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -19796,6 +19796,206 @@
     [
       "You are very brave, a real dragon slayer. I will introduce you to my beautiful daughter!",
       "Ты очень храбрый, настоящий убийца драконов. Я познакомлю тебя со своей прекрасной дочерью!"
+    ],
+    [
+      "You are very brave, a real dragon slayer. I will tell my daughter and start the preparations!",
+      "Ты очень храбрый, настоящий убийца драконов. Я расскажу дочери и начну приготовления!"
+    ],
+    [
+      "You ate a piece of the Devil's Fruit. Now you can talk to animals, but you can no longer sleep",
+      "Ты съел кусочек Дьявольского фрукта. Теперь ты можешь разговаривать с животными, но больше не можешь спать."
+    ],
+    [
+      "You bet, I'm here to assist with whatever you require. What information are you digging for?",
+      "Само собой, я здесь, чтобы помочь тебе с чем угодно. Какую информацию ты ищешь?"
+    ],
+    [
+      "You better not lie to me. Otherwise, it will be your head that I will be holding.",
+      "Лучше не лги мне. Иначе в руках у меня окажется твоя голова."
+    ],
+    [
+      "You caa... can you beat him up? I..ic! pay! ic!",
+      "Ты мо... можешь его избить? Я... ик! Заплачу! Ик!"
+    ],
+    [
+      "You came out on top?",
+      "Ты одержал победу?"
+    ],
+    [
+      "You can actually see me? Incredible! My memory's foggy, but I got caught in a snowstorm and became an icicle.",
+      "Ты действительно меня видишь? Невероятно! Память у меня затуманена, но я попал в метель и превратился в сосульку."
+    ],
+    [
+      "You can continue to play as long as you want, in order to wrap up any loose ends. And upon reaching level 120, you unlock the new mode SAGA OF THE GODS.",
+      "Ты можешь продолжать играть сколько угодно, чтобы завершить все оставшиеся дела. А достигнув 120-го уровня, ты откроешь новый режим «САГА О БОГАХ»."
+    ],
+    [
+      "You can do it!",
+      "Ты справишься!"
+    ],
+    [
+      "You can have my gloves, they might be of use to you.",
+      "Можешь забрать мои перчатки, возможно, они тебе пригодятся."
+    ],
+    [
+      "You can hide in the sewers, but you need to know the secret password.. The secret password is: Golden Stake.",
+      "Ты можешь спрятаться в канализации, но для этого нужно знать секретный пароль... Секретный пароль: «Золотой кол»."
+    ],
+    [
+      "You can take a closer look next time, I'll let you touch them…",
+      "В следующий раз сможешь рассмотреть их поближе. Я даже позволю тебе прикоснуться к ним..."
+    ],
+    [
+      "You can trust me",
+      "Ты можешь мне доверять."
+    ],
+    [
+      "You can turn off the effect of the Drink in the \"EFFECTS\" button at the top of the screen.",
+      "Ты можешь отключить эффект напитка кнопкой «ЭФФЕКТЫ» в верхней части экрана."
+    ],
+    [
+      "You can turn your back on me; I've got you covered.",
+      "Можешь повернуться ко мне спиной — я тебя прикрою."
+    ],
+    [
+      "You can understand me? Could you be my owner? I promise undying loyalty and endless cuddles.",
+      "Ты меня понимаешь? Может, ты мой хозяин? Обещаю вечную преданность и бесконечные обнимашки."
+    ],
+    [
+      "You can use this for now, I always carry a dirty underwear with me.",
+      "Пока можешь воспользоваться этим. Я всегда ношу с собой грязное нижнее бельё."
+    ],
+    [
+      "You can't fool me, I know when I see a strong opponent.",
+      "Меня не проведёшь. Я сразу вижу сильного противника."
+    ],
+    [
+      "You can't ignore me!",
+      "Ты не можешь меня игнорировать!"
+    ],
+    [
+      "You can't kill me. I can heal myself back up.",
+      "Ты не можешь меня убить. Я умею исцелять себя."
+    ],
+    [
+      "You can't see them, but you feel that other warriors are sitting with you around the bonfire. You look directly into the fire and you can see a face... It seems you've never been alone on this journey. You feel motivated and protected.",
+      "Ты не видишь их, но чувствуешь, что другие воины сидят рядом с тобой у костра. Ты смотришь прямо в огонь и различаешь лицо... Похоже, в этом путешествии ты никогда не был один. Ты чувствуешь поддержку и защиту."
+    ],
+    [
+      "You can't stop me now, I have two legs and two arms.",
+      "Теперь ты меня не остановишь — у меня есть две ноги и две руки."
+    ],
+    [
+      "You cant change the past, but you can fuck up the future",
+      "Ты не можешь изменить прошлое, но можешь испортить будущее."
+    ],
+    [
+      "You cant change the past, but you can fuck up the future.",
+      "Ты не можешь изменить прошлое, но можешь испортить будущее."
+    ],
+    [
+      "You close your eyes ... take a deep breath 3 times ....... 1 ...... 2 ....... 3 ...... And using all your intelligence you can finally decipher: “The truth is that nobody cares about you. But cheer up, the worst is yet to come! Signed: Paralytic dinosaur.” You don't know why, but you feel lucky!",
+      "Ты закрываешь глаза... трижды глубоко вдыхаешь... 1...... 2....... 3...... И, собрав всю свою сообразительность, наконец расшифровываешь: «Правда в том, что никому до тебя нет дела. Но не унывай, худшее ещё впереди! Подпись: парализованный динозавр». Не знаешь почему, но чувствуешь себя везунчиком!"
+    ],
+    [
+      "You close your eyes ... take a deep breath 3 times ....... 1 ...... 2 ....... 3 ...... And using all your intelligence you can finally decipher: “The truth is that nobody cares about you. But cheer up, the worst is yet to come! Signed: Paralytic dinosaur” You don't know why, but you feel lucky!",
+      "Ты закрываешь глаза... трижды глубоко вдыхаешь... 1...... 2....... 3...... И, собрав всю свою сообразительность, наконец расшифровываешь: «Правда в том, что никому до тебя нет дела. Но не унывай, худшее ещё впереди! Подпись: парализованный динозавр». Не знаешь почему, но чувствуешь себя везунчиком!"
+    ],
+    [
+      "You could actually do that for me. I forgot to sharpen my ax.",
+      "Ты и правда мог бы сделать это за меня. Я забыл наточить топор."
+    ],
+    [
+      "You could be my new friend! I have a lot of stories to tell!",
+      "Ты мог бы стать моим новым другом! У меня столько историй, которые я хочу рассказать!"
+    ],
+    [
+      "You currently have the limited version. You can purchase the unlimited version by subscribing for a fixed amount. The subscription will automatically renew each expiration for the same price and for the same period. You can manage or unsubscribe at any time in Google Play/Game Center Settings.",
+      "Сейчас у тебя ограниченная версия. Ты можешь приобрести полную версию, оформив подписку за фиксированную сумму. По окончании каждого периода подписка будет автоматически продлеваться на тот же срок и по той же цене. Управлять подпиской или отменить её можно в любое время в настройках Google Play или Game Center."
+    ],
+    [
+      "You deserve some consequences for that move!",
+      "Ты заслуживаешь наказания за этот поступок!"
+    ],
+    [
+      "You did the right choice. I'm proud!",
+      "Ты сделал правильный выбор. Я горжусь тобой!"
+    ],
+    [
+      "You didn't seem like a threat at that moment, despite my instincts screaming to take you out.",
+      "В тот момент ты не казался угрозой, хотя инстинкты кричали мне, что тебя нужно прикончить."
+    ],
+    [
+      "You didn't think I'd leave you, did you? We dwarves are faithful to whoever we follow, and I live to serve you!",
+      "Ты ведь не думал, что я тебя брошу? Мы, гномы, верны тем, за кем следуем. Я живу, чтобы служить тебе!"
+    ],
+    [
+      "You do realize I'm at the helm of the New Order, don't you?",
+      "Ты ведь понимаешь, что я стою во главе Нового ордена?"
+    ],
+    [
+      "You do you, but we could get rich, I know it!",
+      "Поступай как знаешь, но мы могли бы разбогатеть, я уверен!"
+    ],
+    [
+      "You don't actually have a shovel, you'd just be in the way.",
+      "У тебя ведь даже нет лопаты. Ты только будешь мешаться."
+    ],
+    [
+      "You don't have money, are you trying to rob me?",
+      "У тебя нет денег. Ты что, пытаешься меня ограбить?"
+    ],
+    [
+      "You don't have this wing yet!",
+      "У тебя ещё нет этого крыла!"
+    ],
+    [
+      "You don't know how to sew, but perhaps you can pop children's balloons and ruin their day.",
+      "Ты не умеешь шить, но, возможно, сможешь лопать детские шарики и портить им день."
+    ],
+    [
+      "You don't say? I'm in the same boat... but let's keep that between us, okay?",
+      "Да ну? У меня та же проблема... Но давай оставим это между нами, ладно?"
+    ],
+    [
+      "You draw your sword and try to break the ice. But the ice is very hard, and your sword ends up flying away on impact. As you search for it, a blizzard begins to form and when you realize it, you are already surrounded by 5 mountain yetis. Without your sword to defend yourself, you become their toy.",
+      "Ты достаёшь меч и пытаешься разбить лёд. Но лёд очень крепкий, и от удара меч отлетает в сторону. Пока ты ищешь его, начинается метель, и вскоре ты замечаешь, что тебя уже окружили пять горных йети. Без меча ты не можешь защититься и становишься их игрушкой."
+    ],
+    [
+      "You dug your own grave!",
+      "Ты сам себе вырыл могилу!"
+    ],
+    [
+      "You ever try going left?",
+      "Ты пробовал пойти налево?"
+    ],
+    [
+      "You feel depressed and desolate. After all, if you couldn't save the king, how could you defeat the Gods? But a true hero never gives up, even when it seems like the entire universe is conspiring for him to fail, as if he were the main character in a medieval comedy game.",
+      "Ты чувствуешь себя подавленным и опустошённым. Если ты не смог спасти короля, как же тебе победить богов? Но настоящий герой никогда не сдаётся, даже когда кажется, что вся вселенная сговорилась против него, словно он главный герой средневековой комедийной игры."
+    ],
+    [
+      "You feel that the gods are at your side. It gets you motivated! +3 STRENGTH temporarily.",
+      "Ты чувствуешь, что боги на твоей стороне. Это придаёт тебе сил! Временно: +3 к СИЛЕ."
+    ],
+    [
+      "You feelin' all high 'n' mighty 'cause you're a knight? Seen my monster catches? Maybe it's time you tried a new gig.",
+      "Возомнил себя важной шишкой, потому что ты рыцарь? Видел, каких монстров я ловлю? Может, тебе пора попробовать себя в новом деле."
+    ],
+    [
+      "You find a huge hammer behind the stone. You get the hammer and with one attack, you smash the stone in half. You found some precious stones.",
+      "За камнем ты находишь огромный молот. Поднимаешь его и одним ударом раскалываешь камень пополам. Внутри оказываются драгоценные камни."
+    ],
+    [
+      "You found my lil' goat, thanks a ton! Here, have some coins.",
+      "Ты нашёл моего козлёнка! Огромное спасибо! Вот, возьми немного монет."
+    ],
+    [
+      "You found the Dwarf Troll Forest, now what?",
+      "Ты нашёл Лес гномов-троллей. Что теперь?"
+    ],
+    [
+      "You give 'em a hand, and they want the whole arm. Geez.",
+      "Помогаешь им, а они уже требуют всю руку. Ну и ну."
     ]
   ]
 }
