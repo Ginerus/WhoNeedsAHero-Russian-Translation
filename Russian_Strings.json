@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 2704,
+  "translated_entries": 2754,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -10820,6 +10820,206 @@
     [
       "It's me",
       "Это я"
+    ],
+    [
+      "It's me, I gave you that backpack, remember?",
+      "Это я, я же дал тебе тот рюкзак, помнишь?"
+    ],
+    [
+      "It's me, the Wishing Well, I'm honest, I grant wishes.",
+      "Это я, Колодец желаний. Я честный и исполняю желания."
+    ],
+    [
+      "It's my backup dress; the one I'm wearing will be trashed when I get to your place.",
+      "Это моё запасное платье. То, что на мне сейчас, придёт в негодность, когда я доберусь до тебя."
+    ],
+    [
+      "It's not a boar",
+      "Это не кабан"
+    ],
+    [
+      "It's not a real throne, but it'll do the job.",
+      "Это не настоящий трон, но сойдёт."
+    ],
+    [
+      "It's not just a Boulder, it's a Rock!",
+      "Это не просто валун, это целая скала!"
+    ],
+    [
+      "It's not mine",
+      "Это не моё"
+    ],
+    [
+      "It's not my fault the scriptures got misinterpreted.",
+      "Не моя вина, что священные писания истолковали неправильно."
+    ],
+    [
+      "It's not my problem",
+      "Это не моя проблема"
+    ],
+    [
+      "It's not quite what I had in mind, but being healed and alive isn't too bad.",
+      "Это не совсем то, что я задумал, но быть исцелённым и живым тоже неплохо."
+    ],
+    [
+      "It's not the same as riding a centaur, but your mother told you never to give up on your dreams. You use your riding skill and finally you can ride a dragon. You fly over the Kingdom and wave to the people, they love you.",
+      "Это не то же самое, что оседлать кентавра, но мама учила тебя никогда не отказываться от мечты. Ты используешь навык верховой езды и наконец оседлываешь дракона. Ты пролетаешь над королевством и машешь людям — они в восторге от тебя."
+    ],
+    [
+      "It's okay, it's not that bad here on the other side. There there, give me a hug.",
+      "Всё хорошо, здесь, на той стороне, не так уж плохо. Ну-ну, обними меня."
+    ],
+    [
+      "It's okay, pirates scare us a little as well.",
+      "Ничего страшного, пираты нас тоже немного пугают."
+    ],
+    [
+      "It's on the other side.",
+      "Это на другой стороне."
+    ],
+    [
+      "It's over 9000",
+      "Это больше 9000"
+    ],
+    [
+      "It's over 9000? I feel that someday our paths are gonna cross.",
+      "Больше 9000? Чувствую, однажды наши пути пересекутся."
+    ],
+    [
+      "It's plush",
+      "Он плюшевый."
+    ],
+    [
+      "It's pretty simple really: If your heart's heavier than a feather, you're bad news. If it's lighter than a feather, you're all good vibes.",
+      "Всё довольно просто: если твоё сердце тяжелее пера, от тебя одни неприятности. Если легче пера — ты сама доброта."
+    ],
+    [
+      "It's quite the tale",
+      "Вот это история."
+    ],
+    [
+      "It's so hot in here, don't you think? Here, drink this! It will refresh you!",
+      "Здесь так жарко, тебе не кажется? На, выпей это! Освежит тебя!"
+    ],
+    [
+      "It's so hot today!",
+      "Сегодня так жарко!"
+    ],
+    [
+      "It's so sad to have people look at you like you're a monster.",
+      "Так грустно, когда люди смотрят на тебя как на монстра."
+    ],
+    [
+      "It's so warm and comfortable around the bonfire that you end up sleeping with your mouth wide open. You wake up with a dog pissing in your mouth and your clothes on fire.",
+      "У костра так тепло и уютно, что ты засыпаешь с широко открытым ртом. Просыпаешься от того, что собака писает тебе в рот, а твоя одежда горит."
+    ],
+    [
+      "It's the Zoa Zoa no Mi; whoever eats it gains the ability to talk to animals...",
+      "Это Зоа Зоа но Ми. Тот, кто съест этот плод, получит способность разговаривать с животными..."
+    ],
+    [
+      "It's the fisherman, talk to him. I used to be depressed at the bottom of the sea, that's when he fished me out and took me out of loneliness.",
+      "Это рыбак, поговори с ним. Когда-то я тосковал на морском дне, и он выловил меня, избавив от одиночества."
+    ],
+    [
+      "It's time for the third lesson, which, surprise, is also the last one.",
+      "Пора переходить к третьему уроку, который, сюрприз, также будет последним."
+    ],
+    [
+      "It's time to prepare the main dish of the day! ",
+      "Пора готовить главное блюдо дня! "
+    ],
+    [
+      "It's true then! Elves are doomed, snatched away to be tormented for our tears.",
+      "Значит, это правда! Эльфам конец: нас похищают и мучают ради наших слёз."
+    ],
+    [
+      "It's underwater, now what?",
+      "Оно под водой. И что теперь?"
+    ],
+    [
+      "It's you",
+      "Это ты"
+    ],
+    [
+      "Its fragrance is so intense that just one lick can cure any disease. But it is recommended to wash it well before eating.",
+      "Его аромат настолько силён, что всего одна лизнутая порция способна исцелить любую болезнь. Но перед употреблением его рекомендуется тщательно вымыть."
+    ],
+    [
+      "Its time to cook and make a delicious stew or soup.",
+      "Пора готовить вкусное рагу или суп."
+    ],
+    [
+      "It’s reserved for a moment worth remembering. Ever presented a ring as a gift?",
+      "Это приберегают для особенного момента, который хочется запомнить. Ты когда-нибудь дарил кому-нибудь кольцо?"
+    ],
+    [
+      "It’s time to train a little",
+      "Пора немного потренироваться."
+    ],
+    [
+      "I’ll be back.",
+      "Я вернусь."
+    ],
+    [
+      "I’m a hunter too",
+      "Я тоже охотник"
+    ],
+    [
+      "I’m afraid",
+      "Я боюсь"
+    ],
+    [
+      "I’m already in line, so I’m getting launched first!",
+      "Я уже стою в очереди, значит, первым отправлюсь в полёт!"
+    ],
+    [
+      "I’m begging… get me out..",
+      "Умоляю... вытащи меня отсюда.."
+    ],
+    [
+      "I’m depressed",
+      "Я подавлен"
+    ],
+    [
+      "I’m drunk already",
+      "Я уже пьян"
+    ],
+    [
+      "I’m free",
+      "Я свободен"
+    ],
+    [
+      "I’m gay",
+      "Я гей"
+    ],
+    [
+      "I’m going to bed",
+      "Я иду спать"
+    ],
+    [
+      "I’m heading out, but take a bite first, promise it’s tasty. Goodbye, friend.",
+      "Я ухожу, но сначала попробуй кусочек — обещаю, вкусно. Прощай, друг."
+    ],
+    [
+      "I’m hungry",
+      "Я голоден"
+    ],
+    [
+      "I’m hungry, where’s mammy?",
+      "Я голоден, где мамочка?"
+    ],
+    [
+      "I’m in love",
+      "Я влюблён"
+    ],
+    [
+      "I’m not so sure",
+      "Я не совсем уверен"
+    ],
+    [
+      "I’m of royal blood? Bow before me, you lowly peasant!",
+      "Я королевских кровей? Преклонись передо мной, ничтожный крестьянин!"
     ]
   ]
 }
