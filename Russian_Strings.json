@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 4848,
+  "translated_entries": 4898,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -19396,6 +19396,206 @@
     [
       "Wood stove",
       "Дровяная печь"
+    ],
+    [
+      "Wooden Counter",
+      "Деревянная стойка"
+    ],
+    [
+      "Wooden Sink",
+      "Деревянная раковина"
+    ],
+    [
+      "Wooden Wings",
+      "Деревянные крылья"
+    ],
+    [
+      "Word on the street is that they're notoriously rude.",
+      "Говорят, они славятся своим скверным характером."
+    ],
+    [
+      "Word on the street is you're playing \"enter the dragon\", true?",
+      "Говорят, ты играешь в «Войди в дракона». Это правда?"
+    ],
+    [
+      "Word on the street is, Alchemist and his gang beat you ass off. Good thing he's terrible at hide-and-seek, especially in sewers.",
+      "Говорят, алхимик и его банда задали тебе жару. Хорошо хоть он ужасно играет в прятки, особенно в канализации."
+    ],
+    [
+      "Work dignifies",
+      "Труд облагораживает"
+    ],
+    [
+      "Worry not, we'll figure this out. Hmm, let me think... if it's pointing to our exact location... could it possibly be...",
+      "Не волнуйся, мы во всём разберёмся. Хмм, дай подумать... Если он указывает прямо на наше местоположение... неужели это..."
+    ],
+    [
+      "Would you believe, the Alchemist was playing sewer rat? We nabbed him right on time. Go on, the head-removal expert is waiting for a chit-chat.",
+      "Поверишь ли, алхимик прятался в канализации, словно крыса? Мы схватили его как раз вовремя. Проходи, специалист по отделению голов уже ждёт тебя для беседы."
+    ],
+    [
+      "Would you like a beer? It's cheaper for you!",
+      "Хочешь пива? Для тебя дешевле!"
+    ],
+    [
+      "Would you like ti join me? ic!... No hu....hurt feelings ... ic!",
+      "Н-не хочешь присоединиться ко мне? Ик!... Не оби... обижайся... ик!"
+    ],
+    [
+      "Would you like to confess your sins?",
+      "Не желаешь исповедаться в своих грехах?"
+    ],
+    [
+      "Would you like to hear one of my songs?",
+      "Хочешь послушать одну из моих песен?"
+    ],
+    [
+      "Would you like to hear the story about the 3-eyed monster?",
+      "Хочешь послушать историю о трёхглазом монстре?"
+    ],
+    [
+      "Would you like to hear the story about the 50m Giant?",
+      "Хочешь послушать историю о пятидесятиметровом великане?"
+    ],
+    [
+      "Would you like to see what's inside me?",
+      "Хочешь посмотреть, что у меня внутри?"
+    ],
+    [
+      "Would you like to take a look at my merchandise? I may have something of interest to you.",
+      "Не хочешь взглянуть на мой товар? Возможно, найдётся кое-что интересное для тебя."
+    ],
+    [
+      "Would youu do that for me? ic! Here, take those coins that I... ic!.. would have spent in the baar today!",
+      "Тыыы сделаешь это для меня? Ик! Вот, возьми монеты, которые я... ик!.. сегодня потратил бы в баааре!"
+    ],
+    [
+      "Wouldn't it be nice if a knight like you could use Fire Magic too?",
+      "Разве не было бы здорово, если бы такой рыцарь, как ты, тоже умел пользоваться магией огня?"
+    ],
+    [
+      "Wouldn't you have a shovel to lend me? I need to dig up my mom.",
+      "Не найдётся ли у тебя лопаты, которую ты мог бы одолжить мне? Мне нужно откопать маму."
+    ],
+    [
+      "Wouldn't you have some coins for me to buy new ones?",
+      "Не найдётся ли у тебя монет, чтобы я мог купить новые?"
+    ],
+    [
+      "Wow, a decent human? That's new. Most I know had my family for dinner, literally.",
+      "Ого, приличный человек? Вот это новость. Большинство знакомых мне людей буквально съели мою семью на ужин."
+    ],
+    [
+      "Wow, what a cheap fuc… Oh sorry, I know you have potential! Don't hold back. For Gods sake.",
+      "Ого, какой жмо... Ой, прости! Я знаю, что у тебя есть потенциал! Не сдерживайся, ради богов."
+    ],
+    [
+      "Write your name in the Death Note",
+      "Запиши своё имя в Тетрадь смерти"
+    ],
+    [
+      "Wrong Code! Check if the code entered is correct and try again.",
+      "Неверный код! Проверь правильность введённого кода и попробуй снова."
+    ],
+    [
+      "Wrong choice!",
+      "Неверный выбор!"
+    ],
+    [
+      "Wrong person to mess",
+      "Ты связался не с тем человеком."
+    ],
+    [
+      "Wrong! No one should mess with the dwarves...",
+      "Неверно! Никто не должен связываться с гномами..."
+    ],
+    [
+      "YEAH HE DESERVES THE TRUTH",
+      "ДА, ОН ЗАСЛУЖИВАЕТ ПРАВДЫ"
+    ],
+    [
+      "YOU CAN DO IT",
+      "ТЫ СМОЖЕШЬ"
+    ],
+    [
+      "YOU CAN DO IT!",
+      "ТЫ СМОЖЕШЬ!"
+    ],
+    [
+      "YOU COMPLETED THE GODS' SAGA STORY MODE! The true hero everyone needed!",
+      "ТЫ ПРОШЁЛ СЮЖЕТНЫЙ РЕЖИМ «САГА О БОГАХ»! Ты стал настоящим героем, который был всем нужен!"
+    ],
+    [
+      "YOU DASTARD! I'M GOING TO… hold on, are you showing mercy? Did I catch that correctly?",
+      "ТЫ, МЕРЗАВЕЦ! Я ТЕБЯ СЕЙЧАС... Погоди, ты проявляешь милосердие? Я правильно понял?"
+    ],
+    [
+      "YOU FOUND IT! Grandpa's bracelet…thank you so much!",
+      "ТЫ ЕГО НАШЁЛ! Дедушкин браслет... огромное тебе спасибо!"
+    ],
+    [
+      "YOU FUCKING RAT…",
+      "ТЫ, ЧЁРТОВА КРЫСА..."
+    ],
+    [
+      "YOU HAVE OUR HEARTS!",
+      "ТЫ ЗАВОЕВАЛ НАШИ СЕРДЦА!"
+    ],
+    [
+      "YOU HAVE SUMMONED SHONLENG!",
+      "ТЫ ПРИЗВАЛ ШЕН ЛОНГА!"
+    ],
+    [
+      "YOU LOST!? Our deal's off, I'm selling this Dragon Radar and getting out of here.",
+      "ТЫ ПРОИГРАЛ!? Наша сделка отменяется. Я продаю этот радар дракона и убираюсь отсюда."
+    ],
+    [
+      "YOU MOT FU...",
+      "ТЫ, СУКИ..."
+    ],
+    [
+      "YOU WON?",
+      "ТЫ ПОБЕДИЛ?"
+    ],
+    [
+      "YOU!",
+      "ТЫ!"
+    ],
+    [
+      "YOU!!!! You have been summoned to the GRAND TOURNAMENT OF HEROES that takes place once every 10,000 years. A tournament that brings together the greatest heroes in the whole world.",
+      "ТЫ!!!! Тебя пригласили на ВЕЛИКИЙ ТУРНИР ГЕРОЕВ, который проводится раз в 10 000 лет. Турнир, собирающий величайших героев со всего мира."
+    ],
+    [
+      "YOU'RE HERE!!!!",
+      "ТЫ ЗДЕСЬ!!!!"
+    ],
+    [
+      "YOU'RE OUR HERO",
+      "ТЫ НАШ ГЕРОЙ"
+    ],
+    [
+      "YOU??!! Quick! Hide in the city sewers before someone sees you... I'm making a lot of money with smuggling, you can't get caught.",
+      "ТЫ??!! Быстрее! Прячься в городской канализации, пока тебя никто не увидел... Я много зарабатываю на контрабанде, тебя не должны поймать."
+    ],
+    [
+      "YOUR CURTAIN CALL COMES!!!!",
+      "ТВОЙ ВЫХОД НА ПОКЛОН!!!!"
+    ],
+    [
+      "YOUR EARNINGS",
+      "ТВОЙ ЗАРАБОТОК"
+    ],
+    [
+      "YOUR EXISTING SAVE WILL BE LOST!",
+      "ТВОЁ ТЕКУЩЕЕ СОХРАНЕНИЕ БУДЕТ ПОТЕРЯНО!"
+    ],
+    [
+      "YOUR HERO NAME:",
+      "ИМЯ ТВОЕГО ГЕРОЯ:"
+    ],
+    [
+      "YOUR HOUSE",
+      "ТВОЙ ДОМ"
     ]
   ]
 }
