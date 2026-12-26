@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 2205,
+  "translated_entries": 2255,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -8824,6 +8824,206 @@
     [
       "I saw that guard on dark souls",
       "Я видел этого стражника в Dark Souls."
+    ],
+    [
+      "I see a dark room! You're sitting right in the middle and your eyes don't stop bleeding. You were cursed!",
+      "Я вижу тёмную комнату! Ты сидишь прямо посередине, и из твоих глаз не перестаёт течь кровь. Ты проклят!"
+    ],
+    [
+      "I see a dwarf hair stuck to your armor—no need to explain how that happened.",
+      "Я вижу гномий волос, застрявший в твоей броне. Не нужно объяснять, как это произошло."
+    ],
+    [
+      "I see children running around, robots taming humans and homosexual giants playing with dolls, you are one of them.",
+      "Я вижу бегающих детей, роботов, приручающих людей, и великанов-геев, играющих в куклы. Ты один из них."
+    ],
+    [
+      "I see several people gathered in an arena for a festival, but it seems like they are all sacrifices.",
+      "Я вижу множество людей, собравшихся на арене ради фестиваля, но, похоже, все они — жертвы."
+    ],
+    [
+      "I see several people gathered in an arena for a festival, but it seems that they are all sacrifices.",
+      "Я вижу множество людей, собравшихся на арене ради фестиваля, но, похоже, все они — жертвы."
+    ],
+    [
+      "I see spirits.",
+      "Я вижу духов."
+    ],
+    [
+      "I see... a full table, food and drink for everyone. Will you be the next King?",
+      "Я вижу... накрытый стол, еду и напитки для всех. Станешь ли ты следующим королём?"
+    ],
+    [
+      "I see...hmmm....a lot of BLOOD....an ARENA....and several SACRIFICES...a CHALICE.",
+      "Я вижу... хммм... МНОГО КРОВИ... АРЕНУ... МНОЖЕСТВО ЖЕРТВ... ЧАШУ."
+    ],
+    [
+      "I sense you lurking. How about joining me instead of playing hide-and-seek?",
+      "Я чувствую, что ты притаился. Может, присоединишься ко мне вместо игры в прятки?"
+    ],
+    [
+      "I should be at a bar right now",
+      "Сейчас я должен быть в баре."
+    ],
+    [
+      "I should be in heaven with dwarf girls pouring orange juice on me...",
+      "Я должен быть в раю, где девушки-гномы поливают меня апельсиновым соком..."
+    ],
+    [
+      "I should teach you a lesson, but we need as much help as possible now.",
+      "Я должен бы преподать тебе урок, но сейчас нам нужна любая помощь."
+    ],
+    [
+      "I sleep in my underwear.",
+      "Я сплю в нижнем белье."
+    ],
+    [
+      "I slept for 3 centuries and now I can't find my mother, did you see her around?",
+      "Я проспал три столетия и теперь не могу найти маму. Ты не видел её поблизости?"
+    ],
+    [
+      "I smell dead people... maybe some of your followers are dead.",
+      "Я чую мертвецов... Может, некоторые из твоих последователей погибли."
+    ],
+    [
+      "I somehow knew it... That utterly useless Mountain never gets things right.",
+      "Я почему-то так и знал... Этот никчёмный Горный великан вечно всё портит."
+    ],
+    [
+      "I spoke with the Father and he's given you a green light to Heaven. Do you know the way?",
+      "Я поговорил с Отцом, и он разрешил тебе попасть в Рай. Ты знаешь дорогу?"
+    ],
+    [
+      "I still remember the days when I was flesh and blood, just like you.",
+      "Я до сих пор помню времена, когда был из плоти и крови, как и ты."
+    ],
+    [
+      "I stole a life potion. Would you like to buy it?",
+      "Я украл зелье жизни. Не хочешь купить его?"
+    ],
+    [
+      "I sure hope so…",
+      "Очень на это надеюсь..."
+    ],
+    [
+      "I swear I won't tell a word, but only if you promise to take me with you.",
+      "Клянусь, я никому ни слова не скажу, но только если ты пообещаешь взять меня с собой."
+    ],
+    [
+      "I swore it was the cow",
+      "Клянусь, это была корова."
+    ],
+    [
+      "I think I goonna throw up…",
+      "Кажется, меня сейчас вырвет..."
+    ],
+    [
+      "I think I know this guys",
+      "Кажется, я знаю этих ребят."
+    ],
+    [
+      "I think I owe you an explanation, right? We're a team, and we don't keep secrets from each other.",
+      "Думаю, я должен тебе кое-что объяснить, верно? Мы команда и не должны ничего скрывать друг от друга."
+    ],
+    [
+      "I think I'd better go walking. I'm afraid we might run into pirates on the way.",
+      "Пожалуй, я лучше пойду пешком. Боюсь, по пути мы можем столкнуться с пиратами."
+    ],
+    [
+      "I think I'll try the other fruit now, but first I need to drink away my sorrows. Got any spare coins?",
+      "Думаю, теперь попробую другой фрукт, но сначала мне нужно залить горе выпивкой. Не найдётся лишних монет?"
+    ],
+    [
+      "I think he likes sausage",
+      "Кажется, ему нравится колбаса."
+    ],
+    [
+      "I think if I had a kid, they wouldn't give me as much trouble as you...",
+      "Думаю, даже собственный ребёнок доставлял бы мне меньше хлопот, чем ты..."
+    ],
+    [
+      "I think in the end I will die without hearing from him. Maybe when I become a spirit I will look for him.",
+      "Боюсь, в итоге я умру, так и не получив от него вестей. Может, когда стану духом, отправлюсь на его поиски."
+    ],
+    [
+      "I think so too, too bad that this is not possible.",
+      "Я тоже так думаю. Жаль, что это невозможно."
+    ],
+    [
+      "I think something really bad happened to him",
+      "Думаю, с ним случилось что-то очень плохое."
+    ],
+    [
+      "I think the Blacksmith is gay too!",
+      "Кажется, кузнец тоже гей!"
+    ],
+    [
+      "I think we better wait a little longer, I'm still ashamed.",
+      "Думаю, нам лучше подождать ещё немного. Мне всё ещё стыдно."
+    ],
+    [
+      "I think you are. Don't do anything stupid or else you're the one I'm going to execute.",
+      "Думаю, да. Не делай глупостей, иначе казню именно тебя."
+    ],
+    [
+      "I think you're mixing up the turtles. But I found a glitch in the Matrix and discovered my true name.",
+      "Кажется, ты путаешь черепах. Но я нашёл сбой в Матрице и узнал своё настоящее имя."
+    ],
+    [
+      "I thought I'd be good-looking once the Goddess of Beauty died, but it looks like I was born unattractive after all.",
+      "Я думал, что стану красавцем после смерти Богини Красоты, но, похоже, я просто родился непривлекательным."
+    ],
+    [
+      "I thought so, I wouldn't trust me either...",
+      "Так я и думал. Я бы и сам себе не доверял..."
+    ],
+    [
+      "I thought we were friends!",
+      "Я думал, мы друзья!"
+    ],
+    [
+      "I thought you wanted to talk to him. But either way, just walk straight ahead and you'll find him.",
+      "Я думал, ты хотел с ним поговорить. В любом случае просто иди прямо, и ты его найдёшь."
+    ],
+    [
+      "I thought you were going to participate... Here, have some of my milk, mermaids can't drink from their own.",
+      "Я думал, ты собирался участвовать... На, попробуй моего молока. Русалки не могут пить собственное."
+    ],
+    [
+      "I told you, sparing me was the best decision of your life!",
+      "Я же говорил, что пощадить меня было лучшим решением в твоей жизни!"
+    ],
+    [
+      "I told you, we're immortal now.",
+      "Я же говорил, теперь мы бессмертны."
+    ],
+    [
+      "I took an oath when I became a guard; I can't say anything!",
+      "Когда я стал стражником, я дал клятву. Я ничего не могу сказать!"
+    ],
+    [
+      "I tried it, but it tastes sour. Fancy a bite?",
+      "Я попробовал, но оно кислое на вкус. Хочешь кусочек?"
+    ],
+    [
+      "I trust this guy! he can save us",
+      "Я доверяю этому парню! Он может нас спасти."
+    ],
+    [
+      "I used to be an adventurer like you, but now I just want to open my own bar and get drunk every day. Wouldn't you make my dream come true?  But I need some gold coins.",
+      "Раньше я тоже был искателем приключений, как и ты, но теперь хочу лишь открыть собственный бар и напиваться каждый день. Не поможешь осуществить мою мечту? Но мне нужны золотые монеты."
+    ],
+    [
+      "I used to go hunting every day, but due to the recent attacks it got very dangerous. Monsters are everywhere! Just a hero can save us now.",
+      "Раньше я каждый день ходил на охоту, но из-за недавних нападений это стало слишком опасно. Монстры повсюду! Теперь нас может спасти только герой."
+    ],
+    [
+      "I waaant to drink a beeer!",
+      "Я хочууу выпить пииива!"
+    ],
+    [
+      "I want a beer",
+      "Я хочу пива"
     ]
   ]
 }
