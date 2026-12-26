@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 5448,
+  "translated_entries": 5498,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -21796,6 +21796,206 @@
     [
       "hakuna matata",
       "Хакуна матата"
+    ],
+    [
+      "hallowed be your name",
+      "Да святится имя Твоё"
+    ],
+    [
+      "happy family",
+      "Счастливая семья"
+    ],
+    [
+      "happy for him",
+      "Рад за него"
+    ],
+    [
+      "has anyone ever ridden a dragon?",
+      "Кто-нибудь когда-нибудь оседлывал дракона?"
+    ],
+    [
+      "has anyone seen dwarf orc?",
+      "Кто-нибудь видел гнома-орка?"
+    ],
+    [
+      "hate reading",
+      "Ненавижу читать"
+    ],
+    [
+      "hdsihadsdj",
+      "hdsihadsdj"
+    ],
+    [
+      "he abandoned the people, coward",
+      "Он бросил народ, трус."
+    ],
+    [
+      "he deserves to die",
+      "Он заслуживает смерти."
+    ],
+    [
+      "he discovered himself",
+      "Он познал себя."
+    ],
+    [
+      "he has a bigger sword",
+      "У него меч побольше."
+    ],
+    [
+      "he has a boyfriend?",
+      "У него есть парень?"
+    ],
+    [
+      "he is among us!",
+      "Он среди нас!"
+    ],
+    [
+      "he looks very suspicious",
+      "Он выглядит очень подозрительно."
+    ],
+    [
+      "he must be a berserker",
+      "Должно быть, он берсерк."
+    ],
+    [
+      "he must be a sayajin",
+      "Должно быть, он сайян."
+    ],
+    [
+      "he must be waiting for someone",
+      "Должно быть, он кого-то ждёт."
+    ],
+    [
+      "he must have pissed on the cross",
+      "Должно быть, он помочился на крест."
+    ],
+    [
+      "he needs a healer",
+      "Ему нужен целитель."
+    ],
+    [
+      "he stole the ruby stone",
+      "Он украл рубиновый камень."
+    ],
+    [
+      "he wants to be a warrior too",
+      "Он тоже хочет стать воином."
+    ],
+    [
+      "he'll not be a hero, look at him",
+      "Из него не выйдет герой, только посмотри на него."
+    ],
+    [
+      "he's a paladin",
+      "Он паладин."
+    ],
+    [
+      "he's after all your gold",
+      "Он охотится за всем твоим золотом."
+    ],
+    [
+      "he's lost",
+      "Он заблудился."
+    ],
+    [
+      "he's not a normal human",
+      "Он не обычный человек."
+    ],
+    [
+      "he's not gay, sadGE",
+      "Он не гей, SadGE"
+    ],
+    [
+      "he's not the royal knight of Grimar?",
+      "Разве он не королевский рыцарь Гримара?"
+    ],
+    [
+      "he's strong, invite him to your party",
+      "Он силён, пригласи его в свою группу."
+    ],
+    [
+      "he's the strongest hero",
+      "Он сильнейший герой."
+    ],
+    [
+      "he's the thief",
+      "Он вор."
+    ],
+    [
+      "heeelp him",
+      "Помоги-и-ите ему"
+    ],
+    [
+      "heelp him",
+      "Помоги ему"
+    ],
+    [
+      "heelp him!",
+      "Помоги ему!"
+    ],
+    [
+      "hello girl",
+      "Привет, девочка"
+    ],
+    [
+      "help him",
+      "Помоги ему"
+    ],
+    [
+      "help him shave",
+      "Помоги ему побриться"
+    ],
+    [
+      "hero is dead",
+      "Герой мёртв"
+    ],
+    [
+      "hero tournament",
+      "Турнир героев"
+    ],
+    [
+      "hes a fake one",
+      "Он самозванец."
+    ],
+    [
+      "he’ll attack our village!",
+      "Он нападёт на нашу деревню!"
+    ],
+    [
+      "he’s afraid",
+      "Он боится."
+    ],
+    [
+      "he’s not a mage",
+      "Он не маг."
+    ],
+    [
+      "he’s on fire!",
+      "Он горит!"
+    ],
+    [
+      "he’s responsible for the attacks, I know that!",
+      "Он ответственен за нападения, я это знаю!"
+    ],
+    [
+      "he’s so short",
+      "Он такой низкий."
+    ],
+    [
+      "hhahahah",
+      "Хахахаха"
+    ],
+    [
+      "hire him",
+      "Нанять его"
+    ],
+    [
+      "his body is burned",
+      "Его тело обожжено."
+    ],
+    [
+      "his strength exceeeds 44.000",
+      "Его сила превышает 44 000."
     ]
   ]
 }
