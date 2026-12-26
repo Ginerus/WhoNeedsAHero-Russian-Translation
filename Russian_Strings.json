@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 1605,
+  "translated_entries": 1655,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -6424,6 +6424,206 @@
     [
       "HAHAHAHA",
       "ХА-ХА-ХА-ХА"
+    ],
+    [
+      "HAHAHAHA! It's an explosive scroll! Quick, grab his coins that fell on the ground!",
+      "ХА-ХА-ХА! Это взрывной свиток! Скорее, забирай монеты, которые он обронил!"
+    ],
+    [
+      "HAHAHAHAAH",
+      "ХА-ХА-ХА-ХА"
+    ],
+    [
+      "HAHAHAHAHA",
+      "ХА-ХА-ХА-ХА-ХА"
+    ],
+    [
+      "HAHAha",
+      "ХА-ХА-ха"
+    ],
+    [
+      "HAIR COLOR:",
+      "ЦВЕТ ВОЛОС:"
+    ],
+    [
+      "HAIR STYLE:",
+      "ПРИЧЁСКА:"
+    ],
+    [
+      "HALT!?! Cutting the line? Don’t you dare.",
+      "СТОЙ!?! Лезешь без очереди? Даже не думай."
+    ],
+    [
+      "HANG ON! Not yet.........let me pray and talk to God first.",
+      "ПОГОДИ! Ещё нет.........Дай мне сначала помолиться и поговорить с Богом."
+    ],
+    [
+      "HAhaHHA",
+      "Ха-ХА-ХА"
+    ],
+    [
+      "HE QUIT",
+      "ОН СДАЛСЯ"
+    ],
+    [
+      "HE STOLE THE RUBY STONE",
+      "ОН УКРАЛ РУБИН"
+    ],
+    [
+      "HEADS! Dang, I lost... But, fair is fair.",
+      "ОРЁЛ! Чёрт, я проиграл... Что ж, спор есть спор."
+    ],
+    [
+      "HELP",
+      "ПОМОГИТЕ"
+    ],
+    [
+      "HELP! A beautiful and busty elven woman is being attacked by rats! I tried to save her, but I couldn't! You need to save her!",
+      "ПОМОГИТЕ! На красивую пышногрудую эльфийку напали крысы! Я пытался её спасти, но не смог! Ты должен ей помочь!"
+    ],
+    [
+      "HELP! I'VE BEEN TURNED INTO A SIGN",
+      "ПОМОГИТЕ! МЕНЯ ПРЕВРАТИЛИ В УКАЗАТЕЛЬ"
+    ],
+    [
+      "HERO HERO CLICKER",
+      "HERO HERO CLICKER"
+    ],
+    [
+      "HERO RANKING",
+      "РЕЙТИНГ ГЕРОЕВ"
+    ],
+    [
+      "HERO SLAYER",
+      "УБИЙЦА ГЕРОЕВ"
+    ],
+    [
+      "HEY ADVENTURER, QUICK, WE NEED YOUR HELP. The princess went shopping and did not come back. It looks like the monsters have kidnapped her, we need to find her!",
+      "ЭЙ, ИСКАТЕЛЬ ПРИКЛЮЧЕНИЙ, СКОРЕЕ, НАМ НУЖНА ТВОЯ ПОМОЩЬ! Принцесса отправилась за покупками и не вернулась. Похоже, монстры похитили её. Нам нужно её найти!"
+    ],
+    [
+      "HEY THERE! STOP! Due to recent attacks, outsiders are not allowed into the city.",
+      "ЭЙ, ТЫ! СТОЙ! Из-за недавних нападений чужакам запрещено входить в город."
+    ],
+    [
+      "HITMONLEE",
+      "ХИТМОНЛИ"
+    ],
+    [
+      "HMMMMMMM",
+      "ХММММММ"
+    ],
+    [
+      "HOLY FUCK",
+      "ЧЁРТ ПОБЕРИ"
+    ],
+    [
+      "HOLY FUCK IM LOVE",
+      "ЧЁРТ ВОЗЬМИ, Я ВЛЮБЛЁН"
+    ],
+    [
+      "HOLY SHIT",
+      "ВОТ ЧЁРТ"
+    ],
+    [
+      "HOW IS THIS POSSIBLE? A divine being shouldn't struggle against a mere mortal.",
+      "КАК ЭТО ВОЗМОЖНО? Божественное существо не должно испытывать трудностей в борьбе с простым смертным."
+    ],
+    [
+      "HOW IS THIS POSSIBLE? A divine being shouldn't struggle to defeat a mere mortal.",
+      "КАК ЭТО ВОЗМОЖНО? Божественное существо не должно испытывать трудностей, побеждая простого смертного."
+    ],
+    [
+      "HOW SHE MARRIED HIM? LOOK AT HIM",
+      "КАК ОНА ВЫШЛА ЗА НЕГО ЗАМУЖ? ТЫ ТОЛЬКО ПОСМОТРИ НА НЕГО!"
+    ],
+    [
+      "HOW?",
+      "КАК?"
+    ],
+    [
+      "HOW? How is it possible???? A knight cannot use Fire Magic! I need to report this to my superiors ...",
+      "КАК? Как такое возможно???? Рыцарь не может пользоваться магией огня! Я должен доложить об этом начальству..."
+    ],
+    [
+      "HUGE FAILURE",
+      "ГРАНДИОЗНЫЙ ПРОВАЛ"
+    ],
+    [
+      "HUGE SUCCESS",
+      "ГРАНДИОЗНЫЙ УСПЕХ"
+    ],
+    [
+      "HUMAN!!!",
+      "ЧЕЛОВЕК!!!"
+    ],
+    [
+      "Ha, caught one! Here, take a bite.",
+      "Ха, поймал одного! На, попробуй."
+    ],
+    [
+      "Had a change of heart? You're bringin' me along now?",
+      "Передумал? Теперь возьмёшь меня с собой?"
+    ],
+    [
+      "Hades",
+      "Аид"
+    ],
+    [
+      "Haha ok ok",
+      "Ха-ха, ладно, ладно."
+    ],
+    [
+      "Haha!",
+      "Ха-ха!"
+    ],
+    [
+      "Hairless Rat",
+      "Бесшёрстная крыса"
+    ],
+    [
+      "Hand it over or I'll stab ya!",
+      "Отдавай, или я тебя пырну!"
+    ],
+    [
+      "Hand over that ancient document, the one you folks call \"ancient\"!",
+      "Отдай тот древний документ, который вы тут называете «древним»!"
+    ],
+    [
+      "Handmade Soap",
+      "Мыло ручной работы"
+    ],
+    [
+      "Handsome Orc n Drunk man's wife ",
+      "Красивый орк и жена пьяницы "
+    ],
+    [
+      "Happy to see you haven't strayed. The Big Man Upstairs will be proud. ",
+      "Рад видеть, что ты не сбился с пути. Господь на небесах будет тобой гордиться. "
+    ],
+    [
+      "Hard work is honorable, you know?",
+      "Тяжёлый труд достоин уважения, знаешь ли?"
+    ],
+    [
+      "Hardwood Floor",
+      "Пол из твёрдой древесины"
+    ],
+    [
+      "Harem Owner",
+      "Владелец гарема"
+    ],
+    [
+      "Has anyone ever sniffed a panty?",
+      "Кто-нибудь когда-нибудь нюхал трусики?"
+    ],
+    [
+      "Has this been accomplished by anyone?",
+      "Кому-нибудь удалось это сделать?"
+    ],
+    [
+      "Have I mentioned? I know a lot about you...",
+      "Я уже говорил? Я многое о тебе знаю..."
     ]
   ]
 }
