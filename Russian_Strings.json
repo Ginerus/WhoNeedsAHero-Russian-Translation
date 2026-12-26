@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 4457,
+  "translated_entries": 4507,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -17832,6 +17832,206 @@
     [
       "Unable to load your saved data in the Cloud. Check your internet and restart the game again.",
       "Не удалось загрузить сохранённые данные из облака. Проверь подключение к интернету и перезапусти игру."
+    ],
+    [
+      "If you wish to continue, you may lose your saved data in the cloud. Do you want to continue anyway?",
+      "Если продолжишь, ты можешь потерять сохранённые данные в облаке. Всё равно хочешь продолжить?"
+    ],
+    [
+      "Uncover the secret of eternity",
+      "Раскрыть секрет вечности"
+    ],
+    [
+      "Undefeated Boxer Cactus",
+      "Непобеждённый кактус-боксёр"
+    ],
+    [
+      "Unfortunately I have no money to pay you right now, but I promise that one day I will. (Bye fool).",
+      "К сожалению, сейчас у меня нет денег, чтобы заплатить тебе, но обещаю, однажды я это сделаю. (Пока, дурачок.)"
+    ],
+    [
+      "Unfortunately the game ends here, all the characters went to bed, they are tired. ",
+      "К сожалению, на этом игра заканчивается: все персонажи пошли спать, они устали. "
+    ],
+    [
+      "Unfortunately you are not a Dwarf and cannot enter. Not for now. <color=green>(+5 LIFE permanently.)</color>",
+      "К сожалению, ты не гном и не можешь войти. По крайней мере, пока. <color=green>(Навсегда: +5 к ЖИЗНИ.)</color>"
+    ],
+    [
+      "Unfortunately, I can't let you pass. You mind backing up If I ask politely?",
+      "К сожалению, я не могу тебя пропустить. Не мог бы ты отойти, если я вежливо попрошу?"
+    ],
+    [
+      "Unicorn",
+      "Единорог"
+    ],
+    [
+      "United we are stronger! It's a shame we're the last 4 of our race! IT'S WIN OR WIN!",
+      "Вместе мы сильнее! Жаль только, что нас осталось всего четверо! ПОБЕДА ИЛИ ПОБЕДА!"
+    ],
+    [
+      "Unknown Relic",
+      "Неизвестная реликвия"
+    ],
+    [
+      "Unlimited history",
+      "Неограниченная история"
+    ],
+    [
+      "Unshackle me, and we can reign supreme together! Be swift, guards are on their way!",
+      "Освободи меня, и мы вместе будем править миром! Поторопись, стражники уже идут!"
+    ],
+    [
+      "Up for a drink or ten?",
+      "Не хочешь пропустить стаканчик-другой? Или десять?"
+    ],
+    [
+      "Up for a little sword tango?",
+      "Не хочешь немного потанцевать на мечах?"
+    ],
+    [
+      "Upgrade your dwarf to increase how much he can mine offline.",
+      "Улучши своего гнома, чтобы увеличить объём добычи в шахте в офлайне."
+    ],
+    [
+      "Upgrade your dwarf to increase how much he mines while on his journey.",
+      "Улучши своего гнома, чтобы он добывал больше ресурсов во время путешествия."
+    ],
+    [
+      "Upside Down",
+      "Вверх ногами"
+    ],
+    [
+      "Us?",
+      "Нас?"
+    ],
+    [
+      "Use Fire Ball",
+      "Использовать Огненный шар"
+    ],
+    [
+      "Used for performing invocation rituals. You ain't up to no good, are ya?",
+      "Используется для проведения ритуалов призыва. Ты ведь не задумал ничего плохого, а?"
+    ],
+    [
+      "VISIT STORE",
+      "ПОСЕТИТЬ МАГАЗИН"
+    ],
+    [
+      "Vacationing Demon King",
+      "Король демонов в отпуске"
+    ],
+    [
+      "Vegan Sharktopus",
+      "Веганский акулосьминог"
+    ],
+    [
+      "Vegeta is the only good dad in DBZ FACTS",
+      "Вегета — единственный хороший отец в DBZ. ЭТО ФАКТ."
+    ],
+    [
+      "Veldor",
+      "Велдор"
+    ],
+    [
+      "Veldor Flag",
+      "Флаг Велдора"
+    ],
+    [
+      "Vengeance, such a good feeling! Don't you agree?",
+      "Месть — такое приятное чувство! Ты не согласен?"
+    ],
+    [
+      "Very suspicious",
+      "Очень подозрительно"
+    ],
+    [
+      "Very very well, you have passed the first lesson.",
+      "Очень хорошо, ты прошёл первый урок."
+    ],
+    [
+      "Very well! You already destroyed the first totem, now there are only two left. NOW MOVE!!!!! We don't have time!",
+      "Отлично! Ты уже уничтожил первый тотем, осталось всего два. А ТЕПЕРЬ ДВИГАЙСЯ!!!!! У нас нет времени!"
+    ],
+    [
+      "Very well. I'll inform daddy and banish him.",
+      "Хорошо. Я сообщу папочке и изгоню его."
+    ],
+    [
+      "Very well. I'll inform the other guards not to let him back into the Kingdom.",
+      "Хорошо. Я предупрежу остальных стражников, чтобы они больше не пускали его в королевство."
+    ],
+    [
+      "Very well...",
+      "Очень хорошо..."
+    ],
+    [
+      "Very, very old bracelet, but very well taken care of. Wouldn't it be the Merchant's bracelet? It must be worth a fortune!",
+      "Очень-очень старый браслет, но за ним хорошо ухаживали. Неужели это браслет торговца? Он должен стоить целое состояние!"
+    ],
+    [
+      "Victory is yours! The mightiest foe of all universes lies defeated. Before you play the savior, you pause, deep in thought: Your saga unfolds in your mind's eye, cinematic. The once naked, feeble wanderer with nothing but a stick triumphed against all odds, rising as the hero. Or rather, the ultimate god, meant to shepherd the 10 universes.",
+      "Победа за тобой! Сильнейший враг всех вселенных повержен. Прежде чем выступить в роли спасителя, ты останавливаешься и погружаешься в размышления. В твоём воображении разворачивается целая кинематографичная сага: некогда голый и слабый странник с одной лишь палкой вопреки всему одержал победу и стал героем. Вернее, Верховным богом, которому суждено вести за собой десять вселенных."
+    ],
+    [
+      "Virgin Elf Tear",
+      "Слеза девственной эльфийки"
+    ],
+    [
+      "Virgo",
+      "Дева"
+    ],
+    [
+      "Volcano",
+      "Вулкан"
+    ],
+    [
+      "Vomit",
+      "Рвота"
+    ],
+    [
+      "W-WE WERE FRI-FRIE-ENDS? No one can pass, I protect the room!!!??!!",
+      "МЫ... МЫ БЫЛИ ДРУ... ДРУЗЬЯМИ? Никто не пройдёт, я охраняю эту комнату!!!??!!"
+    ],
+    [
+      "WAAAAAAAAAR",
+      "ВОЙНААААА"
+    ],
+    [
+      "WAIT, HUMAN!",
+      "ПОГОДИ, ЧЕЛОВЕК!"
+    ],
+    [
+      "WE ARE!",
+      "МЫ — ЭТО ОН!"
+    ],
+    [
+      "WE BELIEVE",
+      "МЫ ВЕРИМ"
+    ],
+    [
+      "WE LOVE YOU!",
+      "МЫ ЛЮБИМ ТЕБЯ!"
+    ],
+    [
+      "WE NEED HIM",
+      "ОН НАМ НУЖЕН"
+    ],
+    [
+      "WE TRUST YOU",
+      "МЫ ТЕБЕ ДОВЕРЯЕМ"
+    ],
+    [
+      "WE'RE PLANNING A COUP, TO TAKE OVER THE KINGDOM!",
+      "МЫ ГОТОВИМ ПЕРЕВОРОТ, ЧТОБЫ ЗАХВАТИТЬ КОРОЛЕВСТВО!"
+    ],
+    [
+      "WE'RE SCREWED",
+      "НАМ КОНЕЦ"
+    ],
+    [
+      "WEAPONS",
+      "ОРУЖИЕ"
     ]
   ]
 }
