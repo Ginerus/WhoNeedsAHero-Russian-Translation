@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 4108,
+  "translated_entries": 4158,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -16436,6 +16436,206 @@
     [
       "Thank you so much adventurer!",
       "Огромное спасибо, искатель приключений!"
+    ],
+    [
+      "Thank you so much. You should be the King, I'd scrub your back whenever you wanted.",
+      "Огромное спасибо. Ты должен стать королём — я бы тёр тебе спину всякий раз, когда пожелаешь."
+    ],
+    [
+      "Thank you sooo much adventurer!",
+      "Огромное спасибо, искатель приключений!"
+    ],
+    [
+      "Thank you sooo much, now I just need to find out where she was buried.",
+      "Огромное спасибо! Теперь мне осталось лишь выяснить, где её похоронили."
+    ],
+    [
+      "Thank you very much. See you! ",
+      "Большое спасибо. До встречи! "
+    ],
+    [
+      "Thank you! Here, take these gold coins as proof of our friendship.",
+      "Спасибо! Вот, возьми эти золотые монеты в знак нашей дружбы."
+    ],
+    [
+      "Thank you! Hope you like the new armor and sword.",
+      "Спасибо! Надеюсь, тебе понравятся новые броня и меч."
+    ],
+    [
+      "Thank you! Hurry up, it's right there!",
+      "Спасибо! Поторопись, это прямо там!"
+    ],
+    [
+      "Thank you! I bless you! But it's still not enough for the wealth of the depths to be yours!",
+      "Спасибо! Благословляю тебя! Но этого всё ещё недостаточно, чтобы богатства морских глубин стали твоими!"
+    ],
+    [
+      "Thank you, I hope to see you again. Btw, the main city is just ahead. See you around!",
+      "Спасибо, надеюсь, мы ещё увидимся. Кстати, главный город прямо впереди. До встречи!"
+    ],
+    [
+      "Thank you, I'm going to buy now!",
+      "Спасибо, сейчас пойду покупать!"
+    ],
+    [
+      "Thank you, adventurer, for finding the prisoner that escaped and helping us to arrest him again. The Kingdom is indebted to you!",
+      "Спасибо тебе, искатель приключений, что нашёл сбежавшего заключённого и помог нам снова его арестовать. Королевство у тебя в долгу!"
+    ],
+    [
+      "Thank you, adventurer. If it weren't for you, I don't know what would become of that beautiful girl, in the last few days the kingdom has suffered several attacks.",
+      "Спасибо, искатель приключений. Если бы не ты, не знаю, что стало бы с той прекрасной девушкой. В последние дни королевство пережило несколько нападений."
+    ],
+    [
+      "Thank you, human!",
+      "Спасибо тебе, человек!"
+    ],
+    [
+      "Thank you, that dragon was really scary!",
+      "Спасибо! Тот дракон и правда был страшным!"
+    ],
+    [
+      "Thank yu... ic!",
+      "Спаси... ик!"
+    ],
+    [
+      "Thanks a bunch. I'm on a mission to locate my cousin Mimic, his folks are pretty worried.",
+      "Огромное спасибо. Я ищу своего кузена Мимика, его родные очень волнуются."
+    ],
+    [
+      "Thanks for backing me, hero! Wishing you all the best!!! I'll keep grinding to pump out more content for the game.",
+      "Спасибо, что поддерживаешь меня, герой! Желаю тебе всего наилучшего!!! Я продолжу усердно работать над новым контентом для игры."
+    ],
+    [
+      "Thanks for the support, my Hero. I wish you all the best! ....Awww.. and before I go back to the future, did you like the game?",
+      "Спасибо за поддержку, мой герой. Желаю тебе всего наилучшего! ...О-о-о... И прежде чем я вернусь в будущее, скажи: тебе понравилась игра?"
+    ],
+    [
+      "Thanks to you I have achieved my perfect form. If you want, you can join the demon's clan.",
+      "Благодаря тебе я достиг совершенной формы. Если хочешь, можешь вступить в клан демонов."
+    ],
+    [
+      "Thanks to your fame, the number of people who frequent the bar has increased. I would like to share some of the profit with you.",
+      "Благодаря твоей славе в бар стало приходить больше посетителей. Я хотел бы поделиться с тобой частью прибыли."
+    ],
+    [
+      "Thanks to your help, I finally found the relic I was looking for. As a reward, I'll give you these gold coins.",
+      "Благодаря твоей помощи я наконец нашёл реликвию, которую искал. В награду я дам тебе эти золотые монеты."
+    ],
+    [
+      "Thanks! Here take these gold coins!",
+      "Спасибо! Вот, возьми эти золотые монеты!"
+    ],
+    [
+      "Thanks! I knew you'd understand",
+      "Спасибо! Я знал, что ты поймёшь."
+    ],
+    [
+      "Thanks! I promise to be more careful now.",
+      "Спасибо! Обещаю, теперь буду осторожнее."
+    ],
+    [
+      "Thanks, and don't dally. If you're lucky, you might earn a royal foot massage session.",
+      "Спасибо и не задерживайся. Если повезёт, заслужишь сеанс королевского массажа ног."
+    ],
+    [
+      "Thanks, don't tell mom.",
+      "Спасибо, только маме не говори."
+    ],
+    [
+      "Thanks, hero, for always looking out for us.",
+      "Спасибо, герой, что всегда заботишься о нас."
+    ],
+    [
+      "Thanks, the pint-sized person apparently aspires to your level of greatness when he hits puberty!",
+      "Спасибо! Похоже, этот малыш мечтает достичь твоего величия, когда войдёт в подростковый возраст!"
+    ],
+    [
+      "That gave me a fright...",
+      "Вот это меня напугало..."
+    ],
+    [
+      "That individual you’re after? The Forge Master, the Golden Boar itself.",
+      "Тот, кого ты ищешь? Сам Мастер кузни — Золотой кабан."
+    ],
+    [
+      "That nightgown is A LITTLE short dont u think?",
+      "Не кажется ли тебе, что эта ночная рубашка НЕМНОГО коротковата?"
+    ],
+    [
+      "That staff over there, isn't it from Wise Elder? It was... because now it's mine",
+      "Вон тот посох... Разве он не принадлежал Мудрому старейшине? Принадлежал... потому что теперь он мой."
+    ],
+    [
+      "That talking chest told me that you need a boat to go to Kingdom of Veldor. Lucky for you, I have something much better than that.",
+      "Тот говорящий сундук сказал мне, что тебе нужна лодка, чтобы добраться до королевства Велдор. Тебе повезло: у меня есть кое-что гораздо лучше."
+    ],
+    [
+      "That thanks to you the number of attacks has decreased! You should be proud!",
+      "Говорят, благодаря тебе количество нападений уменьшилось! Ты должен гордиться собой!"
+    ],
+    [
+      "That was my plan",
+      "Таков был мой план."
+    ],
+    [
+      "That you are not a warrior, you should be cleaning the stables.",
+      "Ты не воин, тебе следует чистить конюшни."
+    ],
+    [
+      "That's a lie, it's a rumor spread by dogs...",
+      "Это ложь, слухи распускают какие-то псы..."
+    ],
+    [
+      "That's all I remember, I've already sold her diary on the black market.",
+      "Это всё, что я помню. Её дневник я уже продал на чёрном рынке."
+    ],
+    [
+      "That's alright, it takes time.",
+      "Ничего страшного, всему своё время."
+    ],
+    [
+      "That's alright, it takes time. ",
+      "Ничего страшного, всему своё время. "
+    ],
+    [
+      "That's enough for today, goodbye.",
+      "На сегодня хватит. Прощай."
+    ],
+    [
+      "That's intriguing.",
+      "Любопытно."
+    ],
+    [
+      "That's it for me, I quit. Time to embrace my roots and live off the land, chowin' down on grass.",
+      "С меня хватит, я ухожу. Пора вернуться к своим корням и жить на природе, питаясь травой."
+    ],
+    [
+      "That's messed up... Where's my free will?",
+      "Это уже слишком... Где моя свобода воли?"
+    ],
+    [
+      "That's no chicken, it's a Peco Peco",
+      "Это не курица, а Пеко-Пеко."
+    ],
+    [
+      "That's not her true form",
+      "Это не её истинный облик."
+    ],
+    [
+      "That's so weird!",
+      "Как же странно!"
+    ],
+    [
+      "That's why we follow you!",
+      "Вот почему мы следуем за тобой!"
+    ],
+    [
+      "That's why we've got the dragon radar on hand, to pinpoint her exact location.",
+      "Вот почему у нас под рукой радар дракона — он позволяет точно определить её местоположение."
+    ],
+    [
+      "The Bare-Naked Miner Dwarf",
+      "Голый гном-шахтёр"
     ]
   ]
 }
