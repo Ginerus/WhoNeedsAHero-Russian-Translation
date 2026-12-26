@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 3302,
+  "translated_entries": 3352,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -13212,6 +13212,206 @@
     [
       "Now smile...",
       "А теперь улыбнись..."
+    ],
+    [
+      "Now that I have a sword and shield, wouldn't you have a few coins to give me in order to buy better armor?",
+      "Теперь, когда у меня есть меч и щит, не найдётся ли у тебя немного монет, чтобы купить броню получше?"
+    ],
+    [
+      "Now that I'm on the other side, would you like me to discover the truth about the universe? ",
+      "Теперь, когда я по ту сторону, хочешь, чтобы я раскрыл тебе тайны вселенной? "
+    ],
+    [
+      "Now that I'm unemployed, would you like me to reap some souls to increase your power?",
+      "Теперь, когда я безработный, не хочешь, чтобы я собрал несколько душ для увеличения твоей силы?"
+    ],
+    [
+      "Now that I've married the princess, I'm feeling a tad more ambitious. Could I, perhaps, be King of Grimar someday?",
+      "Теперь, когда я женился на принцессе, мои амбиции немного выросли. Может быть, однажды я стану королём Гримара?"
+    ],
+    [
+      "Now that my revenge is complete, I have just one more wish.",
+      "Теперь, когда моя месть свершилась, у меня осталось лишь одно желание."
+    ],
+    [
+      "Now that the bard is dead, it would be a waste to throw it away. Who knows, maybe I can finish the song about dwarf orgies.",
+      "Теперь, когда бард мёртв, выбрасывать это было бы жалко. Кто знает, может, я смогу закончить песню об оргиях гномов."
+    ],
+    [
+      "Now that the portal has been opened, no one else can close the portal that connects our world to the Underworld!",
+      "Теперь, когда портал открыт, никто больше не сможет закрыть проход, соединяющий наш мир с Подземным миром!"
+    ],
+    [
+      "Now that we have access to the underworld, I'm going to try to catch a demon fish. Do they even exist?",
+      "Теперь, когда у нас есть доступ в Подземный мир, я попробую поймать рыбу-демона. Интересно, они вообще существуют?"
+    ],
+    [
+      "Now that we're married, are you ready to see my sword of light??",
+      "Теперь, когда мы женаты, готова увидеть мой меч света??"
+    ],
+    [
+      "Now that we're married... Want to see my panties????",
+      "Теперь, когда мы женаты... Хочешь увидеть мои трусики????"
+    ],
+    [
+      "Now that you are a hero, I would like to build a statue of you and place it in the center of the city. Isn't it an honour?",
+      "Теперь, когда ты герой, я хочу построить твою статую и установить её в центре города. Разве это не честь?"
+    ],
+    [
+      "Now that you are a swordsman, what do you think of me forging a long sword for you? I just need time and a little bit of money. What do you say?",
+      "Теперь, когда ты стал мечником, как насчёт того, чтобы я выковал для тебя длинный меч? Мне лишь нужны время и немного денег. Что скажешь?"
+    ],
+    [
+      "Now that you are also a demon, would you like to see the underworld?",
+      "Теперь, когда ты тоже демон, не хочешь взглянуть на Подземный мир?"
+    ],
+    [
+      "Now that you're my fav disciple, tell me... are you ready to chase enlightenment and grab hold of pure bliss?",
+      "Теперь, когда ты мой любимый ученик, скажи... готов ли ты стремиться к просветлению и обрести истинное блаженство?"
+    ],
+    [
+      "Now that you've reached level 10, it's time to become a swordsman. When you reach level 20 I will talk to you again. See you soon adventurer.",
+      "Теперь, когда ты достиг 10-го уровня, пора стать мечником. Когда достигнешь 20-го уровня, мы поговорим снова. До скорой встречи, искатель приключений."
+    ],
+    [
+      "Now that you've reached level 40, it's time to become the highest class of knights... a LORD. There is nothing else I can do for you now.",
+      "Теперь, когда ты достиг 40-го уровня, пора перейти в высший рыцарский ранг... стать ЛОРДОМ. Больше я ничем не могу тебе помочь."
+    ],
+    [
+      "Now the last test question: Which came first, the chicken or the egg?",
+      "И последний вопрос теста: что появилось раньше — курица или яйцо?"
+    ],
+    [
+      "Now we need to decide your pose, how do you want it to be?",
+      "Теперь нам нужно выбрать твою позу. Какую ты хочешь?"
+    ],
+    [
+      "Now we're going to play Mommy and Daddy, you know?",
+      "А теперь мы поиграем в маму и папу, понимаешь?"
+    ],
+    [
+      "Now ye can cook up a warm and tasty feast fit for a king, or just stuff yer belly like a common peasant.",
+      "Теперь ты можешь приготовить тёплый и вкусный пир, достойный короля, или просто набить брюхо, как обычный крестьянин."
+    ],
+    [
+      "Now you also know how to use fire magic. YOU ARE AWESOME!",
+      "Теперь ты тоже умеешь пользоваться магией огня. ТЫ ПОТРЯСАЮЩИЙ!"
+    ],
+    [
+      "Now you are also a demon. I don't know what the advantage is, maybe get new demon friends.",
+      "Теперь ты тоже демон. Не знаю, в чём преимущество, может, заведёшь новых друзей среди демонов."
+    ],
+    [
+      "Now you know how to tame animals. Animals seem to like you. You are so good that you should try to domesticate a baby dragon.",
+      "Теперь ты умеешь приручать животных. Похоже, они тебя любят. Ты так хорош в этом, что тебе стоит попробовать приручить маленького дракона."
+    ],
+    [
+      "Now you will enter Act 2 (2/2), the last chapter of your story. And as I'm your friend, I'll tell you about it... things are going to heat up from now on.",
+      "Теперь ты перейдёшь ко второму акту (2/2), последней главе своей истории. И, поскольку я твой друг, расскажу тебе о ней... дальше будет жарко."
+    ],
+    [
+      "Now, the Alchemist will be executed publicly.",
+      "Теперь алхимика казнят публично."
+    ],
+    [
+      "Não",
+      "Нет"
+    ],
+    [
+      "OF COURSE NOT! You've mastered the art of theft. That look of yours is that of someone who has already got blood on his hands.",
+      "КОНЕЧНО НЕТ! Ты овладел искусством воровства. У тебя такой вид, будто твои руки уже по локоть в крови."
+    ],
+    [
+      "OFFLINE EARNINGS",
+      "ЗАРАБОТОК В ОФЛАЙНЕ"
+    ],
+    [
+      "OH FUCK IT",
+      "ДА ПОШЛО ОНО ВСЁ"
+    ],
+    [
+      "OH MY GOD! Someone needs to save her. At leeeast my cousin will be able to rest his four legs a little.",
+      "БОЖЕ МОЙ! Кто-нибудь должен её спасти. По крайней мере, мой кузен сможет немного отдохнуть на всех четырёх ногах."
+    ],
+    [
+      "OMEGALUL",
+      "ОМЕГАЛУЛ"
+    ],
+    [
+      "OMG",
+      "О БОЖЕ"
+    ],
+    [
+      "ONEEE PIECE",
+      "ВАН-ПИИИС"
+    ],
+    [
+      "ONLY 6 DAYS LEFT! GEEEET READY!! Your first opponent will be Parge Lenis. Good luck.",
+      "ОСТАЛОСЬ ВСЕГО 6 ДНЕЙ! ГОТОВЬСЯЯЯ!! Твоим первым противником будет Парге Ленис. Удачи."
+    ],
+    [
+      "OOINC OINC! (It looks like someone is selling the baby orc's boar for 2000 gold coins. Should I buy it?)",
+      "ХРЮ-ХРЮ! (Похоже, кто-то продаёт кабана маленького орка за 2000 золотых монет. Может, купить его?)"
+    ],
+    [
+      "OOINC OINC! (It seems to be too fat, it has to lose some weight.)",
+      "ХРЮ-ХРЮ! (Кажется, он слишком толстый. Ему нужно похудеть.)"
+    ],
+    [
+      "OUR HERO",
+      "НАШ ГЕРОЙ"
+    ],
+    [
+      "OVER 9000 THOUSAND???",
+      "БОЛЬШЕ 9000 ТЫСЯЧ???"
+    ],
+    [
+      "O_O",
+      "О_О"
+    ],
+    [
+      "Obviously, both! Think of the demon baby army we could form!",
+      "Разумеется, и то и другое! Только представь, какую армию маленьких демонов мы сможем создать!"
+    ],
+    [
+      "Occasionally I find some leftovers I can use. Who likes wasting, right?",
+      "Иногда мне попадаются остатки, которые можно использовать. Кто любит выбрасывать добро, верно?"
+    ],
+    [
+      "Oddly, mom was supposedly learning to fish with your rod? Strange, I never saw any fish come home.",
+      "Странно, мама вроде бы училась рыбачить на твою удочку? Как-то подозрительно: я ни разу не видел, чтобы она приносила домой рыбу."
+    ],
+    [
+      "Odds are fishy, but let's see what bites.",
+      "Дело попахивает подозрительно, но посмотрим, кто клюнет."
+    ],
+    [
+      "Of course",
+      "Конечно"
+    ],
+    [
+      "Of course not, mermaids don't exist. Are you deaf or something?",
+      "Конечно нет, русалок не существует. Ты что, глухой?"
+    ],
+    [
+      "Of course, it does, we are Him.",
+      "Конечно, существует. Ведь мы и есть Он."
+    ],
+    [
+      "Of course, it wasn't you. You would never be able to defeat them. I was the one who defeated them, the most handsome and strong warrior in the Kingdom. Women love me.",
+      "Конечно, это был не ты. Ты бы никогда не смог их победить. Это сделал я — самый красивый и сильный воин королевства. Женщины меня обожают."
+    ],
+    [
+      "Of course, the first one is on the house! Anything else I can help you with?",
+      "Конечно, первая порция за счёт заведения! Могу я ещё чем-нибудь помочь?"
+    ],
+    [
+      "Off to the Cult gathering as well?",
+      "Тоже направляешься на собрание культа?"
+    ],
+    [
+      "Often, we commit to unfavorable tasks to avoid disappointing others.",
+      "Часто мы берёмся за неприятные дела, лишь бы не разочаровывать других."
     ]
   ]
 }
