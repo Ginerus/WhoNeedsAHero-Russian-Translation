@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 2455,
+  "translated_entries": 2504,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -9824,6 +9824,202 @@
     [
       "I've already been hired, but I always get paid in advance. If I make it out alive, we'll chat again.",
       "Меня уже наняли, но я всегда получаю оплату заранее. Если выживу, ещё поговорим."
+    ],
+    [
+      "I've already told his sister it was you.",
+      "Я уже сказал его сестре, что это сделал ты."
+    ],
+    [
+      "I've always wanted to be a paladin",
+      "Я всегда хотел стать паладином."
+    ],
+    [
+      "I've become a sage, but you've surpassed that to become a Demi-God.",
+      "Я стал мудрецом, но ты превзошёл и это, став полубогом."
+    ],
+    [
+      "I've been searching for this scroll for years, but can't find it amid the chaos.",
+      "Я ищу этот свиток уже много лет, но среди всего этого хаоса никак не могу его найти."
+    ],
+    [
+      "I've been under the weather, probably caught a cold. My milk's gone bad too—care for a taste?",
+      "Я плохо себя чувствую, наверное, простудился. Моё молоко тоже испортилось — не хочешь попробовать?"
+    ],
+    [
+      "I've found the Beast Titan that will catapult us to the skies. Ready for this?",
+      "Я нашёл Титана-Зверя, который подбросит нас к небесам. Готов?"
+    ],
+    [
+      "I've gathered intel on our next God. It seems the Goddess of Beauty awaits us next.",
+      "Я собрал сведения о нашем следующем боге. Похоже, теперь нас ждёт Богиня Красоты."
+    ],
+    [
+      "I've got a magic map showing its picture, wanna see?",
+      "У меня есть волшебная карта с его изображением. Хочешь посмотреть?"
+    ],
+    [
+      "I've got five new haircuts and hair dyes, and you can paint your armor and cape too!",
+      "У меня есть пять новых причёсок и красок для волос. А ещё ты сможешь покрасить броню и плащ!"
+    ],
+    [
+      "I've got it covered! Don't go anywhere.",
+      "Я всё улажу! Никуда не уходи."
+    ],
+    [
+      "I've got it! She's napping on a cloud floating right over our heads! Mystery solved!",
+      "Я понял! Она дремлет на облаке, которое парит прямо над нашими головами! Загадка раскрыта!"
+    ],
+    [
+      "I've got one job: Nod to everything the Queen says. Piece of cake, right?",
+      "У меня всего одна обязанность: кивать на всё, что говорит королева. Проще простого, верно?"
+    ],
+    [
+      "I've got the recipe for the most lethal poison ever—one drop can knock out a giant. Wanna whip some up?",
+      "У меня есть рецепт самого смертоносного яда на свете — одной капли хватит, чтобы вырубить великана. Хочешь приготовить немного?"
+    ],
+    [
+      "I've got this nifty trick: mind reading. And I've been eavesdropping on your thoughts from day one.",
+      "У меня есть занятный трюк — чтение мыслей. И я подслушиваю твои мысли с самого первого дня."
+    ],
+    [
+      "I've got this, resorting to thievery was my backup plan anyway.",
+      "Я сам справлюсь. Воровство всё равно было моим запасным планом."
+    ],
+    [
+      "I've gotta be honest, I can't stand hell no more! And the devil king won't let me out of here.",
+      "Честно говоря, я больше не выношу ад! А Король дьяволов не хочет меня отсюда выпускать."
+    ],
+    [
+      "I've gotten myself lost. Where's the exit?",
+      "Я заблудился. Где выход?"
+    ],
+    [
+      "I've had a rest talking to you, no need to help me. Back to mining I go.",
+      "Мне уже стало легче после разговора с тобой, помогать мне не нужно. Возвращаюсь к работе в шахте."
+    ],
+    [
+      "I've had enough of life up here, it's madness! Even for a monster like me, humans are a bit too much.",
+      "С меня хватит жизни наверху, это безумие! Даже для такого монстра, как я, люди — это уже чересчур."
+    ],
+    [
+      "I've left my treasure stash in the castle; could you loan me some coins for the bill?",
+      "Я оставил свои сокровища в замке. Не одолжишь мне немного монет, чтобы оплатить счёт?"
+    ],
+    [
+      "I've made a 10,000 gold coins bet on you. Do not let me down!",
+      "Я поставил на тебя 10 000 золотых монет. Не подведи меня!"
+    ],
+    [
+      "I've never seen an angel before",
+      "Я никогда раньше не видел ангела."
+    ],
+    [
+      "I've pondered it... the Kingdom could use some fresh royalty. A dashing knight for a change, not that wet noodle of a person.",
+      "Я всё обдумал... Королевству не помешала бы новая королевская особа. На этот раз — статный рыцарь, а не тот бесхребетный тип."
+    ],
+    [
+      "I've read over 100 books",
+      "Я прочитал больше 100 книг."
+    ],
+    [
+      "I've seen her playing with salamis before",
+      "Я уже видел, как она играла с салями."
+    ],
+    [
+      "I've seen him somewhere",
+      "Кажется, я где-то его видел."
+    ],
+    [
+      "I've seen this guy before",
+      "Я уже видел этого парня."
+    ],
+    [
+      "I've seen who you are, Adventurer. There's good in you. Don't let darkness take over. Trust me, it's awful when folks see you as nothing but a monster.",
+      "Я увидел, кто ты на самом деле, искатель приключений. В тебе есть добро. Не позволяй тьме завладеть тобой. Поверь, ужасно, когда люди видят в тебе лишь монстра."
+    ],
+    [
+      "I've uncovered where the queen hides her secret diary, but it looks like the password is tattooed on her right breast.",
+      "Я выяснил, где королева прячет свой тайный дневник, но, похоже, пароль вытатуирован у неё на правой груди."
+    ],
+    [
+      "I've waited years for this day... and finally, I'll face off against the God of Wisdom again.",
+      "Я ждал этого дня годами... И наконец снова сойдусь в бою с Богом Мудрости."
+    ],
+    [
+      "IMMUNE TO BURN",
+      "НЕВОСПРИИМЧИВОСТЬ К ОГНЮ"
+    ],
+    [
+      "IN DEVELOPMENT...",
+      "В РАЗРАБОТКЕ..."
+    ],
+    [
+      "AVAILABLE SOON.",
+      "СКОРО БУДЕТ ДОСТУПНО."
+    ],
+    [
+      "IN THE NEXT UPDATE!",
+      "В СЛЕДУЮЩЕМ ОБНОВЛЕНИИ!"
+    ],
+    [
+      "INFINITE MONEY",
+      "БЕСКОНЕЧНЫЕ ДЕНЬГИ"
+    ],
+    [
+      "INFINITE VOID DOMAIN EXPANSION!",
+      "РАСШИРЕНИЕ БЕСКОНЕЧНОГО ПРОСТРАНСТВА!"
+    ],
+    [
+      "INFINITY MODE",
+      "БЕСКОНЕЧНЫЙ РЕЖИМ"
+    ],
+    [
+      "INOSUKE",
+      "ИНОСКЭ"
+    ],
+    [
+      "INOSUKE?",
+      "ИНОСКЭ?"
+    ],
+    [
+      "INVITE TO PARTY",
+      "ПРИГЛАСИТЬ В ГРУППУ"
+    ],
+    [
+      "IT'S JULIET'S TWIN BROTHER.",
+      "ЭТО БРАТ-БЛИЗНЕЦ ДЖУЛЬЕТТЫ."
+    ],
+    [
+      "IT'S THE LIBRARY",
+      "ЭТО БИБЛИОТЕКА"
+    ],
+    [
+      "IT'S TIME!!",
+      "ПОРА!!"
+    ],
+    [
+      "ITS HER",
+      "ЭТО ОНА"
+    ],
+    [
+      "ITS HIM",
+      "ЭТО ОН"
+    ],
+    [
+      "ITS OVER 9000!!!",
+      "ЭТО БОЛЬШЕ 9000!!!"
+    ],
+    [
+      "ITS TIME TO USE THE LONG SWORD",
+      "ПОРА ИСПОЛЬЗОВАТЬ ДЛИННЫЙ МЕЧ"
+    ],
+    [
+      "Ice Cream Warrior",
+      "Воин-мороженое"
+    ],
+    [
+      "Ice and Fire",
+      "Лёд и огонь"
     ]
   ]
 }
