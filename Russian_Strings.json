@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 522,
+  "translated_entries": 572,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -2092,6 +2092,206 @@
     [
       "As soon as I'm done, I'll let you know.",
       "Как только закончу, сразу дам тебе знать."
+    ],
+    [
+      "As the Dark Mage was not responsible for the attacks, the king told me to choose someone to blame and execute. Who should I execute?",
+      "Раз Тёмный маг не был виновен в нападениях, король велел мне найти кого-нибудь, кого можно обвинить и казнить. Кого мне казнить?"
+    ],
+    [
+      "As the reincarnation of the ancient pharaoh, magic barriers are just minor annoyances. You shatter the magical barrier around the tower, only to find another guarding the door. The living locks address you, \"We are the twin locks, yin and yang. Only enlightened beings may enter the Tower of Happiness.\"",
+      "Будучи перерождением древнего фараона, ты считаешь магические барьеры лишь мелкими неудобствами. Ты разбиваешь магический барьер вокруг башни, но у двери обнаруживаешь ещё один. Живые замки обращаются к тебе: «Мы — замки-близнецы, инь и ян. В Башню Счастья могут войти только просветлённые существа»."
+    ],
+    [
+      "As you approach the chest, you see two dwarves on the ground who seem to have been battling for the treasure. One of them is still alive, and in an act of mercy, you choose to end his pain and claim the treasure for yourself.",
+      "Подойдя к сундуку, ты видишь на земле двух гномов, которые, похоже, сражались за сокровище. Один из них ещё жив, и из милосердия ты решаешь прекратить его мучения и забрать сокровище себе."
+    ],
+    [
+      "As you approach, you're hypnotized by the smile of the sun drawn on the box. Suddenly, a voice inside your head start speaking: Praise the Sun… Praise the Sun.",
+      "Приблизившись, ты оказываешься загипнотизирован улыбкой солнца, нарисованной на коробке. Внезапно в голове раздаётся голос: «Славь солнце... Славь солнце»."
+    ],
+    [
+      "As you approach, you're hypnotized by the smile of the sun drawn on the box. Suddenly, a voice inside your head start speaking: Praise the Sun… Praise the Sun. You make a sacred gesture to the sun, and the armor opens! You are the chosen one!",
+      "Приблизившись, ты оказываешься загипнотизирован улыбкой солнца, нарисованной на коробке. Внезапно в голове раздаётся голос: «Славь солнце... Славь солнце». Ты совершаешь священный жест в сторону солнца, и броня открывается! Ты избранный!"
+    ],
+    [
+      "As you can tell... I'm no longer a murderer as I have left the clan. But if you mess with my cat, we're gonna have some trouble.",
+      "Как видишь... Я больше не убийца, ведь покинул клан. Но если тронешь моего кота, у нас будут проблемы."
+    ],
+    [
+      "As you get closer, the smell of blood gets stronger and stronger, but you don't seem to care. You quickly go through his pockets, but without realizing that it was a zombie, you are held by its arm and feel an enormous pain. The zombie had taken a piece of your arm, and then drew the sword that was stuck in his chest. Injured, you need to escape, losing some coins along the way.",
+      "Чем ближе ты подходишь, тем сильнее запах крови, но, похоже, тебя это не смущает. Ты быстро обыскиваешь его карманы, не замечая, что перед тобой зомби. Он хватает тебя за руку, и ты чувствуешь ужасную боль. Зомби откусил кусок твоей руки, а затем вытащил меч, торчавший у него в груди. Раненому тебе приходится спасаться бегством, по дороге потеряв несколько монет."
+    ],
+    [
+      "As your master and friend, I need to warn you about your opponent. Of all the people who have ever participated in the Tournament, there has never been anyone as strong as him.",
+      "Как твой наставник и друг, я должен предупредить тебя о противнике. За всю историю Турнира ещё не было участника сильнее него."
+    ],
+    [
+      "Ash",
+      "Эш"
+    ],
+    [
+      "Ask her if she was a knockout in her youth",
+      "Спроси, была ли она красоткой в молодости."
+    ],
+    [
+      "Ask her to say the Lord's Prayer",
+      "Попроси её прочитать «Отче наш»."
+    ],
+    [
+      "Ask if that's all her",
+      "Спроси, не всё ли это её имущество."
+    ],
+    [
+      "Assassin",
+      "Ассасин"
+    ],
+    [
+      "At first it seems like an easy task, just move the board to the other side and people will soon get lost and return. Problem solved. But you forgot that over all these years your strength has increased exponentially, and a simple touch on the board made it spin with great force, taking several turns. Unfortunately, you didn't notice that after 389,582 turns, it stopped in the same place. People will still be able to reach the Arena at the great Veldor Festival.",
+      "Сначала задача кажется простой: достаточно переставить указатель на другую сторону, и люди вскоре заблудятся и повернут обратно. Проблема решена. Но ты забыл, что за все эти годы твоя сила выросла в разы, и от одного лёгкого прикосновения указатель с огромной скоростью провернулся несколько раз. К сожалению, ты не заметил, что после 389 582 оборотов он остановился на прежнем месте. Люди по-прежнему смогут добраться до арены великого фестиваля Велдор."
+    ],
+    [
+      "At last! I can see the light! After I'm back on my feet, we'll have a proper chat, alright?",
+      "Наконец-то! Я вижу свет! Когда встану на ноги, мы с тобой как следует побеседуем, договорились?"
+    ],
+    [
+      "At last! Please, new Demon King, impregnate us, let your veins pulse within us! Conquer us with your mighty sword.",
+      "Наконец-то! Прошу, новый Король демонов, оплодотвори нас, пусть твоя кровь течёт в наших жилах! Покори нас своим могучим мечом."
+    ],
+    [
+      "At last, freedom! Been ages since I saw daylight or a good ol' beheadin'.",
+      "Наконец-то свобода! Целую вечность не видел дневного света и хорошей старой казни через обезглавливание."
+    ],
+    [
+      "At least it's clean, it seems that the dragons take care of their personal hygiene.",
+      "По крайней мере, здесь чисто. Похоже, драконы следят за личной гигиеной."
+    ],
+    [
+      "At least we took one of them down.",
+      "По крайней мере, одного из них мы одолели."
+    ],
+    [
+      "At least you are sincere, I admire that.",
+      "По крайней мере, ты искренен. Уважаю."
+    ],
+    [
+      "At the surface",
+      "На поверхности"
+    ],
+    [
+      "At your service, faithful furry friend here. WOOF WOOF!",
+      "К твоим услугам — твой верный пушистый друг. ГАВ-ГАВ!"
+    ],
+    [
+      "Athena?",
+      "Афина?"
+    ],
+    [
+      "Attack",
+      "Атака"
+    ],
+    [
+      "Avoid that action, or your in-game avatar faces deletion.",
+      "Не делай этого, иначе твой игровой персонаж будет удалён."
+    ],
+    [
+      "Aw, man....Why do you think it's my fault whenever something bad happens? This is prejudice against those who use black magic.",
+      "Ну вот... Почему ты каждый раз винишь меня, когда случается что-то плохое? Это предвзятое отношение к тем, кто пользуется чёрной магией."
+    ],
+    [
+      "Aw, man...Why not? Everyone wants to have a dwarf in the group.",
+      "Ну блин... Почему бы и нет? Все хотят иметь в команде гнома."
+    ],
+    [
+      "Aware it’s a fiery beast, aren’t you?",
+      "Ты ведь понимаешь, что это огненное чудовище?"
+    ],
+    [
+      "Aww man... You haven't found out who was behind the attacks, and now it may be too late!",
+      "Вот же... Ты так и не выяснил, кто стоял за нападениями, а теперь может быть уже слишком поздно!"
+    ],
+    [
+      "Awww",
+      "О-о-о..."
+    ],
+    [
+      "BAAA",
+      "БЕ-Е-Е"
+    ],
+    [
+      "BAATTLE!!",
+      "БОООЙ!!"
+    ],
+    [
+      "BARBECUE",
+      "БАРБЕКЮ"
+    ],
+    [
+      "BARK",
+      "ГАВ"
+    ],
+    [
+      "BECOME A MEMBER!",
+      "СТАНЬ УЧАСТНИКОМ!"
+    ],
+    [
+      "BEEBEEEEHEEH",
+      "БЕЕЕЕЕЕЕЕЕ"
+    ],
+    [
+      "BEEEEEEEEEEEEEEEEEEEH",
+      "БЕЕЕЕЕЕЕЕЕЕЕЕЕЕЕЕЕЕ"
+    ],
+    [
+      "BEEEEEEEEEEEEEER",
+      "БЕЕЕЕЕЕЕЕЕЕЕЕЕЕЕЕ"
+    ],
+    [
+      "BEEEEEEEEEEEHEEH",
+      "БЕЕЕЕЕЕЕЕЕЕЕЕЕЕЕЕ"
+    ],
+    [
+      "BEEEEH (She must be lost again).",
+      "БЕЕЕХ (Она, должно быть, опять заблудилась.)"
+    ],
+    [
+      "BEEEH",
+      "БЕЕХ"
+    ],
+    [
+      "BEEEeeeeEEEEEEeEEEEeEeeeeEEEEEH!!!!!",
+      "БЕЕЕееееЕЕЕЕЕеЕЕЕеЕееееЕЕЕХ!!!!!"
+    ],
+    [
+      "BETRAYAL! I like that! You just need to defeat the Demon King and my friends and I will serve you!",
+      "ПРЕДАТЕЛЬСТВО! Мне это нравится! Тебе осталось победить Короля демонов, и мы с друзьями будем служить тебе!"
+    ],
+    [
+      "BIGO blacksmith",
+      "Кузнец БИГО"
+    ],
+    [
+      "BINGO! Found it",
+      "БИНГО! Нашёл!"
+    ],
+    [
+      "BINGO! Right password! AWOOOOOOOOOOOOOOOOOOOOOOO!",
+      "БИНГО! Пароль верный! АУУУУУУУУУУУУУУУУУУУУ!"
+    ],
+    [
+      "BLEELELELEELELLEELLEELEELELELULULULUL",
+      "БЛЕЕЛЕЛЕЛЕЕЛЛЕЕЛЛЕЕЛЕЕЛЕЛУЛУЛУЛУЛ"
+    ],
+    [
+      "BLESS ME",
+      "БЛАГОСЛОВИ МЕНЯ"
+    ],
+    [
+      "BOK! BOK! (Wwwhaat? Why is it eating her? She was supposed to be his mother, right? Maybe I should try to tame it)",
+      "КО-КО! КО-КО! (Чтттоо? Почему он её ест? Ведь она должна была быть его матерью, верно? Может, попробовать его приручить?)"
+    ],
+    [
+      "BOOK BOK",
+      "БУК-БОК"
     ]
   ]
 }
