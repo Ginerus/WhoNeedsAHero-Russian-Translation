@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 5498,
+  "translated_entries": 5548,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -21996,6 +21996,206 @@
     [
       "his strength exceeeds 44.000",
       "Его сила превышает 44 000."
+    ],
+    [
+      "hmmmmm",
+      "Хммммм"
+    ],
+    [
+      "hmmmmmmmmmm",
+      "Хмммммммммм"
+    ],
+    [
+      "holy mo...",
+      "О боже..."
+    ],
+    [
+      "holy moly",
+      "Вот это да!"
+    ],
+    [
+      "holy moly is a dragon rainbow egg?",
+      "Святые угодники, это радужное яйцо дракона?"
+    ],
+    [
+      "holy moly is the king",
+      "Святые угодники, это король!"
+    ],
+    [
+      "holy shit",
+      "Вот дерьмо!"
+    ],
+    [
+      "hooowww",
+      "Ка-а-ак"
+    ],
+    [
+      "how about that?",
+      "Ну как тебе такое?"
+    ],
+    [
+      "how beautiful",
+      "Как красиво"
+    ],
+    [
+      "how dare you do that to your followers?",
+      "Как ты смеешь так поступать со своими последователями?"
+    ],
+    [
+      "how did he stop drinking",
+      "Как ему удалось бросить пить?"
+    ],
+    [
+      "how did he stop?",
+      "Как он остановился?"
+    ],
+    [
+      "how is alive?",
+      "Как он выжил?"
+    ],
+    [
+      "how is that possible?",
+      "Как такое возможно?"
+    ],
+    [
+      "how much for a shot?",
+      "Сколько стоит рюмка?"
+    ],
+    [
+      "how old is he?",
+      "Сколько ему лет?"
+    ],
+    [
+      "how sexy",
+      "Как сексуально"
+    ],
+    [
+      "i add salt",
+      "Я добавляю соль"
+    ],
+    [
+      "i always pray at night",
+      "Я всегда молюсь по ночам."
+    ],
+    [
+      "i bet 10 gold coins he will win the tournament",
+      "Держу пари на 10 золотых монет, что он выиграет турнир."
+    ],
+    [
+      "i cant",
+      "Не могу"
+    ],
+    [
+      "i cant hear",
+      "Я не слышу"
+    ],
+    [
+      "i dont know if think its game over",
+      "Не знаю, считать ли это концом игры."
+    ],
+    [
+      "i dont know...",
+      "Я не знаю..."
+    ],
+    [
+      "i dreamed with a pink cow",
+      "Мне приснилась розовая корова."
+    ],
+    [
+      "i drink coffee without sugar",
+      "Я пью кофе без сахара."
+    ],
+    [
+      "i hate my life",
+      "Я ненавижу свою жизнь."
+    ],
+    [
+      "i hate shower",
+      "Я ненавижу принимать душ."
+    ],
+    [
+      "i have two",
+      "У меня есть два."
+    ],
+    [
+      "i have two potatoes",
+      "У меня есть две картофелины."
+    ],
+    [
+      "i know who did that, but i wont tell anyone",
+      "Я знаю, кто это сделал, но никому не скажу."
+    ],
+    [
+      "i love her already",
+      "Она мне уже нравится."
+    ],
+    [
+      "i love kids",
+      "Я люблю детей."
+    ],
+    [
+      "i miss you",
+      "Я скучаю по тебе."
+    ],
+    [
+      "i need vacation",
+      "Мне нужен отпуск."
+    ],
+    [
+      "i played too much this game",
+      "Я слишком много играл в эту игру."
+    ],
+    [
+      "i prefer cats",
+      "Я предпочитаю кошек."
+    ],
+    [
+      "i remember now",
+      "Теперь я вспомнил."
+    ],
+    [
+      "i saw gods face",
+      "Я видел лицо Бога."
+    ],
+    [
+      "i see dead people",
+      "Я вижу мёртвых людей."
+    ],
+    [
+      "i take a shower naked",
+      "Я принимаю душ голым."
+    ],
+    [
+      "i talk with animals",
+      "Я разговариваю с животными."
+    ],
+    [
+      "i wan to buy some soap",
+      "Я хочу купить немного мыла."
+    ],
+    [
+      "i wanna date someone",
+      "Я хочу с кем-нибудь встречаться."
+    ],
+    [
+      "i want a baby troll dwarf",
+      "Я хочу маленького гнома-тролля."
+    ],
+    [
+      "i want a new mommy",
+      "Я хочу новую мамочку."
+    ],
+    [
+      "i want bananas",
+      "Я хочу бананы."
+    ],
+    [
+      "i want tea",
+      "Я хочу чаю."
+    ],
+    [
+      "i want that angel swoord",
+      "Я хочу тот меч ангела."
     ]
   ]
 }
