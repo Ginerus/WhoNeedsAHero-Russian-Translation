@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 855,
+  "translated_entries": 905,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -3424,6 +3424,206 @@
     [
       "Change your sword.",
       "Сменить меч."
+    ],
+    [
+      "Charlotte and I? Not a match. If you bump into her, congrats, she's your new companion.",
+      "Шарлотта и я? Мы не пара. Если встретишь её, поздравляю — теперь она твоя спутница."
+    ],
+    [
+      "Charlotte the pig",
+      "Свинья Шарлотта"
+    ],
+    [
+      "Chat",
+      "Чат"
+    ],
+    [
+      "Check out the size of his boat",
+      "Только посмотри, какая у него лодка!"
+    ],
+    [
+      "Check out those tiny golden piglets!",
+      "Только посмотри на этих крошечных золотых поросят!"
+    ],
+    [
+      "Chicken",
+      "Курица"
+    ],
+    [
+      "Chicken v1",
+      "Курица v1"
+    ],
+    [
+      "Chicken v2",
+      "Курица v2"
+    ],
+    [
+      "Chicken v3",
+      "Курица v3"
+    ],
+    [
+      "Chief, I tailed the guy and it turns out he's hoarded more rubies than we ever imagined. I snagged back 200 of our gems.",
+      "Босс, я проследил за этим типом и выяснил, что он припрятал гораздо больше рубинов, чем мы думали. Мне удалось вернуть 200 наших камней."
+    ],
+    [
+      "Chief, lifted a gold statue worth a fortune. Keep going?",
+      "Босс, мы стащили золотую статую целым состоянием. Продолжаем?"
+    ],
+    [
+      "Chief, snagged a ripped-up couch and a table. Should we keep this up?",
+      "Босс, мы прихватили рваный диван и стол. Продолжать в том же духе?"
+    ],
+    [
+      "Chocolate-flavored. ooooooh yeeeahh.",
+      "Шоколадный вкус. Ооооо даааа."
+    ],
+    [
+      "Chop into pieces",
+      "Разрубить на куски"
+    ],
+    [
+      "City Guard",
+      "Городской стражник"
+    ],
+    [
+      "City Guard of Veldor",
+      "Городской стражник Велдора"
+    ],
+    [
+      "City Sewer Monster",
+      "Монстр из городской канализации"
+    ],
+    [
+      "Class Master",
+      "Наставник класса"
+    ],
+    [
+      "Clean Panties",
+      "Чистые трусики"
+    ],
+    [
+      "Clean the stables",
+      "Убрать конюшни"
+    ],
+    [
+      "Clean the streets of the Kingdom",
+      "Очистить улицы королевства"
+    ],
+    [
+      "Climbed the royal ladder to be Queen's personal slave, but surprise, surprise, I'm still on muck duty! Now they want me to give the Alchemist his send-off in a public square.",
+      "Я пробился по дворцовой лестнице и стал личным рабом королевы, но, вот сюрприз, я всё ещё разгребаю навоз! А теперь они хотят, чтобы я устроил алхимику прощание на городской площади."
+    ],
+    [
+      "Clogged Sink",
+      "Засорившаяся раковина"
+    ],
+    [
+      "Close",
+      "Закрыть"
+    ],
+    [
+      "Clothes Hanger",
+      "Вешалка для одежды"
+    ],
+    [
+      "Clothesline",
+      "Верёвка для белья"
+    ],
+    [
+      "Clouds",
+      "Облака"
+    ],
+    [
+      "Code processed successfully!",
+      "Код успешно обработан!"
+    ],
+    [
+      "Coffee",
+      "Кофе"
+    ],
+    [
+      "Coke > Pepsi",
+      "Кока-кола > Пепси"
+    ],
+    [
+      "Collect semen from a centaur",
+      "Собрать семя кентавра"
+    ],
+    [
+      "Come again?",
+      "Повтори, пожалуйста?"
+    ],
+    [
+      "Come back anytime.",
+      "Возвращайся в любое время."
+    ],
+    [
+      "Come on over, no need to be shy. Let me get a whiff and kiss you head to toe.",
+      "Подойди поближе, не стесняйся. Дай мне тебя обнюхать и зацеловать с головы до ног."
+    ],
+    [
+      "Comfortable and soft. You can rest your butt without fear.",
+      "Удобный и мягкий. Можешь спокойно усесться на него."
+    ],
+    [
+      "Common Bed",
+      "Обычная кровать"
+    ],
+    [
+      "Common Chest",
+      "Обычный сундук"
+    ],
+    [
+      "Common Citizen",
+      "Обычный горожанин"
+    ],
+    [
+      "Common Elder",
+      "Обычный старейшина"
+    ],
+    [
+      "Complain",
+      "Пожаловаться"
+    ],
+    [
+      "Confirm",
+      "Подтвердить"
+    ],
+    [
+      "Congrats, you're runner-up in seeing my epic makeover!",
+      "Поздравляю, ты стал вторым, кто увидел моё эпичное преображение!"
+    ],
+    [
+      "Congratulations! You've qualified for next stage. YOUR NEXT FIGHT WILL BE IN 2 DAYS! PREPARE YOURSELF!!!",
+      "Поздравляю! Ты прошёл в следующий этап. ТВОЙ СЛЕДУЮЩИЙ БОЙ СОСТОИТСЯ ЧЕРЕЗ 2 ДНЯ! ГОТОВЬСЯ!!!"
+    ],
+    [
+      "Congratulations. I didn't think you would get this far. Now that you've reached level 20, it's time to become a Knight.",
+      "Поздравляю. Не думал, что ты зайдёшь так далеко. Теперь, когда ты достиг 20-го уровня, пришло время стать рыцарем."
+    ],
+    [
+      "Congratz",
+      "Поздравляю"
+    ],
+    [
+      "Consider this offer: Surrender, keep your life, and I'll sweeten the deal with a substantial amount of cash. Thoughts?",
+      "Подумай над моим предложением: сдавайся, сохранишь жизнь, а я вдобавок щедро заплачу. Что скажешь?"
+    ],
+    [
+      "Construction's nearly there, but a giant squashed 40 of 'em…",
+      "Строительство почти завершено, но великан раздавил сорок из них..."
+    ],
+    [
+      "Continue",
+      "Продолжить"
+    ],
+    [
+      "Controlled Orc King",
+      "Подконтрольный король орков"
+    ],
+    [
+      "Cool",
+      "Круто"
     ]
   ]
 }
