@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 2305,
+  "translated_entries": 2355,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -9224,6 +9224,206 @@
     [
       "I will not forget that, maybe I will spare your life!",
       "Я этого не забуду. Может быть, я пощажу твою жизнь!"
+    ],
+    [
+      "I will not give my dream up.",
+      "Я не откажусь от своей мечты."
+    ],
+    [
+      "I will not give you another chance, if you die now, I will be here waiting for you. But maybe I can help you. ",
+      "Я не дам тебе второго шанса. Если сейчас умрёшь, я буду ждать тебя здесь. Но, возможно, я могу тебе помочь. "
+    ],
+    [
+      "I will pay more attention next time! ",
+      "В следующий раз я буду внимательнее! "
+    ],
+    [
+      "I will pray for you! If you die, I promise to bury you in a sacred place.",
+      "Я буду молиться за тебя! Если ты умрёшь, обещаю похоронить тебя в священном месте."
+    ],
+    [
+      "I will remember that, adventurer!",
+      "Я это запомню, искатель приключений!"
+    ],
+    [
+      "I will tell his brother that it was you then!",
+      "Тогда я скажу его брату, что это сделал ты!"
+    ],
+    [
+      "I will tell his brother that it was you then! ",
+      "Тогда я скажу его брату, что это сделал ты! "
+    ],
+    [
+      "I wish I could keep your warm sword inside me forever...",
+      "Как бы мне хотелось навсегда оставить твой тёплый меч внутри себя..."
+    ],
+    [
+      "I wish I could read to you a chapter of my book, but I'm late for the grand hero tournament.",
+      "Я бы с удовольствием прочитал тебе главу из своей книги, но я опаздываю на Великий турнир героев."
+    ],
+    [
+      "I wish I had a guru",
+      "Вот бы у меня был гуру."
+    ],
+    [
+      "I wish I had gold to forge an epic armor",
+      "Вот бы у меня было золото, чтобы выковать эпичную броню."
+    ],
+    [
+      "I wish I was haha! Here, get that last blue mushroom leftover!",
+      "Хотел бы я, ха-ха! На, забирай последний оставшийся синий гриб!"
+    ],
+    [
+      "I wish you all the best, and I'm always here if you need me.",
+      "Желаю тебе всего наилучшего. Если понадоблюсь, я всегда рядом."
+    ],
+    [
+      "I won't be able to finish in time…",
+      "Я не успею закончить вовремя..."
+    ],
+    [
+      "I won't give up on you (what's wrong with me? Why am I confessing like this? Ahhhn.. why doesn't he ride me? ).",
+      "Я не откажусь от тебя. (Что со мной такое? Почему я так откровенничаю? Ахх... Почему он не оседлает меня?)"
+    ],
+    [
+      "I wonder how he's doing. Must be feeling all alone and lost.",
+      "Интересно, как он там. Наверное, чувствует себя совсем одиноким и потерянным."
+    ],
+    [
+      "I wonder if I missed cleaning something.",
+      "Интересно, не забыл ли я что-нибудь убрать."
+    ],
+    [
+      "I work part-time cleaning the sewers.",
+      "Я подрабатываю уборщиком канализации."
+    ],
+    [
+      "I would like a bread with mortadella.",
+      "Я бы хотел хлеб с мортаделлой."
+    ],
+    [
+      "I would like an orange juice.",
+      "Я бы хотел апельсиновый сок."
+    ],
+    [
+      "I would like some money please.",
+      "Не могли бы вы дать мне немного денег?"
+    ],
+    [
+      "I would like to thank you for saving me, we wouldn't be talking here if it weren't for you. My name is Juliet, can I know your name?",
+      "Я хочу поблагодарить тебя за спасение. Если бы не ты, мы бы сейчас не разговаривали. Меня зовут Джульетта. А как зовут тебя?"
+    ],
+    [
+      "I wouldn't know, mine doesn't cut it",
+      "Не знаю, мой-то совсем не режет."
+    ],
+    [
+      "I'LL CHEW YOUR LEFT NUT!!",
+      "Я ОТКУШУ ТВОЁ ЛЕВОЕ ЯЙЦО!!"
+    ],
+    [
+      "I'M HEALED! IT'S A MIRACLE! You, my friend, are a miracle worker. How can I ever repay you?",
+      "Я ИСЦЕЛЁН! ЭТО ЧУДО! Друг мой, ты творишь чудеса. Как мне тебя отблагодарить?"
+    ],
+    [
+      "I'M READY!",
+      "Я ГОТОВ!"
+    ],
+    [
+      "I'M SO HAPPY! I can't wait for our tongues to touch and to play with your sword!",
+      "Я ТАК СЧАСТЛИВА! Не могу дождаться, когда наши языки соприкоснутся и мы поиграем с твоим мечом!"
+    ],
+    [
+      "I'M SO WASTED",
+      "Я В ХЛАМ"
+    ],
+    [
+      "I'VE GOT MY EYES ON YOU!",
+      "Я ЗА ТОБОЙ СЛЕЖУ!"
+    ],
+    [
+      "I'd be happy if I had a buttler",
+      "Я был бы счастлив, если бы у меня был дворецкий."
+    ],
+    [
+      "I'd consider welcoming you into our ranks, but you're out of my league and I'm not ready to hand over my leadership.",
+      "Я бы подумал о том, чтобы принять тебя в наши ряды, но ты мне не ровня, а я пока не готов уступить своё лидерство."
+    ],
+    [
+      "I'd rather steer clear of human matters. You reap what you sow.",
+      "Я предпочитаю не вмешиваться в дела людей. Что посеешь, то и пожнёшь."
+    ],
+    [
+      "I'd totally pull it",
+      "Я бы точно его вытащил."
+    ],
+    [
+      "I'd wager you're not seeing anyone.",
+      "Держу пари, ты сейчас ни с кем не встречаешься."
+    ],
+    [
+      "I'll be a hokage",
+      "Я стану Хокаге."
+    ],
+    [
+      "I'll be waitin' outside just in case, hehe.",
+      "На всякий случай подожду снаружи, хе-хе."
+    ],
+    [
+      "I'll be your servant if you pull it off!",
+      "Если у тебя получится, я стану твоим слугой!"
+    ],
+    [
+      "I'll buy and deliver it to them, don't worry.",
+      "Я куплю это и доставлю им, не волнуйся."
+    ],
+    [
+      "I'll chew your left nut!",
+      "Я откушу твоё левое яйцо!"
+    ],
+    [
+      "I'll crush your bones! But not today, maybe later.",
+      "Я раздроблю тебе кости! Но не сегодня, может быть, позже."
+    ],
+    [
+      "I'll drink whatever she wants.",
+      "Я выпью всё, что она захочет."
+    ],
+    [
+      "I'll give anyways...",
+      "Всё равно отдам..."
+    ],
+    [
+      "I'll give it a shot and let you know if I manage to open it.",
+      "Я попробую и сообщу тебе, если мне удастся это открыть."
+    ],
+    [
+      "I'll handle it. Switching from a pickaxe to a lockpick is just a swap in tools for me.",
+      "Я разберусь. Для меня сменить кирку на отмычку — всего лишь поменять инструмент."
+    ],
+    [
+      "I'll have my minions announce the news far and wide. LONG LIVE THE DEMON KING!",
+      "Я велю своим приспешникам разнести эту новость повсюду. ДА ЗДРАВСТВУЕТ КОРОЛЬ ДЕМОНОВ!"
+    ],
+    [
+      "I'll help you",
+      "Я помогу тебе"
+    ],
+    [
+      "I'll keep an eye on you!",
+      "Я буду за тобой присматривать!"
+    ],
+    [
+      "I'll keep looking. See you.",
+      "Продолжу поиски. До встречи."
+    ],
+    [
+      "I'll kick him out, the mine is ours alone.",
+      "Я выгоню его. Шахта принадлежит только нам."
+    ],
+    [
+      "I'll kill you",
+      "Я тебя убью"
     ]
   ]
 }
