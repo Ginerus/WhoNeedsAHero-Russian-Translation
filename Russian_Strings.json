@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 655,
+  "translated_entries": 705,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -2624,6 +2624,206 @@
     [
       "Blacksmith's needle",
       "Игла кузнеца"
+    ],
+    [
+      "Blade of Shadows",
+      "Клинок теней"
+    ],
+    [
+      "Bleeding",
+      "Кровотечение"
+    ],
+    [
+      "Blessed",
+      "Благословенный"
+    ],
+    [
+      "Blind Bat with a Broken Sword",
+      "Слепая летучая мышь со сломанным мечом"
+    ],
+    [
+      "Blizzard",
+      "Метель"
+    ],
+    [
+      "Blonde",
+      "Блондинка"
+    ],
+    [
+      "Bloooood, I need blood! Give me some blood! (It seems that the Dark Mage has resurrected a demon)",
+      "Кроооовь, мне нужна кровь! Дайте мне крови! (Похоже, Тёмный маг воскресил демона.)"
+    ],
+    [
+      "Blue",
+      "Синий"
+    ],
+    [
+      "Blue Mushroom",
+      "Синий гриб"
+    ],
+    [
+      "Boar",
+      "Кабан"
+    ],
+    [
+      "Bok Bok (It looks like this chicken is hatching the wrong egg. Maybe it is a dragon egg?)",
+      "Ко-ко! (Похоже, эта курица высиживает не то яйцо. Может, это яйцо дракона?)"
+    ],
+    [
+      "Bold move! But this dance is a tad too risky for a damsel like you.",
+      "Смелый ход! Но этот танец слишком опасен для такой барышни, как ты."
+    ],
+    [
+      "Bonfire",
+      "Костёр"
+    ],
+    [
+      "Bonjour! My name is Sir Edward. It's a pleasure to meet you.",
+      "Бонжур! Меня зовут сэр Эдвард. Рад знакомству."
+    ],
+    [
+      "Boobs",
+      "Сиськи"
+    ],
+    [
+      "Books",
+      "Книги"
+    ],
+    [
+      "Bookshelf with no interesting books to read.",
+      "Книжная полка, на которой нет ничего интересного."
+    ],
+    [
+      "Boom, you're now invaluable. But shush, we don't want a price tag hanging over you.",
+      "Бум — теперь ты бесценен. Только тс-с-с, не нужно, чтобы на тебе повесили ценник."
+    ],
+    [
+      "Boss, that person we thought was cool is still stealing. Want me to track them down to where they live?",
+      "Босс, тот тип, которого мы считали крутым, всё ещё ворует. Хочешь, я прослежу за ним до самого дома?"
+    ],
+    [
+      "Bosses from all realms are coming to town to watch the fights. There has never been an event that brought together so many important people in one place.",
+      "Начальники со всех уголков мира съезжаются в город посмотреть на бои. Ещё никогда одно событие не собирало в одном месте столько важных персон."
+    ],
+    [
+      "Both",
+      "Оба"
+    ],
+    [
+      "Boulder",
+      "Валун"
+    ],
+    [
+      "Boundaries? Only a thing if you let them be.",
+      "Границы? Они существуют, только если ты сам им это позволяешь."
+    ],
+    [
+      "Bounty hunting got old; now I'm testing the pirate waters!",
+      "Охота за головами мне наскучила. Теперь попробую себя в пиратском деле!"
+    ],
+    [
+      "Boxing gloves",
+      "Боксёрские перчатки"
+    ],
+    [
+      "Boys",
+      "Мальчики"
+    ],
+    [
+      "Brace for it! You're about to witness the almight power of a god!",
+      "Приготовься! Сейчас ты станешь свидетелем всемогущества бога!"
+    ],
+    [
+      "Brace yourself for my epic double-twisted backflip! In case you didn't see the first one.",
+      "Приготовься к моему эпичному двойному сальто с переворотом! На случай, если ты не заметил первое."
+    ],
+    [
+      "Brace yourself, the final battle is near.",
+      "Приготовься, финальная битва уже близко."
+    ],
+    [
+      "Brave, aren't you? Well, I've got the ultimate power-up: the Chalice of Rebirth. Bottoms up to infinite power!",
+      "Храбрец, да? Что ж, у меня есть величайшее усиление — Чаша Возрождения. Выпьем за бесконечную силу!"
+    ],
+    [
+      "Brawn beats brain",
+      "Сила важнее ума"
+    ],
+    [
+      "Bread with Cheese.",
+      "Хлеб с сыром."
+    ],
+    [
+      "Break",
+      "Сломать"
+    ],
+    [
+      "Break in",
+      "Проникнуть внутрь"
+    ],
+    [
+      "Breeeeeeathe......and breatheeee out. You are very good, almost a fish!",
+      "Вдооооох... и выыыыыдох. У тебя отлично получается, почти как у рыбы!"
+    ],
+    [
+      "Bribe",
+      "Взятка"
+    ],
+    [
+      "Bring everyone back",
+      "Вернуть всех"
+    ],
+    [
+      "Bring the light to the Lord of Shadows",
+      "Принести свет Повелителю теней"
+    ],
+    [
+      "Broken Chair",
+      "Сломанный стул"
+    ],
+    [
+      "Broken Chalice of Reincarnation",
+      "Разбитая Чаша Перерождения"
+    ],
+    [
+      "Broken Egg",
+      "Разбитое яйцо"
+    ],
+    [
+      "Broken Heart",
+      "Разбитое сердце"
+    ],
+    [
+      "Broken Table",
+      "Сломанный стол"
+    ],
+    [
+      "Brown",
+      "Коричневый"
+    ],
+    [
+      "Brunette",
+      "Брюнетка"
+    ],
+    [
+      "Bucket with Mop",
+      "Ведро со шваброй"
+    ],
+    [
+      "Buff Orc and Ex-Wife of the ex-drunk man",
+      "Накачанный орк и бывшая жена бывшего пьяницы"
+    ],
+    [
+      "Buffed dolphin",
+      "Накачанный дельфин"
+    ],
+    [
+      "Bug Fixer",
+      "Исправление ошибок"
+    ],
+    [
+      "Bun",
+      "Булочка"
     ]
   ]
 }
