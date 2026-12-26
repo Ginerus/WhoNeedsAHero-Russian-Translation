@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 6157,
+  "translated_entries": 6201,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -24632,6 +24632,182 @@
     [
       "(A treasure chest? I think today is my lucky day!)",
       "(Сундук с сокровищами? Кажется, сегодня мой счастливый день!)"
+    ],
+    [
+      "(Alright, show's over folks)",
+      "(Ну всё, представление окончено, народ.)"
+    ],
+    [
+      "(Are they burning some vital information on this poster? Maybe I should grab it before it burns.)",
+      "(Они сжигают на этом плакате что-то важное? Может, стоит забрать его, пока он не сгорел.)"
+    ],
+    [
+      "(As the snowstorm intensifies, I wonder if I'll freeze solid and require someone's multiple clicks on the ice to thaw me out?)",
+      "(Метель усиливается. Интересно, я замёрзну до состояния ледышки и кому-нибудь придётся много раз нажимать на лёд, чтобы меня отогреть?)"
+    ],
+    [
+      "(Aww, a lil' goat! Aren't they like gods or somethin' in some cultures? Or was that cows?)",
+      "(О-о-о, козлёнок! Разве в некоторых культурах их не считают богами? Или это были коровы?)"
+    ],
+    [
+      "(Be careful not to step)",
+      "(Смотри, куда наступаешь.)"
+    ],
+    [
+      "(But I need to get in anyway...)",
+      "(Но мне всё равно нужно туда попасть...)"
+    ],
+    [
+      "(Classic FIRE MAGIC! Every mage's starter pack. Just need some concentration.)",
+      "(КЛАССИЧЕСКАЯ МАГИЯ ОГНЯ! Стартовый набор любого мага. Нужно лишь немного сосредоточиться.)"
+    ],
+    [
+      "(Could he be the Fisherman's son? I wouldn't want to die like that. Maybe I can save him.)",
+      "(Может, это сын Рыбака? Я бы не хотел так умирать. Возможно, я смогу его спасти.)"
+    ],
+    [
+      "(Could this be strawberry juice?)",
+      "(Неужели это клубничный сок?)"
+    ],
+    [
+      "(Cross your fingers—hopefully, your luck's about to change.)",
+      "(Скрести пальцы — надеюсь, удача наконец повернётся к тебе лицом.)"
+    ],
+    [
+      "(Did I arrive too late?)",
+      "(Неужели я опоздал?)"
+    ],
+    [
+      "(Did I die, or did he miss?)",
+      "(Я умер или он промахнулся?)"
+    ],
+    [
+      "(Do angels live here?)",
+      "(Здесь живут ангелы?)"
+    ],
+    [
+      "(FOUND THE LIBRARY, and it's totally underwater.)",
+      "(Я НАШЁЛ БИБЛИОТЕКУ, и она целиком под водой.)"
+    ],
+    [
+      "(Fingers crossed, no surprise back-pokes for me.)",
+      "(Буду надеяться, что никто не ударит меня неожиданно в спину.)"
+    ],
+    [
+      "(Fortunately, their gold isn't part of this cycle...)",
+      "(К счастью, их золото не участвует в этом круговороте...)"
+    ],
+    [
+      "(Frigging cold...)",
+      "(Чертовски холодно...)"
+    ],
+    [
+      "(HELP...ME...)",
+      "(ПОМО...ГИТЕ...)"
+    ],
+    [
+      "(HERE HE COMES!)",
+      "(А ВОТ И ОН!)"
+    ],
+    [
+      "(He is truly unlike the foes I've faced before!)",
+      "(Он и правда не похож ни на одного противника, с которым я сражался раньше!)"
+    ],
+    [
+      "(He might be lost, if I win this battle I'll adopt him later.)",
+      "(Может, он заблудился. Если я выиграю этот бой, то потом его усыновлю.)"
+    ],
+    [
+      "(He might be missing his owner, I think he is waiting for him to come back.)",
+      "(Возможно, он скучает по хозяину. Думаю, он ждёт его возвращения.)"
+    ],
+    [
+      "(Here we go...)",
+      "(Ну, поехали...)"
+    ],
+    [
+      "(I can't feel my toes anymore.)",
+      "(Я больше не чувствую пальцев на ногах.)"
+    ],
+    [
+      "(I feel a gigantic power forward, is there any way to turn around? Or have I been programmed to walk forward my whole life...)",
+      "(Я чувствую впереди огромную силу. Можно ли как-нибудь повернуть назад? Или меня запрограммировали идти только вперёд на всю жизнь...)"
+    ],
+    [
+      "(I feel like I'm on the right track.)",
+      "(Кажется, я на правильном пути.)"
+    ],
+    [
+      "(I guess it wouldn't hurt to take it for myself, he can literally just forge gold.)",
+      "(Думаю, ничего страшного, если я заберу это себе. Он ведь буквально может выковать золото.)"
+    ],
+    [
+      "(I made it, I've reached the end of the Fire Serpent).",
+      "(У меня получилось, я добрался до конца Огненного змея.)"
+    ],
+    [
+      "(I might be foolish, but not that much... Who in their right mind would put their hands in there?)",
+      "(Может, я и дурак, но не настолько... Кто в здравом уме сунет туда руки?)"
+    ],
+    [
+      "(I must be close to the library... let me check the image again...)",
+      "(Я, должно быть, уже близко к библиотеке... Дай-ка ещё раз посмотрю на изображение...)"
+    ],
+    [
+      "(I think I know this dog, isn't his name Noah?)",
+      "(Кажется, я знаю эту собаку. Его ведь зовут Ноа?)"
+    ],
+    [
+      "(I think I'm lost...)",
+      "(Кажется, я заблудился...)"
+    ],
+    [
+      "(I'll kick things off with my left foot. Or was it right? I can't keep up with superstitions!)",
+      "(Начну с левой ноги. Или с правой? Не могу уследить за всеми этими суевериями!)"
+    ],
+    [
+      "(I'm getting chills...)",
+      "(У меня мурашки по коже...)"
+    ],
+    [
+      "(I'm not hearing anything, is this the sound of silence?)",
+      "(Я ничего не слышу. Неужели это и есть звук тишины?)"
+    ],
+    [
+      "(I've got this eerie feeling I'm being spied on.)",
+      "(У меня жуткое ощущение, будто за мной следят.)"
+    ],
+    [
+      "(If at least we had the HM05 Flash here...)",
+      "(Вот если бы у нас здесь хотя бы была способность HM05 «Вспышка»...)"
+    ],
+    [
+      "(Including all game modes)",
+      "(Включая все игровые режимы)"
+    ],
+    [
+      "(Is it a transmutation magic?)",
+      "(Это магия трансмутации?)"
+    ],
+    [
+      "(Is it normal to sweat down there?)",
+      "(Нормально ли, что там внизу потеет?)"
+    ],
+    [
+      "(Is that snot on the floor?)",
+      "(Это что, сопли на полу?)"
+    ],
+    [
+      "\"Hey there, adventurous soul. It’s me again, just a relic in not-so-old garb. Baked another pie—slice has your name on it.\"",
+      "«Привет, отважная душа. Это снова я — всего лишь реликвия в не такой уж старой одежде. Испёк ещё один пирог — кусочек уже ждёт тебя.»"
+    ],
+    [
+      "\"You are very brave, a real dragon slayer.  I will introduce you to my beautiful daughter!\"",
+      "«Ты очень храбрый, настоящий убийца драконов. Я познакомлю тебя со своей прекрасной дочерью!»"
+    ],
+    [
+      "\"Dear Executioner <3. I know you wear this hood because you’re ugly as hell, but I love you with all my heart! My hammer will always be yours. With love, John the Blacksmith”\"",
+      "«Дорогой палач <3. Я знаю, что ты носишь этот капюшон, потому что ты чертовски уродлив, но я люблю тебя всем сердцем! Мой молот всегда будет твоим. С любовью, Джон Кузнец»"
     ]
   ]
 }
