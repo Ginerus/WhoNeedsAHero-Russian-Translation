@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 272,
+  "translated_entries": 322,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -1092,6 +1092,206 @@
     [
       "A totem",
       "Тотем"
+    ],
+    [
+      "A very wise man, don't you agree?",
+      "Очень мудрый человек, не так ли?"
+    ],
+    [
+      "A warning: back away and it's game over",
+      "Предупреждение: отступишь — и игра окончена."
+    ],
+    [
+      "A well-cared mushroom, planted by Mr. Luigi",
+      "Ухоженный гриб, посаженный господином Луиджи."
+    ],
+    [
+      "A well-cared mushroom, planted by Mr. Mario. Do you know him?",
+      "Ухоженный гриб, посаженный господином Марио. Знаешь его?"
+    ],
+    [
+      "A wild dragon that has more money than you appeared.",
+      "Появился дикий дракон, у которого денег больше, чем у тебя."
+    ],
+    [
+      "A worthless skull.",
+      "Бесполезный череп."
+    ],
+    [
+      "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH! Ho... ho... How? No one has ever defeated him! Now I believe in you, you are a hero! YOU ARE A HERO! Here is your payment!",
+      "АААААААААААААААААААААААААААААААА! Но... но... Как?! Никто никогда не побеждал его! Теперь я верю в тебя, ты герой! ТЫ ГЕРОЙ! Вот твоя награда!"
+    ],
+    [
+      "AAAAlright! I’m gonna go….. investigate something.",
+      "Ла-а-адно! Я пойду... кое-что расследую."
+    ],
+    [
+      "ACCEPT",
+      "ПРИНЯТЬ"
+    ],
+    [
+      "QUEST",
+      "ЗАДАНИЕ"
+    ],
+    [
+      "ACHIEVE RANKING",
+      "ПОПАСТЬ В РЕЙТИНГ"
+    ],
+    [
+      "ADOPT them already!",
+      "Да усынови ты их уже!"
+    ],
+    [
+      "ADVENTURE",
+      "ПРИКЛЮЧЕНИЕ"
+    ],
+    [
+      "AH YES! I'LL GET RICH...... Calm down, I'm kidding. I'll be back as soon as I find it. See you!",
+      "АХ ДА! Я РАЗБОГАТЕЮ...... Успокойся, я шучу. Вернусь, как только найду это. До встречи!"
+    ],
+    [
+      "AHAHAHm",
+      "АХАХА..."
+    ],
+    [
+      "AHHHHH, I don't know what to say! I'm sooooooooooooo happy! I love you!",
+      "ААААА, я даже не знаю, что сказать! Я так-ссссссссссчастлив! Я тебя люблю!"
+    ],
+    [
+      "AI SHITERIU",
+      "АЙ СИТЭРУ"
+    ],
+    [
+      "ALAN KARDEC",
+      "АЛЛАН КАРДЕК"
+    ],
+    [
+      "ANCIENT DRAGON",
+      "ДРЕВНИЙ ДРАКОН"
+    ],
+    [
+      "AND WHAT IS THAT?",
+      "И ЧТО ЭТО ТАКОЕ?"
+    ],
+    [
+      "ANIMALS EVERWHERE",
+      "ЖИВОТНЫЕ ПОВСЮДУ"
+    ],
+    [
+      "ARMOR COLOR",
+      "ЦВЕТ БРОНИ"
+    ],
+    [
+      "ARMOR COLOR:",
+      "ЦВЕТ БРОНИ:"
+    ],
+    [
+      "ARMOR:",
+      "БРОНЯ:"
+    ],
+    [
+      "ARTIKUN WING",
+      "КРЫЛО АРТИКУНО"
+    ],
+    [
+      "ASK ANYTHING TO YOUR FOLLOWERS",
+      "СПРОСИ ЧТО УГОДНО У СВОИХ ПОСЛЕДОВАТЕЛЕЙ"
+    ],
+    [
+      "ATK SPEED:",
+      "СКОРОСТЬ АТАКИ:"
+    ],
+    [
+      "ATTACK",
+      "АТАКА"
+    ],
+    [
+      "ATTACK!",
+      "АТАКУЙ!"
+    ],
+    [
+      "ATTCHOOOO! After a virus called Gangraena Rumen (Throat Gangrene) appeared, I had no more peace. You better stay at home, it is extremely dangerous.",
+      "А-А-АПЧХИ! После появления вируса под названием Gangraena Rumen (гангрена горла) мне больше нет покоя. Лучше сиди дома, здесь крайне опасно."
+    ],
+    [
+      "ATTCHOOOOO! I can not take it anymore! Do you know how many years I've been working with this? You die, I come, you die, I come...",
+      "А-А-АПЧХИИИ! Я больше не могу! Ты знаешь, сколько лет я уже с этим работаю? Ты умираешь — я прихожу, ты умираешь — я прихожу..."
+    ],
+    [
+      "AWOOOOOOOOOOOOOOO!!!!! Got the magic word to cross my path?",
+      "АУУУУУУУУУУУУУУУУ!!!!! Знаешь волшебное слово, чтобы пройти мимо меня?"
+    ],
+    [
+      "AWOOOOOOOOOOOOOOOOOO!!!!!!!!!!!!!!!!!! Roadblock, nobody gets through!!!!!!!",
+      "АУУУУУУУУУУУУУУУУУУУУУ!!!!!!!!!!!!!!!!!! Проход закрыт, никто не пройдёт!!!!!!!"
+    ],
+    [
+      "AWWW Mother Earth, my day has come...*cough* I can see the white light already! my life is ebbyng away. Am I dying? *cough cough*",
+      "АААХ, Матушка-Земля, мой час настал... *кашель* Я уже вижу белый свет! Жизнь покидает меня. Неужели я умираю? *кашель, кашель*"
+    ],
+    [
+      "Aaaaaah! Finally, I'm going to marry a famous adventurer, and he is soooo beautiful. I can't wait any longer, you are so manly! Let's set the date for our wedding soon.",
+      "Ааааа! Наконец-то я выйду замуж за знаменитого искателя приключений, и он такой красавчик! Я больше не могу ждать, ты такой мужественный! Давай скорее назначим дату свадьбы."
+    ],
+    [
+      "Aah, you found my Karma scale? Sweet, I was gonna give it to ya anyway. With this bad boy, I can tell which path you're on, be it good or evil.",
+      "А-а, ты нашёл мои весы кармы? Отлично, я всё равно собирался тебе их отдать. С этой штуковиной я смогу определить, каким путём ты идёшь — добра или зла."
+    ],
+    [
+      "Abandoned Camp",
+      "Заброшенный лагерь"
+    ],
+    [
+      "Abandoned Dog",
+      "Брошенная собака"
+    ],
+    [
+      "Abi in absurdum, daemonium vanitatis! In nomine derisus et cachinni, exorcizo te!",
+      "Аби ин абсурдум, демон тщеславия! Именем насмешки и хохота изгоняю тебя!"
+    ],
+    [
+      "Above",
+      "Выше"
+    ],
+    [
+      "Absolutely! Imp wings have always piqued my research interest.",
+      "Разумеется! Крылья бесёнка всегда вызывали у меня исследовательский интерес."
+    ],
+    [
+      "Absolutely, I'm at your service. Just spill it, what info are you on the hunt for?",
+      "Конечно, к твоим услугам. Только говори, какую информацию ты ищешь?"
+    ],
+    [
+      "Access the Mine through the main menu and discover how helpful Naked Dwarves can be. Collect Rubies to purchase items without spending real money",
+      "Зайди в шахту через главное меню и узнай, чем могут быть полезны голые гномы. Собирай рубины, чтобы покупать предметы, не тратя настоящие деньги."
+    ],
+    [
+      "Access the Mine through the main menu and discover how helpful Naked Dwarves can be. Collect Rubies to purchase items.",
+      "Зайди в шахту через главное меню и узнай, чем могут быть полезны голые гномы. Собирай рубины, чтобы покупать предметы."
+    ],
+    [
+      "Achemist Table",
+      "Стол алхимика"
+    ],
+    [
+      "Activate your Dwarf's supreme instinct. It will have maximum attack speed for 2 minutes.",
+      "Пробуди первобытный инстинкт своего гнома. В течение 2 минут его скорость атаки будет максимальной."
+    ],
+    [
+      "Actually it is not ready yet, when I finish I'll sing it for you.",
+      "Вообще-то, она ещё не готова. Когда закончу, спою тебе."
+    ],
+    [
+      "Actually it's only been 3 days, but I'm already tired. I even caught a cold. ATTCHOOOO!",
+      "Вообще-то прошло всего 3 дня, а я уже устал. Даже простудился. А-А-АПЧХИ!"
+    ],
+    [
+      "Actually the guards are all busy. They are trying to destroy a totem that appeared in the middle of nowhere.",
+      "Вообще-то стражники все заняты. Они пытаются уничтожить тотем, который появился посреди неизвестно откуда взявшегося места."
+    ],
+    [
+      "Actually there is no story, just never, never look at his third eye or his balls. Many adventurers disappeared after that.",
+      "Вообще-то никакой истории нет. Просто никогда, слышишь, никогда не смотри ему в третий глаз или на его яйца. После этого пропало много искателей приключений."
     ]
   ]
 }
