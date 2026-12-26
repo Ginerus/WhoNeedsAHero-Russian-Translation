@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 1955,
+  "translated_entries": 2005,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -7824,6 +7824,206 @@
     [
       "I am illiterate",
       "Я неграмотен"
+    ],
+    [
+      "I am innocent, you need to believe me, it was all a setup!",
+      "Я невиновен, ты должен мне поверить! Всё это была подстава!"
+    ],
+    [
+      "I am looking for an ancient relic left by my ancestors, but I don't know which direction I should go.",
+      "Я ищу древнюю реликвию, оставленную моими предками, но не знаю, в какую сторону идти."
+    ],
+    [
+      "I am making progress, but I will need a lot more money to continue my research.",
+      "Мои исследования продвигаются, но для их продолжения мне понадобится гораздо больше денег."
+    ],
+    [
+      "I am making progress, but I will need more humans to continue my research.",
+      "Мои исследования продвигаются, но для их продолжения мне понадобится больше людей."
+    ],
+    [
+      "I am not human",
+      "Я не человек"
+    ],
+    [
+      "I am sorry",
+      "Мне жаль"
+    ],
+    [
+      "I am the city guard and I am responsible for the security. So I don't want to see you causing trouble. Understood?",
+      "Я городской стражник и отвечаю за безопасность. Поэтому не хочу видеть, как ты устраиваешь неприятности. Понятно?"
+    ],
+    [
+      "I am the guard of Veldor Realm, I was sent here to investigate a man with green hair.",
+      "Я стражник королевства Велдор. Меня отправили сюда расследовать дело мужчины с зелёными волосами."
+    ],
+    [
+      "I am the heroine of the Orc Kingdom! But you can call me Mom if you want.",
+      "Я героиня Королевства орков! Но можешь называть меня мамочкой, если хочешь."
+    ],
+    [
+      "I am the king of all the seas! Kneel before me, and maybe I'll spare your life.",
+      "Я король всех морей! Встань передо мной на колени, и, может быть, я пощажу тебя."
+    ],
+    [
+      "I am the only one of my sisters who never got married, will I ever get married someday?",
+      "Я единственная из сестёр, кто так и не вышел замуж. Неужели мне когда-нибудь удастся найти мужа?"
+    ],
+    [
+      "I am thinking of opening a store in the city, but I need some gold coins. I promise to reward you.",
+      "Я подумываю открыть лавку в городе, но мне нужны золотые монеты. Обещаю тебя отблагодарить."
+    ],
+    [
+      "I am trying to revive a demon, but I swear I have good intentions.",
+      "Я пытаюсь воскресить демона, но клянусь, у меня благие намерения."
+    ],
+    [
+      "I am what you call the Secret Passage of the Treasure Room.",
+      "Я — то, что вы называете Тайным проходом в сокровищницу."
+    ],
+    [
+      "I am your father",
+      "Я твой отец"
+    ],
+    [
+      "I appreciate the wisdom.",
+      "Я ценю эту мудрость."
+    ],
+    [
+      "I ate him",
+      "Я съел его"
+    ],
+    [
+      "I beg you, put an end to my suffering and shove me down!",
+      "Умоляю тебя, прекрати мои мучения и столкни меня вниз!"
+    ],
+    [
+      "I believe",
+      "Я верю"
+    ],
+    [
+      "I believe you",
+      "Я тебе верю"
+    ],
+    [
+      "I can do it",
+      "Я справлюсь"
+    ],
+    [
+      "I can feel his power",
+      "Я чувствую его силу"
+    ],
+    [
+      "I can handle it all",
+      "Я со всем справлюсь"
+    ],
+    [
+      "I can help",
+      "Я могу помочь"
+    ],
+    [
+      "I can help yooooou",
+      "Я могу тебе помоооочь"
+    ],
+    [
+      "I can pay for your help, get these coins and let me know if you find him.",
+      "Я могу заплатить за твою помощь. Возьми эти монеты и дай знать, если найдёшь его."
+    ],
+    [
+      "I can play bait if ya want.",
+      "Если хочешь, я могу послужить приманкой."
+    ],
+    [
+      "I can see and hear from light-years away, and from what I gather, you've decided to join the winning team.",
+      "Я вижу и слышу на расстоянии световых лет. И, насколько я понял, ты решил присоединиться к победителям."
+    ],
+    [
+      "I can see and hear light-years away, and your defeat already happened ages ago.",
+      "Я вижу и слышу на расстоянии световых лет, и твоё поражение произошло уже давным-давно."
+    ],
+    [
+      "I can see the fire on his eyes",
+      "Я вижу огонь в его глазах."
+    ],
+    [
+      "I can take 20 seconds without breathing",
+      "Я могу не дышать двадцать секунд."
+    ],
+    [
+      "I can tell you this - even the queen's barred from the Throne Room. Serious stuff's goin' down.",
+      "Скажу тебе вот что: даже королеве запрещён вход в тронный зал. Там творится что-то серьёзное."
+    ],
+    [
+      "I can use one of my spells to heal your wounds, for just a few gold coins. What do you say?",
+      "Я могу исцелить твои раны одним из своих заклинаний всего за несколько золотых монет. Что скажешь?"
+    ],
+    [
+      "I can't",
+      "Не могу"
+    ],
+    [
+      "I can't believe it's been 10,000 years since I won the Tournament.",
+      "Не могу поверить, что с моей победы на турнире прошло уже 10 000 лет."
+    ],
+    [
+      "I can't believe she did this to me... ic! My beautiful... ic!... wifee is ch-cheating on me with an Orc... ic! She said...said that his is bi-bigger than mine.",
+      "Не могу поверить, что она так со мной поступила... ик! Моя прекрасная... ик!... ж-жена изменяет мне с орком... ик! Она сказала... сказала, что у него бо-бо-бо-льше, чем у меня."
+    ],
+    [
+      "I can't find him.",
+      "Я не могу его найти."
+    ],
+    [
+      "I can't find mommy, there’s no way she’s on earth. I might go to the moon, my stone instinct tells me she’s there.",
+      "Я не могу найти мамочку. Не может быть, чтобы она была на Земле. Наверное, отправлюсь на Луну — мой каменный инстинкт подсказывает, что она там."
+    ],
+    [
+      "I can't find the queen. I thought she was going to be down here, but apparently not. Please help me find her, I have a lot of money left. You can have these coins. ",
+      "Я не могу найти королеву. Думал, она будет здесь внизу, но, похоже, ошибся. Пожалуйста, помоги мне её найти. У меня ещё много денег. Можешь забрать эти монеты. "
+    ],
+    [
+      "I can't give it to you.",
+      "Я не могу отдать это тебе."
+    ],
+    [
+      "I can't go home without any money, my daughters are starving. ",
+      "Я не могу вернуться домой без денег — мои дочери голодают. "
+    ],
+    [
+      "I can't leet this goo.. ic! That orc... ic!... needs to pay. So-somebody needs to teach him not to mess with comitted wumen.",
+      "Я не могу это так ос... ик! Тот орк... ик!... должен заплатить. Кто-то должен научить его не связываться с замужними женщинами."
+    ],
+    [
+      "I can't read",
+      "Я не умею читать"
+    ],
+    [
+      "I can't stand one, think twice",
+      "Одного я терпеть не могу, так что подумай дважды."
+    ],
+    [
+      "I can't swim",
+      "Я не умею плавать"
+    ],
+    [
+      "I can't take it anymore.",
+      "Я больше не могу этого выносить."
+    ],
+    [
+      "I can't think of a better pose than this!",
+      "Не могу придумать позу лучше этой!"
+    ],
+    [
+      "I can't wait to show you my sword of light! It's huge!",
+      "Не могу дождаться, когда покажу тебе свой меч света! Он огромен!"
+    ],
+    [
+      "I cant stop",
+      "Я не могу остановиться"
+    ],
+    [
+      "I caught a bottle with a treasure map inside. I'm not an adventurer anymore, but you might want to buy it for 1000 coins!",
+      "Я поймал бутылку, внутри которой была карта сокровищ. Я больше не искатель приключений, но, возможно, ты захочешь купить её за 1000 монет!"
     ]
   ]
 }
