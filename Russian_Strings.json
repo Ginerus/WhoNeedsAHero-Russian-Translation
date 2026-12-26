@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 605,
+  "translated_entries": 655,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -2424,6 +2424,206 @@
     [
       "Bastard",
       "Ублюдок"
+    ],
+    [
+      "Bath among friends",
+      "Ванна в компании друзей"
+    ],
+    [
+      "Bathroom floor to divide the rooms in your house.",
+      "Пол в ванной, чтобы разделить комнаты в твоём доме."
+    ],
+    [
+      "Batosai",
+      "Батосай"
+    ],
+    [
+      "Be wary, the Chalice of Rebirth puts up a red barrier around the gods, making them unbeatable for now.",
+      "Будь осторожен: Чаша Возрождения создаёт вокруг богов красный барьер, временно делая их непобедимыми."
+    ],
+    [
+      "Bear Trap",
+      "Медвежий капкан"
+    ],
+    [
+      "Beast Master",
+      "Повелитель зверей"
+    ],
+    [
+      "Beautiful kite.",
+      "Красивый воздушный змей."
+    ],
+    [
+      "Because I'm the first creation, I am the creator, I am the supreme being that controls all universes.",
+      "Поскольку я — первое творение, я и есть создатель, высшее существо, управляющее всеми вселенными."
+    ],
+    [
+      "Beeehhhehehe",
+      "Бееехехехе"
+    ],
+    [
+      "Been eager to witness how you wield your blade.",
+      "Давно хотел увидеть, как ты владеешь клинком."
+    ],
+    [
+      "Been on the lookout for you! After my intense training sesh, I'm all geared up! So, where's that first god at? Goddess of Beauty? Time to end that bitch.",
+      "Я тебя высматривал! После напряжённой тренировки я полностью готов! Ну так где первый бог? Богиня Красоты? Пора прикончить эту суку."
+    ],
+    [
+      "Been there, done that",
+      "Уже проходил через это."
+    ],
+    [
+      "Before I betrayed my wife and was killed by a backstab, I was the Ultimate Hero…",
+      "До того как я изменил жене и погиб от удара в спину, я был Абсолютным героем..."
+    ],
+    [
+      "Before I cheated on my wife and got stabbed in the back with a knife, I was the Ultimate Hero...",
+      "До того как я изменил жене и получил нож в спину, я был Абсолютным героем..."
+    ],
+    [
+      "Before I explain the situation, let's have a drink first, on your tab.",
+      "Прежде чем я объясню ситуацию, давай выпьем. За твой счёт."
+    ],
+    [
+      "Before I got booted, I stashed some god seeds with me. Here, one will get you back up to full health.",
+      "Перед тем как меня выгнали, я прихватил с собой несколько семян богов. Держи: одно полностью восстановит твоё здоровье."
+    ],
+    [
+      "Before I take a bite of dessert, my servants sample it. Lost four to poison already.",
+      "Прежде чем я попробую десерт, его дегустируют мои слуги. Четверо уже погибли от отравления."
+    ],
+    [
+      "Before expressing my thanks, we should make a quick exit. There's the looming threat of the dragon waking up and considering us a snack.",
+      "Прежде чем я поблагодарю тебя, нам нужно поскорее уйти. Есть риск, что дракон проснётся и решит перекусить нами."
+    ],
+    [
+      "Befriend him",
+      "Подружиться с ним"
+    ],
+    [
+      "Beg for alms",
+      "Просить милостыню"
+    ],
+    [
+      "Behind the bar? There's your secret passage. Ring a bell?",
+      "За барной стойкой? Там и находится твой тайный проход. Ничего не напоминает?"
+    ],
+    [
+      "Being a god isn't all it's cracked up to be. We've got to get creative to keep entertained.",
+      "Быть богом не так уж здорово, как кажется. Чтобы не заскучать, приходится проявлять фантазию."
+    ],
+    [
+      "Being an ex-addict, you should take this cash I made. Your heart's in the right place, and you won't waste it on bad stuff.",
+      "Я ведь бывший зависимый, так что забирай эти деньги, которые я заработал. У тебя доброе сердце, и ты не потратишь их на всякую дрянь."
+    ],
+    [
+      "Being eternal has its quirks; a vacation break is just what the doctor ordered.",
+      "У вечной жизни есть свои особенности. Отпуск — именно то, что доктор прописал."
+    ],
+    [
+      "Being the queen I am, I demand a knight beside me – no compromises!",
+      "Я королева и требую, чтобы рядом со мной был рыцарь. Никаких компромиссов!"
+    ],
+    [
+      "Below",
+      "Ниже"
+    ],
+    [
+      "Belzebooby",
+      "Бельзебуби"
+    ],
+    [
+      "Besides being beautiful, you're gentle!",
+      "Ты не только красивая, но и нежная!"
+    ],
+    [
+      "Best wishes, and tread lightly while utilizing those wings…",
+      "Всего наилучшего! И будь осторожен, пользуясь этими крыльями..."
+    ],
+    [
+      "Bet he can't even solve for x",
+      "Спорим, он даже не сможет найти x."
+    ],
+    [
+      "Bet you're curious about why I'm still in this nightgown, huh?",
+      "Держу пари, тебе интересно, почему я до сих пор в этой ночной рубашке, да?"
+    ],
+    [
+      "Bet you're stuffed, but you're missin' out big time!",
+      "Держу пари, ты уже объелся, но многое упускаешь!"
+    ],
+    [
+      "Bet you've seen the chaos in the kingdom since that black market stuff started sellin'. We got a lead on who's behind it...",
+      "Держу пари, ты заметил хаос в королевстве с тех пор, как на чёрном рынке начали торговать этой дрянью. У нас появилась зацепка о том, кто за этим стоит..."
+    ],
+    [
+      "Bet you’re stuffed to the brim, yet oblivious to the feast you’re foregoing!",
+      "Держу пари, ты набил живот до отказа и даже не замечаешь, от какого пира отказываешься!"
+    ],
+    [
+      "Better hold your breath, middle finger's not exactly clean.",
+      "Лучше задержи дыхание: средний палец у меня не слишком чистый."
+    ],
+    [
+      "Better not to know, but I'll give you a heads-up. You're going to be painted red.",
+      "Лучше тебе этого не знать, но я предупрежу: скоро всё вокруг окрасится в красный."
+    ],
+    [
+      "Big Life Potion",
+      "Большое зелье жизни"
+    ],
+    [
+      "Big Strength Potion",
+      "Большое зелье силы"
+    ],
+    [
+      "Big bucks, huh? Want me to stash it? Only I can get into the treasure room.",
+      "Крупная сумма, да? Хочешь, я её припрячу? Только я могу попасть в сокровищницу."
+    ],
+    [
+      "Big dick play",
+      "Игра с большим членом"
+    ],
+    [
+      "Big thanks for keeping it zipped with the blacksmith. How 'bout some spud sacks as a little thank-you?",
+      "Большое спасибо, что сохранил секрет кузнеца. Как насчёт мешочков с картошкой в знак благодарности?"
+    ],
+    [
+      "Biiiiiiiite, biiiiiiiiite everyone!",
+      "Куса-а-а-айте, куса-а-айте всех!"
+    ],
+    [
+      "Birth",
+      "Рождение"
+    ],
+    [
+      "Bite a vampire's neck",
+      "Укусить вампира за шею"
+    ],
+    [
+      "Black",
+      "Чёрный"
+    ],
+    [
+      "Black Cat",
+      "Чёрный кот"
+    ],
+    [
+      "Black Knight of the Empty Throne",
+      "Чёрный рыцарь Пустого трона"
+    ],
+    [
+      "Black Market",
+      "Чёрный рынок"
+    ],
+    [
+      "Blacksmith",
+      "Кузнец"
+    ],
+    [
+      "Blacksmith's needle",
+      "Игла кузнеца"
     ]
   ]
 }
