@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 3202,
+  "translated_entries": 3252,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -12812,6 +12812,206 @@
     [
       "FUCK YOU",
       "ПОШЁЛ ТЫ"
+    ],
+    [
+      "NOOO",
+      "НЕЕЕТ"
+    ],
+    [
+      "NOOOOOOOOOOOOO! WHAT HAVE YOU DONE? MY BEAUTY!",
+      "НЕЕЕЕЕЕЕЕТ! ЧТО ТЫ НАТВОРИЛ? МОЯ КРАСОТА!"
+    ],
+    [
+      "NOPE, that's a fail! Trespasser alert! Smashy time AWOOOOOOOOOOOOOOOOOOOOOOO!",
+      "НЕТ, не вышло! Чужак на территории! Пора крушить! АУУУУУУУУУУУУУУУУУУУ!"
+    ],
+    [
+      "NOT AVAILABLE",
+      "НЕДОСТУПНО"
+    ],
+    [
+      "NOTE: This change is purely cosmetic and won't affect your power.",
+      "ПРИМЕЧАНИЕ: это изменение носит исключительно косметический характер и не влияет на твою силу."
+    ],
+    [
+      "NOW YOUR DECISIONS DURING THE GAME WILL GIVE YOU KARMA POINTS.",
+      "ТЕПЕРЬ ТВОИ РЕШЕНИЯ ВО ВРЕМЯ ИГРЫ БУДУТ ПРИНОСИТЬ ОЧКИ КАРМЫ."
+    ],
+    [
+      "Nailed it! How did this not click earlier? Hence the radar's stubborn insistence; the signal's coming from down under... literally!",
+      "Вот оно! Как же я раньше не догадался? Вот почему радар так настойчиво сигналил: источник сигнала находится внизу... буквально под землёй!"
+    ],
+    [
+      "Nailed the job interview! Now what?",
+      "Собеседование прошло успешно! И что теперь?"
+    ],
+    [
+      "Naked",
+      "Голый"
+    ],
+    [
+      "Name your reward, truly. Anything you desire is yours.",
+      "Назови свою награду. Всё, чего пожелаешь, станет твоим."
+    ],
+    [
+      "Nami",
+      "Нами"
+    ],
+    [
+      "Naruto > One Piece",
+      "Наруто > Ван-Пис"
+    ],
+    [
+      "Nautilus",
+      "Наутилус"
+    ],
+    [
+      "Need a power surge? More souls coming right up! There's some fine print in there though...",
+      "Нужен всплеск силы? Сейчас подгоню ещё душ! Правда, там есть мелкий шрифт..."
+    ],
+    [
+      "Need some love here",
+      "Мне бы немного любви"
+    ],
+    [
+      "Negotiate peace with the giants",
+      "Заключить мир с великанами"
+    ],
+    [
+      "Never has advice struck me quite like this before!",
+      "Никогда прежде совет не производил на меня такого впечатления!"
+    ],
+    [
+      "Newborns?",
+      "Новорождённые?"
+    ],
+    [
+      "Next update",
+      "Следующее обновление"
+    ],
+    [
+      "Nice name",
+      "Хорошее имя"
+    ],
+    [
+      "Nice sword",
+      "Хороший меч"
+    ],
+    [
+      "Nice to see you. (what's wrong with this human fish?)",
+      "Рад тебя видеть. (Что не так с этой рыбой-человеком?)"
+    ],
+    [
+      "Nightstand Candle",
+      "Свеча на прикроватной тумбочке"
+    ],
+    [
+      "Ninja",
+      "Ниндзя"
+    ],
+    [
+      "Nnnhac! Hmmm you are very appetizing and salty! Come back here, I promise not to bite you this time! ",
+      "Нннхак! Хммм, ты очень аппетитный и солёный! Возвращайся, обещаю, в этот раз не кусаться! "
+    ],
+    [
+      "No ads",
+      "Без рекламы"
+    ],
+    [
+      "No brawls are allowed inside the bar. On top of that, given the shattered vase and table, you owe for the damages.",
+      "В баре запрещены драки. Кроме того, ты должен возместить ущерб за разбитые вазу и стол."
+    ],
+    [
+      "No chance of beating me, thanks to the Chalice's mojo, we're on a winning streak.",
+      "Тебе меня не победить! Благодаря силе Чаши мы идём от победы к победе."
+    ],
+    [
+      "No going back now. Better hold your breath, middle finger's not exactly clean.",
+      "Пути назад нет. Лучше задержи дыхание: средний палец у меня не слишком чистый."
+    ],
+    [
+      "No grooming? I don't buy that",
+      "Не ухаживаешь за собой? Что-то не верится."
+    ],
+    [
+      "No handouts here, bud. Check back in 2 days at the bar—might have a lil' somethin' for ya.",
+      "Здесь ничего не раздают, приятель. Загляни в бар через 2 дня — может, кое-что для тебя найдётся."
+    ],
+    [
+      "No idea",
+      "Без понятия"
+    ],
+    [
+      "No luck finding her. I even found my dad but buried him again, that worthless old man.",
+      "Не удалось её найти. Я даже отыскал своего отца, но снова закопал этого никчёмного старика."
+    ],
+    [
+      "No magic tricks up your sleeve, but your heart's in the right place. In a stroke of genius, you flip her upside down to keep the red stuff in. Turns out, not the best move - she convulses and dies.",
+      "У тебя нет никаких магических трюков в запасе, но сердце у тебя на правильном месте. В гениальном порыве ты переворачиваешь её вверх ногами, чтобы кровь не вытекала. Оказывается, идея так себе: её бьёт в конвульсиях, и она умирает."
+    ],
+    [
+      "No match there; my mother had an affair and spent a lot of time at the bar. It's possible my actual father hangs out there.",
+      "Не похоже. Моя мать изменила мужу и часто бывала в баре. Возможно, мой настоящий отец проводит там время."
+    ],
+    [
+      "No more executioner gig for me—I've leveled up to queen's slave. Whatever she wants, I do—even ditched the hood.",
+      "С работой палача покончено — теперь я личный раб королевы. Делаю всё, что она пожелает, и даже отказался от капюшона."
+    ],
+    [
+      "No need to write it down, it's quite straightforward.",
+      "Не нужно записывать, всё довольно просто."
+    ],
+    [
+      "No one",
+      "Никто"
+    ],
+    [
+      "No one has ever survived my punch!",
+      "Ещё никто не переживал мой удар!"
+    ],
+    [
+      "No one is unfairly imprisoned.",
+      "Никого не заключают в тюрьму несправедливо."
+    ],
+    [
+      "No one knows its composition for sure. Reports say it greatly increases the person's Strength and Life, but its side effects are unpredictable. ",
+      "Никто точно не знает, из чего оно состоит. По слухам, оно значительно увеличивает силу и здоровье человека, но побочные эффекты непредсказуемы. "
+    ],
+    [
+      "No one turns me down.",
+      "Мне никто не отказывает."
+    ],
+    [
+      "No recollection, no action, am I right?",
+      "Нет воспоминаний — нет и поступка, верно?"
+    ],
+    [
+      "No surprise, just a pleb at heart, aren't you?",
+      "Ничего удивительного. В душе ты всего лишь простолюдин, да?"
+    ],
+    [
+      "No sweat, though. Gold's no problem when you're king. I'll just hike up taxes tomorrow and squeeze the people dry.",
+      "Но ничего страшного. Когда ты король, с золотом проблем нет. Завтра просто повышу налоги и выжму из народа все соки."
+    ],
+    [
+      "No thanks",
+      "Нет, спасибо"
+    ],
+    [
+      "No wait, I'm not here to fight!",
+      "Нет, погоди, я не за тем пришёл, чтобы драться!"
+    ],
+    [
+      "No way",
+      "Ни за что"
+    ],
+    [
+      "No way you could've won—science always prevails! But hey, I ain't the bad guy here.",
+      "Ты никак не мог победить — наука всегда торжествует! Но эй, я ведь не злодей."
+    ],
+    [
+      "No way, he's offing the piglet squad!",
+      "Да ладно, он прикончил целую стаю поросят!"
     ]
   ]
 }
