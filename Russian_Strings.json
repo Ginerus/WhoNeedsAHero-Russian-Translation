@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 3452,
+  "translated_entries": 3484,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -13812,6 +13812,134 @@
     [
       "Or is a family of stones? Maybe they will wake up in a few centuries.",
       "Или это целое семейство камней? Может, они проснутся через несколько столетий."
+    ],
+    [
+      "Or it's you",
+      "Или это ты."
+    ],
+    [
+      "Or, did you hit your head and think, \"Why not try and beat a God today?\"",
+      "Или ты ударился головой и подумал: «А почему бы сегодня не попробовать победить бога?»"
+    ],
+    [
+      "Orange",
+      "Оранжевый"
+    ],
+    [
+      "Orc",
+      "Орк"
+    ],
+    [
+      "Orc King",
+      "Король орков"
+    ],
+    [
+      "Organize the wizard's books",
+      "Разложить книги волшебника"
+    ],
+    [
+      "Ot it's down in the drains",
+      "Оно внизу, в канализации."
+    ],
+    [
+      "Our Father in heaven",
+      "Отче наш, сущий на небесах"
+    ],
+    [
+      "Our Lovely Pets",
+      "Наши милые питомцы"
+    ],
+    [
+      "<color=white>Mima\nSete\nMamão\nMelão\nNhami\nPretão\nMeninão\nFidget\nRubi\nSafira\nYuka\nBrownie\nKira\nSuki\nManinho\nNego\nPaquinho\nMargot\nPiti</color>",
+      "<color=white>Мима\nСете\nМамау\nМелан\nНьями\nПретау\nМенинан\nФиджет\nРуби\nСафира\nЮка\nБрауни\nКира\nСуки\nМанинью\nНегу\nПакинью\nМарго\nПити</color>"
+    ],
+    [
+      "Our only shot at taking down the Chalice of Rebirth is with the blood of a Golden Boar.",
+      "Единственный способ уничтожить Чашу Возрождения — использовать кровь Золотого кабана."
+    ],
+    [
+      "Our only way to win is to merge.",
+      "Наш единственный шанс на победу — объединиться."
+    ],
+    [
+      "Our other game is set in the same universe as Who Needs a Hero?. If you’ve got a moment, check it out too! We’d love your support there <3 ",
+      "Действие нашей другой игры происходит в той же вселенной, что и Who Needs a Hero?. Если у тебя найдётся минутка, загляни и туда! Нам будет очень приятна твоя поддержка <3 "
+    ],
+    [
+      "Our tears can heal any wound. Open up, let me demonstrate!",
+      "Наши слёзы способны исцелить любую рану. Открой рот, я тебе покажу!"
+    ],
+    [
+      "Out of the blue, you're hit with a tidal wave of thanks so intense, it could only be the Creator reaching out to you, the Ultimate Source of all that exists. Word is, you've hit the top tier of the evolution game and are all set for a cosmic merger with the big guy himself.",
+      "Внезапно на тебя обрушивается такая мощная волна благодарности, что её мог послать только Создатель — первоисточник всего сущего. Говорят, ты достиг высшей ступени эволюции и теперь готов к космическому слиянию с самим Всевышним."
+    ],
+    [
+      "Outsiders are not allowed into the city, but I am a very “flexible” guard.",
+      "Чужакам вход в город запрещён, но я очень «сговорчивый» стражник."
+    ],
+    [
+      "Over here, help me! I was swallowed and can't get out!",
+      "Сюда! Помогите мне! Меня проглотили, и я не могу выбраться!"
+    ],
+    [
+      "Overdosed Guard",
+      "Стражник с передозировкой"
+    ],
+    [
+      "Owner of Tavern",
+      "Хозяин таверны"
+    ],
+    [
+      "PAAAIN! Su-sub-stance, I need mo-more. Give it to me now!",
+      "БООООЛЬ! Ве-вещество, мне нужно ещё. Дай его мне сейчас же!"
+    ],
+    [
+      "PACKS",
+      "НАБОРЫ"
+    ],
+    [
+      "PARGE LENIS",
+      "ПАРДЖ ЛЕНИС"
+    ],
+    [
+      "PARGE LENIS = LARGE PENIS",
+      "ПАРДЖ ЛЕНИС = БОЛЬШОЙ ПЕНИС"
+    ],
+    [
+      "PECO PECO",
+      "ПЕКО-ПЕКО"
+    ],
+    [
+      "PEGASUS METEOR FIST!",
+      "МЕТЕОРНЫЙ КУЛАК ПЕГАСА!"
+    ],
+    [
+      "PEPEGA",
+      "ПЕПЕГА"
+    ],
+    [
+      "PHAKE HERO",
+      "ЛЖЕГЕРОЙ"
+    ],
+    [
+      "PIG",
+      "СВИНЬЯ"
+    ],
+    [
+      "PLAY USING THE POWER OF ARTIFICIAL INTELLIGENCE!",
+      "ИГРАЙ С ПОМОЩЬЮ ИСКУССТВЕННОГО ИНТЕЛЛЕКТА!"
+    ],
+    [
+      "PLUS ULTRA!",
+      "ПЛЮС УЛЬТРА!"
+    ],
+    [
+      "POG",
+      "ПОГ"
+    ],
+    [
+      "POG Guard",
+      "ПОГ-СТРАЖНИК"
     ]
   ]
 }
