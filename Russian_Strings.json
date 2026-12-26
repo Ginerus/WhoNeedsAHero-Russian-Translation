@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 2405,
+  "translated_entries": 2455,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -9624,6 +9624,206 @@
     [
       "I'm happy already",
       "Я и так счастлив"
+    ],
+    [
+      "I'm heading home…",
+      "Я отправляюсь домой..."
+    ],
+    [
+      "I'm hungry, wouldn't you have any food?",
+      "Я голоден. Не найдётся ли у тебя еды?"
+    ],
+    [
+      "I'm illiterate",
+      "Я неграмотен"
+    ],
+    [
+      "I'm in dire need of a vacation",
+      "Мне крайне необходим отпуск."
+    ],
+    [
+      "I'm in need of a job, do you want to hire me as your cook?",
+      "Мне нужна работа. Не хочешь нанять меня поваром?"
+    ],
+    [
+      "I'm in! I will find him!",
+      "Я в деле! Я найду его!"
+    ],
+    [
+      "I'm jobless",
+      "Я безработный"
+    ],
+    [
+      "I'm joking",
+      "Я шучу"
+    ],
+    [
+      "I'm just a cuck",
+      "Я всего лишь рогоносец."
+    ],
+    [
+      "I'm keeping an eye on you!",
+      "Я за тобой слежу!"
+    ],
+    [
+      "I'm kinda wise too",
+      "Я тоже кое-что смыслю в мудрости."
+    ],
+    [
+      "I'm looking for PhereTheQueen! She's super dangerous...please let me know if you find her, okay?",
+      "Я ищу PhereTheQueen! Она очень опасна... Пожалуйста, дай мне знать, если найдёшь её, хорошо?"
+    ],
+    [
+      "I'm looking for a new job. I'm looking for a new job.",
+      "Я ищу новую работу. Ищу новую работу."
+    ],
+    [
+      "I'm not",
+      "Я нет"
+    ],
+    [
+      "I'm not a Mage",
+      "Я не маг"
+    ],
+    [
+      "I'm not a bargaining chip",
+      "Я не разменная монета"
+    ],
+    [
+      "I'm not a blacksmith anymore, now I'm working with handmade soaps. I make 'em and scrub people's backs too.",
+      "Я больше не кузнец, теперь я занимаюсь мылом ручной работы. Сам его делаю и ещё спины людям тру."
+    ],
+    [
+      "I'm not dangerous, but I'm going to kill anyone who stops me from getting all the diamonds in the world! ",
+      "Я не опасен, но убью любого, кто помешает мне заполучить все бриллианты мира! "
+    ],
+    [
+      "I'm not good at expressing feelings...",
+      "Мне трудно выражать свои чувства..."
+    ],
+    [
+      "I'm not lying, stones don't lie, you know? I'm going to leave!",
+      "Я не лгу, камни ведь не лгут, понимаешь? Я ухожу!"
+    ],
+    [
+      "I'm not really trying to bring you down here or anything, but that last guard looks like he's been pumpin' some serious juice and is about to go boom.",
+      "Я не пытаюсь тебя запугать, но тот последний стражник выглядит так, будто накачался чем-то серьёзным и вот-вот взорвётся."
+    ],
+    [
+      "I'm on the fence about brewing a potion to speak with animals or unlocking the infernal doorways. Opinions?",
+      "Не могу решить, что делать: сварить зелье для разговора с животными или открыть врата преисподней. Что посоветуешь?"
+    ],
+    [
+      "I'm only going to say this once more. Give up now, and I'll spare your life. What do you say?",
+      "Повторяю в последний раз: сдайся сейчас, и я пощажу тебя. Что скажешь?"
+    ],
+    [
+      "I'm outta here...I just can't",
+      "Я ухожу... Просто не могу больше."
+    ],
+    [
+      "I'm over it, keep the scroll. All I need now is a bath, care to join me?",
+      "Мне уже всё равно, оставь свиток себе. Теперь мне нужна только ванна. Не хочешь присоединиться?"
+    ],
+    [
+      "I'm so exhausted I can still recall when I was but an egg.",
+      "Я так устал, что ещё помню времена, когда был всего лишь яйцом."
+    ],
+    [
+      "I'm so hungry!",
+      "Я так голоден!"
+    ],
+    [
+      "I'm so hungry, lucky for us that the gods are so generous and kind.",
+      "Я так голоден! Хорошо, что боги такие щедрые и добрые."
+    ],
+    [
+      "I'm so wasted",
+      "Я в полном отключении"
+    ],
+    [
+      "I'm soooo scared! Hug meee!",
+      "Мне та-а-ак страшно! Обними-и-и меня!"
+    ],
+    [
+      "I'm sooooo scared! Hug meee from behind!",
+      "Мне та-а-а-ак страшно! Обними-и-и меня сзади!"
+    ],
+    [
+      "I'm sorry I got worked up. I'll introduce myself now. I am Juggermon, the NEXT SUPREME HERO!!!",
+      "Прости, что я так разошёлся. Позволь представиться. Я Джаггермон, СЛЕДУЮЩИЙ ВЕРХОВНЫЙ ГЕРОЙ!!!"
+    ],
+    [
+      "I'm sorry again...Alright! My real goal is.... hmmmmm... I don't have a goal, I just want to humiliate and kill everyone.",
+      "Ещё раз извини... Ладно! На самом деле моя цель... хмммм... У меня нет цели, я просто хочу унижать и убивать всех подряд."
+    ],
+    [
+      "I'm sorry, I didn't mean to offend you.",
+      "Прости, я не хотел тебя обидеть."
+    ],
+    [
+      "I'm sorry.",
+      "Извини."
+    ],
+    [
+      "I'm sorry. Deep down, I knew I shouldn't loot tombs.",
+      "Прости. В глубине души я знал, что не стоит грабить гробницы."
+    ],
+    [
+      "I'm stronger. You weak.",
+      "Я сильнее. Ты слабый."
+    ],
+    [
+      "I'm sure he'll be thrilled to hear that.",
+      "Уверен, он будет в восторге, когда это услышит."
+    ],
+    [
+      "I'm sure you can find it.",
+      "Уверен, ты сможешь это найти."
+    ],
+    [
+      "I'm surely losing my mind...",
+      "Кажется, я окончательно схожу с ума..."
+    ],
+    [
+      "I'm the Serpent's Head, and as you can see, I'm just a head.",
+      "Я Голова Змея, и, как видишь, я всего лишь голова."
+    ],
+    [
+      "I'm the one who fired her, but I can also have him banished from this world if you don't wish to be pestered again. What do you say?",
+      "Это я её уволил, но могу также изгнать его из этого мира, если ты больше не хочешь, чтобы он тебя донимал. Что скажешь?"
+    ],
+    [
+      "I'm the only child",
+      "Я единственный ребёнок"
+    ],
+    [
+      "I'm thirsty give me milk",
+      "Я хочу пить, дай мне молока"
+    ],
+    [
+      "I'm thirsty, spill it out",
+      "Я хочу пить, выкладывай"
+    ],
+    [
+      "I'm tired of mining, could you lend me a hand?",
+      "Я устал копать в шахте. Не поможешь мне?"
+    ],
+    [
+      "I'm trying to concentrate here...",
+      "Я пытаюсь сосредоточиться..."
+    ],
+    [
+      "I'm very happy to know about it. I have to leave now, 2023 is at War!...and Grimar's kingdom needs you! ",
+      "Я очень рад это слышать. А теперь мне пора: в 2023 году идёт война!... И королевству Гримар нужен ты! "
+    ],
+    [
+      "I'm very stuffed... I think I'm going to be sick. Here, keep these gold coins.",
+      "Я объелся... Кажется, меня сейчас вырвет. Вот, забери эти золотые монеты."
+    ],
+    [
+      "I've already been hired, but I always get paid in advance. If I make it out alive, we'll chat again.",
+      "Меня уже наняли, но я всегда получаю оплату заранее. Если выживу, ещё поговорим."
     ]
   ]
 }
