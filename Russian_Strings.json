@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 3931,
+  "translated_entries": 4008,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -15728,6 +15728,314 @@
     [
       "So, now what? Paying off karmic debt isn’t as easy as shopping, you know.",
       "И что теперь? Расплатиться с кармическими долгами не так просто, как сходить за покупками, знаешь ли."
+    ],
+    [
+      "So, tell me, what did you read in the scroll?",
+      "Итак, скажи, что ты прочитал в свитке?"
+    ],
+    [
+      "So, wave goodbye to the days of mere heroics! You've upgraded to ultimate creator status, complete with godly powers. Why not whip up a couple of universes while you're at it? You've got the magic touch, after all.",
+      "Итак, прощай времена простого героизма! Теперь ты — величайший создатель, наделённый божественной силой. Почему бы заодно не создать пару вселенных? Ведь у тебя золотые руки."
+    ],
+    [
+      "So, we cross paths at last. Gotta admit, it was quite the ride.",
+      "Итак, наши пути наконец пересеклись. Признаю, путешествие было нелёгким."
+    ],
+    [
+      "So, what's the deal?",
+      "Ну, в чём дело?"
+    ],
+    [
+      "So, why the delay?",
+      "Ну и почему ты задержался?"
+    ],
+    [
+      "So, you're goin' for Very Hard Mode, huh? Got it. See you on the flip side, and good luck!",
+      "Значит, выбираешь очень сложный режим, да? Понял. Увидимся по ту сторону и удачи!"
+    ],
+    [
+      "So, you're the hero everyone's buzzing about? Interesting...",
+      "Так ты и есть тот герой, о котором все говорят? Интересно..."
+    ],
+    [
+      "So? good? Are you not hallucinating...?",
+      "Ну что? Хорошо? Ты ведь не галлюцинируешь...?"
+    ],
+    [
+      "Soft and comfortable, the most comfortable chair in the forest.",
+      "Мягкое и удобное — самое комфортное кресло во всём лесу."
+    ],
+    [
+      "Solve the mystery of the frozen lake",
+      "Разгадать тайну замёрзшего озера"
+    ],
+    [
+      "Some adventurers are after a larger group to collect rare items, should I call them to our group?",
+      "Некоторые искатели приключений хотят собрать большую группу для поиска редких предметов. Позвать их к нам?"
+    ],
+    [
+      "Some other time then, now I'm really busy.",
+      "Тогда в другой раз, сейчас я действительно занят."
+    ],
+    [
+      "Some will say it's a horse with makeup, but it's a Unicorn",
+      "Кто-то скажет, что это лошадь с макияжем, но это единорог."
+    ],
+    [
+      "Some will say it's clogged, the optimistic overweight one will say abundance of food.",
+      "Кто-то скажет, что оно засорилось, а оптимистичный толстяк — что еды в избытке."
+    ],
+    [
+      "Someday you will need my help too!",
+      "Однажды и тебе понадобится моя помощь!"
+    ],
+    [
+      "Someone said I'm not a looker 'cause a lady swiped my charm. Time for a chat, don't you think? I need some answers!",
+      "Кто-то сказал, что я не красавец, потому что одна дама украла мой амулет. Пора поговорить, не находишь? Мне нужны ответы!"
+    ],
+    [
+      "Sometimes I think... now that my brother is gone I don't need to share my girlfriend with him anymore. And all thanks to you.",
+      "Иногда я думаю... Теперь, когда моего брата нет, мне больше не придётся делить с ним девушку. И всё благодаря тебе."
+    ],
+    [
+      "Sometimes, answers dance right before us, but we're too busy to notice.",
+      "Иногда ответы прямо перед нами, но мы слишком заняты, чтобы их заметить."
+    ],
+    [
+      "Sometimes, when I'm walking down the road alone, I wonder if someone is following me. Maybe it's a lurking thief... or just my shadow messin' with me.",
+      "Иногда, когда я иду по дороге один, мне кажется, что кто-то следует за мной. Может, это затаившийся вор... А может, просто моя тень надо мной подшучивает."
+    ],
+    [
+      "Soo hot",
+      "Так жарко"
+    ],
+    [
+      "Sooo brave! Here, have some of my milk, mermaids can't drink from their own.",
+      "Какой храбрец! На, попробуй моего молока. Русалки не могут пить собственное."
+    ],
+    [
+      "Sorry",
+      "Извини"
+    ],
+    [
+      "Sorry, I don't understand.",
+      "Извини, я не понимаю."
+    ],
+    [
+      "Sorry, but Celestial Vomit is not available today.",
+      "Извини, но Небесная блевотина сегодня закончилась."
+    ],
+    [
+      "Sorry, but we’re fresh out of Sacred Secretion today.",
+      "Извини, но Священный секрет сегодня закончился."
+    ],
+    [
+      "Sorry, my memory has been failing.",
+      "Извини, у меня подводит память."
+    ],
+    [
+      "Sound design",
+      "Звуковой дизайн"
+    ],
+    [
+      "Sounds like you've caught a bit too much sun.",
+      "Похоже, ты слишком долго пробыл на солнце."
+    ],
+    [
+      "South",
+      "Юг"
+    ],
+    [
+      "Spare me the sweet talk, it's not like you won the jackpot at birth either...",
+      "Избавь меня от сладких речей. Не то чтобы ты родился с выигрышным билетом..."
+    ],
+    [
+      "Spare me! Here, take my life savings! I had set it aside for my little girl's studies.",
+      "Пощади меня! Вот, забирай все мои сбережения! Я откладывал их на учёбу своей маленькой дочери."
+    ],
+    [
+      "Speaking of which, I made some soaps for the Executioner, have you seen him around?",
+      "Кстати, я изготовил немного мыла для палача. Ты не видел его поблизости?"
+    ],
+    [
+      "Speaking of which, mind placing those sunbathers in nearby waste? They weren't up for some ball action.",
+      "Кстати, не мог бы ты выбросить тех загорающих в ближайшую мусорку? Они не захотели поиграть в мяч."
+    ],
+    [
+      "Special Thanks",
+      "Особая благодарность"
+    ],
+    [
+      "<color=white>Cosmos (God),Saitama, Niqula, (zeroBeta), WolfSolitário, STARKLEE, Yatu, King Dragon</color>",
+      "<color=white>Cosmos (God), Saitama, Niqula, (zeroBeta), WolfSolitário, STARKLEE, Yatu, King Dragon</color>"
+    ],
+    [
+      "Special Thanks to the Heroes",
+      "Особая благодарность героям"
+    ],
+    [
+      "<color=white>Niqula, Saitama, King Dragon, \nMonei, LordThoran, Aras\nWolfSolitario, Matooso, \nNi, Arthursan, Bruno Trezzi\nVicente Giacomini, Starklee\nColie, Yuri Vinicius (Dino.39X)\nRanvus, Sakuta, zeroBell\nZinc.orporate, Dragmar, Flamey\nZakepmeh,Wolfsolitario,omateco\nlekefoda, Des, NPC, luqwe\nAbraham-TJ, Draco, Dajani\nArleking, Junu, ManuKVI, Atumdelata321\nreteautergam, souz, LuiH02, HonkDog\nFelos, Babuzinn, Kissol, Moneiu,\nDennisBR, Okami The Creator,\nGabrielpess, ANTONIOCRAZY600\nhelin, Pc, DARK442ST, manoel\nSushi, Dio Brandowski, Davi\nJuuJ, Zephyr, Scahlen, Sir Keithhhh\nRafaelPT, Bobercules, akires1573\nAkcrai, guaxilin, Dio-Chad, pipe690\nShádou_o_urisso, GkZz, Hestia\nCyrius Bernardo, tio rex, Negan\nFIDDLEMYSTICK, Snowy, Mathzzz\nChecko, Aisaka, Kaiky_99, Deep\nreinowberry, HECTORG505, kuzu\nEl Perrito Super Gordito, alem0849\ngod_hakai, shadow_kvz, coolgamer14344\ncaiots, ultascooby__doo123, Tatsukisa\ngustwastaken, sam, Breno, PandaCRAZY\nMaxi, Voidziin, irineu, m_i_k_e_y3, milo103\nthomazshelby22, kavetum, King Dragon\nracoonboy149, STARKLEE, Luan\nRonaldo Convertido, JPBR0912, Tarima\nAaronRdz36, GUILHERME 2077\npendejosaurio, BELL, Mclovin Edu\nviniackermankkj, NobodySpecial, Hiro\nNatan, batatabatata_, batata, koromin123\nluffyzin, nubis_br, gañil, erick_2.0\nabajurcadeirante, Liatris(Praise the Moon)\nDroid, maga du bem, Metazoanglob3\nDR. ButSex, J4ckiwi, toni_boladao,\nI_have_a_mental_disorder, dnkk7\nkingzinho, Jason5466, DuckyBoi\nGabrielcomun, joseotaku123, Ary,\nCapitão Ghost, Andrew(Andy), fznXM\nbrunin7936, i_am_noob572814, zack\nlucky18, floridaman, Pedro(pito),xdbro__\nnightmare, vargo1224, Asadore, Ghost\ndudu_gg, Popcat, shimura146, UrhanGOD1724\nmiranha cuiabano, my name is dinosaru\ngabgamer33, oRaposa, kingCRB_\nTenebrosus(ÉoPop), plingo9622\nDiego Costa7777, Touka, Marcelino\nséculo perdido, hakedbyangel\nkayck5485, SR CORT, primedark\nICEDEMONFOXY, colie_bd, gustavoxx0\nSleepygoo, Andre, Scottkkj, pedrinhoADM\nJake, Pirinlampo, alguien, KKdvzyn, LUC\nGOD OF INFINITY, john_killer, idot\nkingzera_bjj, eugene lionheart (S-176)\nphobia the squirrelite emperor, Arthur Morgan\nReader, cenci_ferdan, Leonardo, Equallake\nX9Torrado, origami6990, rafael_ar_, Muta Mutic29\nGuiyzer, xtudo, Akira, King, Solidryan, Yatu\nGregory, Zeus, over_power, Bugado\nJeff223.3479, Yan_josefino, El_cojeabuelas3000\nCwolf714, memeenjoyer_01373, Rafael\ndjfjfjkdkdkfjdk, Fear, Alex, Autokiller11, Emebalt\nKaider, Ramiro, Lucas6969, Hillesheim9167\nNatsuninho_, DoumaKing, DUCORTE, freit4s\nEspadachim negro2.0, Nxx, Pedro Henrique\nVini01903, Exray sing, Miguel Vitor Rodrigo\nPaulo Cesar Pedroza, Hikari, Zanelapiz</color>",
+      "<color=white>Niqula, Saitama, King Dragon, \nMonei, LordThoran, Aras\nWolfSolitario, Matooso, \nNi, Arthursan, Bruno Trezzi\nVicente Giacomini, Starklee\nColie, Yuri Vinicius (Dino.39X)\nRanvus, Sakuta, zeroBell\nZinc.orporate, Dragmar, Flamey\nZakepmeh,Wolfsolitario,omateco\nlekefoda, Des, NPC, luqwe\nAbraham-TJ, Draco, Dajani\nArleking, Junu, ManuKVI, Atumdelata321\nreteautergam, souz, LuiH02, HonkDog\nFelos, Babuzinn, Kissol, Moneiu,\nDennisBR, Okami The Creator,\nGabrielpess, ANTONIOCRAZY600\nhelin, Pc, DARK442ST, manoel\nSushi, Dio Brandowski, Davi\nJuuJ, Zephyr, Scahlen, Sir Keithhhh\nRafaelPT, Bobercules, akires1573\nAkcrai, guaxilin, Dio-Chad, pipe690\nShádou_o_urisso, GkZz, Hestia\nCyrius Bernardo, tio rex, Negan\nFIDDLEMYSTICK, Snowy, Mathzzz\nChecko, Aisaka, Kaiky_99, Deep\nreinowberry, HECTORG505, kuzu\nEl Perrito Super Gordito, alem0849\ngod_hakai, shadow_kvz, coolgamer14344\ncaiots, ultascooby__doo123, Tatsukisa\ngustwastaken, sam, Breno, PandaCRAZY\nMaxi, Voidziin, irineu, m_i_k_e_y3, milo103\nthomazshelby22, kavetum, King Dragon\nracoonboy149, STARKLEE, Luan\nRonaldo Convertido, JPBR0912, Tarima\nAaronRdz36, GUILHERME 2077\npendejosaurio, BELL, Mclovin Edu\nviniackermankkj, NobodySpecial, Hiro\nNatan, batatabatata_, batata, koromin123\nluffyzin, nubis_br, gañil, erick_2.0\nabajurcadeirante, Liatris(Praise the Moon)\nDroid, maga du bem, Metazoanglob3\nDR. ButSex, J4ckiwi, toni_boladao,\nI_have_a_mental_disorder, dnkk7\nkingzinho, Jason5466, DuckyBoi\nGabrielcomun, joseotaku123, Ary,\nCapitão Ghost, Andrew(Andy), fznXM\nbrunin7936, i_am_noob572814, zack\nlucky18, floridaman, Pedro(pito),xdbro__\nnightmare, vargo1224, Asadore, Ghost\ndudu_gg, Popcat, shimura146, UrhanGOD1724\nmiranha cuiabano, my name is dinosaru\ngabgamer33, oRaposa, kingCRB_\nTenebrosus(ÉoPop), plingo9622\nDiego Costa7777, Touka, Marcelino\nséculo perdido, hakedbyangel\nkayck5485, SR CORT, primedark\nICEDEMONFOXY, colie_bd, gustavoxx0\nSleepygoo, Andre, Scottkkj, pedrinhoADM\nJake, Pirinlampo, alguien, KKdvzyn, LUC\nGOD OF INFINITY, john_killer, idot\nkingzera_bjj, eugene lionheart (S-176)\nphobia the squirrelite emperor, Arthur Morgan\nReader, cenci_ferdan, Leonardo, Equallake\nX9Torrado, origami6990, rafael_ar_, Muta Mutic29\nGuiyzer, xtudo, Akira, King, Solidryan, Yatu\nGregory, Zeus, over_power, Bugado\nJeff223.3479, Yan_josefino, El_cojeabuelas3000\nCwolf714, memeenjoyer_01373, Rafael\ndjfjfjkdkdkfjdk, Fear, Alex, Autokiller11, Emebalt\nKaider, Ramiro, Lucas6969, Hillesheim9167\nNatsuninho_, DoumaKing, DUCORTE, freit4s\nEspadachim negro2.0, Nxx, Pedro Henrique\nVini01903, Exray sing, Miguel Vitor Rodrigo\nPaulo Cesar Pedroza, Hikari, Zanelapiz</color>"
+    ],
+    [
+      "Spiky",
+      "Колючий"
+    ],
+    [
+      "Spilled blood",
+      "Пролитая кровь"
+    ],
+    [
+      "Spineless wretch!",
+      "Бесхребетный мерзавец!"
+    ],
+    [
+      "Spoiled Cheese",
+      "Испорченный сыр"
+    ],
+    [
+      "Spoiled cheese from days ago. It can heal you but can also poison you.",
+      "Сыр, испортившийся несколько дней назад. Он может исцелить тебя, но также способен отравить."
+    ],
+    [
+      "Spot on! The journey of learning and evolving never ends for us.",
+      "Именно! Путь познания и развития для нас никогда не заканчивается."
+    ],
+    [
+      "Spotless and dust-free, this chest in the old library was oddly suspicious. And rightly so—it's a Mimic! Upon opening, it bites off all your fingers.",
+      "Этот сундук в старой библиотеке был безупречно чистым, что выглядело подозрительно. И не зря — это мимик! Стоит его открыть, как он откусывает тебе все пальцы."
+    ],
+    [
+      "Spud-tastic!",
+      "Картофельно!"
+    ],
+    [
+      "Squish squish!",
+      "Хлюп-хлюп!"
+    ],
+    [
+      "Sr. Edward",
+      "Сэр Эдвард"
+    ],
+    [
+      "Sssssince you sssspeak with animalsss, let me tell you sssomething...Never, under any circumstancesss, trust sssnakess.",
+      "Раз уж ты умеешь разговаривать с животными, позволь сказать тебе кое-что... Никогда, ни при каких обстоятельствах, не доверяй змеям."
+    ],
+    [
+      "Sssssssshh! SILENCE!",
+      "Тсссссс! ТИШИНА!"
+    ],
+    [
+      "Starving Baby Dragon",
+      "Голодный детёныш дракона"
+    ],
+    [
+      "Starving to Death",
+      "Умирающий от голода"
+    ],
+    [
+      "Stay back.",
+      "Не подходи."
+    ],
+    [
+      "Stay here",
+      "Оставайся здесь"
+    ],
+    [
+      "Steal",
+      "Украсть"
+    ],
+    [
+      "Steal him",
+      "Похитить его"
+    ],
+    [
+      "Steal his axe!",
+      "Укради его топор!"
+    ],
+    [
+      "Steal the queen's panties",
+      "Украсть трусики королевы"
+    ],
+    [
+      "Steffo",
+      "Стеффо"
+    ],
+    [
+      "Step by Step",
+      "Шаг за шагом"
+    ],
+    [
+      "Step closer and give me a hug from the back.",
+      "Подойди поближе и обними меня сзади."
+    ],
+    [
+      "Stick",
+      "Палка"
+    ],
+    [
+      "Sticky Slime",
+      "Липкий слизень"
+    ],
+    [
+      "Still want to punch me in the face?",
+      "Всё ещё хочешь ударить меня по лицу?"
+    ],
+    [
+      "Stinkin' thieves swiped my goods and took a dump on my rug. Good thing poop's got some value...",
+      "Вонючие воры стащили мои товары и нагадили на ковёр. Хорошо хоть навоз чего-то да стоит..."
+    ],
+    [
+      "Stinking",
+      "Вонючий"
+    ],
+    [
+      "Stone Sink",
+      "Каменная раковина"
+    ],
+    [
+      "Stool Cushion",
+      "Подушка для табурета"
+    ],
+    [
+      "Stool with Nail",
+      "Табурет с гвоздём"
+    ],
+    [
+      "Stop killing this poor animals",
+      "Хватит убивать этих бедных животных"
+    ],
+    [
+      "Stop monsters from using drugs",
+      "Остановить распространение наркотиков среди монстров"
+    ],
+    [
+      "Store",
+      "Магазин"
+    ],
+    [
+      "Straw Bed",
+      "Соломенная кровать"
+    ],
+    [
+      "Straw Chair",
+      "Соломенный стул"
+    ],
+    [
+      "Straw Hat",
+      "Соломенная шляпа"
+    ],
+    [
+      "Straw formerly used in the stable, where two horses made love in the moonlight.",
+      "Солома из конюшни, где две лошади занимались любовью при лунном свете."
+    ],
+    [
+      "Strength",
+      "Сила"
+    ],
+    [
+      "Strike first before he strikes.",
+      "Ударь первым, пока он не ударил тебя."
     ]
   ]
 }
