@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 322,
+  "translated_entries": 372,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -1292,6 +1292,206 @@
     [
       "Actually there is no story, just never, never look at his third eye or his balls. Many adventurers disappeared after that.",
       "Вообще-то никакой истории нет. Просто никогда, слышишь, никогда не смотри ему в третий глаз или на его яйца. После этого пропало много искателей приключений."
+    ],
+    [
+      "Actually there is no story, just never, never look at his third eye. Many adventurers disappeared after that.",
+      "Вообще-то никакой истории нет. Просто никогда, слышишь, никогда не смотри ему в третий глаз. После этого пропало много искателей приключений."
+    ],
+    [
+      "Actually, he's my puppet. If you saw how he handles his sword, you'd be in awe too.",
+      "Вообще-то он моя марионетка. Если бы ты видел, как он управляется с мечом, ты бы тоже пришёл в восторг."
+    ],
+    [
+      "Actually, we should team up! Together, we can change the world as we please! What do you say?",
+      "Вообще-то нам стоит объединиться! Вместе мы сможем изменить мир так, как захотим! Что скажешь?"
+    ],
+    [
+      "Add a touch of nature to your home and increase the amount of oxygen in your home.",
+      "Добавь немного природы в свой дом и увеличь содержание кислорода в помещении."
+    ],
+    [
+      "Adopt",
+      "Усыновить"
+    ],
+    [
+      "Adventurer's Cloak",
+      "Плащ искателя приключений"
+    ],
+    [
+      "Afraid of swords?",
+      "Боишься мечей?"
+    ],
+    [
+      "After I'm done with you, the next in line is that woman pulling the strings.",
+      "Когда я с тобой закончу, следующей будет та женщина, которая всем заправляет."
+    ],
+    [
+      "After a roughing up from Mountain? I'll pass...",
+      "После взбучки от Горы? Нет уж, увольте..."
+    ],
+    [
+      "After all, it's a treasure map we're talking about, right?",
+      "В конце концов, речь ведь идёт о карте сокровищ, верно?"
+    ],
+    [
+      "After all, we're merely a senior citizen sporting some new threads.",
+      "В конце концов, мы всего лишь пожилой человек в обновках."
+    ],
+    [
+      "After my beloved passed away, nights have been so long and cold. I miss her so much.",
+      "После смерти моей любимой ночи стали такими долгими и холодными. Я так по ней скучаю."
+    ],
+    [
+      "After our chat, I got a resignation letter. Looks like the Big Guy upstairs was eavesdropping.",
+      "После нашего разговора я получил заявление об увольнении. Похоже, Всевышний подслушивал."
+    ],
+    [
+      "After purchasing, receive any reward for ads instantly without having to watch anything.",
+      "После покупки получай любые награды за рекламу мгновенно, не просматривая ролики."
+    ],
+    [
+      "After that, I can't remember a thing...",
+      "После этого я ничего не помню..."
+    ],
+    [
+      "After you released me, a slave trader captured me. Now I'm waiting for them to feed me to the lions.",
+      "После того как ты освободил меня, меня схватил работорговец. Теперь я жду, когда меня скормят львам."
+    ],
+    [
+      "After you saved me, I couldn't stop thinking about you.",
+      "После того как ты спас меня, я не мог перестать думать о тебе."
+    ],
+    [
+      "After your wish is granted, the spheres will scatter around the world, waiting to be found again!",
+      "Когда твоё желание исполнится, сферы разлетятся по всему миру и будут ждать, пока их снова найдут!"
+    ],
+    [
+      "Again we try!",
+      "Попробуем ещё раз!"
+    ],
+    [
+      "Again?",
+      "Опять?"
+    ],
+    [
+      "Age-old Manuscript",
+      "Древняя рукопись"
+    ],
+    [
+      "Aggressive Kobold",
+      "Агрессивный кобольд"
+    ],
+    [
+      "Agressive Kobold Carpet",
+      "Ковёр с агрессивным кобольдом"
+    ],
+    [
+      "Ah, look who walked in, Mr. Brave! Are you here to lose some more brain cells to me?",
+      "А, посмотрите, кто пожаловал, храбрец! Пришёл потерять ещё немного мозгов из-за меня?"
+    ],
+    [
+      "Ain't it weird you can't see your own skeleton?",
+      "Разве не странно, что ты не можешь увидеть собственный скелет?"
+    ],
+    [
+      "Albino",
+      "Альбинос"
+    ],
+    [
+      "Albino Rat Warrior",
+      "Крыс-воин альбинос"
+    ],
+    [
+      "Alchemist",
+      "Алхимик"
+    ],
+    [
+      "Alchemy table",
+      "Алхимический стол"
+    ],
+    [
+      "Alien",
+      "Пришелец"
+    ],
+    [
+      "All I need's a trusty shield, harming others just ain't my style.",
+      "Мне нужен лишь надёжный щит. Причинять вред другим — не в моём стиле."
+    ],
+    [
+      "All good what about you?",
+      "Всё хорошо, а у тебя?"
+    ],
+    [
+      "All power",
+      "Вся сила"
+    ],
+    [
+      "All quiet now? Great! I've got a promise to keep.",
+      "Теперь всё спокойно? Отлично! Мне нужно сдержать обещание."
+    ],
+    [
+      "All right, I confess! I'm running some experiments with dwarves and creating giants. But it's for a good cause, you have to believe me!",
+      "Ладно, признаюсь! Я провожу эксперименты с гномами и создаю великанов. Но всё это ради благой цели, ты должен мне поверить!"
+    ],
+    [
+      "All right, may you come back with a clearer mind in your next life.",
+      "Что ж, пусть в следующей жизни твой разум будет яснее."
+    ],
+    [
+      "All set, if you were possessed, not anymore.",
+      "Готово. Если ты был одержим, то теперь уже нет."
+    ],
+    [
+      "All souls find their finale, a few merely require a gentle push.",
+      "Все души рано или поздно находят свой конец. Некоторым лишь нужно слегка помочь."
+    ],
+    [
+      "All things considered, I've led a life with no remorse. Given another chance, I'd do everything the same, barring this execution bit...",
+      "В целом я прожил жизнь без сожалений. Получи я второй шанс, я поступил бы точно так же — разве что без этой казни..."
+    ],
+    [
+      "Almost a Hero",
+      "Почти герой"
+    ],
+    [
+      "Already bought the tickets",
+      "Билеты уже куплены"
+    ],
+    [
+      "Alright",
+      "Ладно"
+    ],
+    [
+      "Alright now let's measure your strength, please stand still!",
+      "Хорошо, теперь измерим твою силу. Пожалуйста, стой спокойно!"
+    ],
+    [
+      "Alright then.",
+      "Ну что ж."
+    ],
+    [
+      "Alright then. But I need you to take this seriously.",
+      "Ладно. Но мне нужно, чтобы ты отнёсся к этому серьёзно."
+    ],
+    [
+      "Alright, I'll get back to work.",
+      "Ладно, вернусь к работе."
+    ],
+    [
+      "Alright, I'll let them know!",
+      "Хорошо, я им передам!"
+    ],
+    [
+      "Alright, I'm feeling better today...",
+      "Ладно, сегодня я чувствую себя лучше..."
+    ],
+    [
+      "Alright, I've gotten used to it by now.",
+      "Ладно, я уже привык к этому."
+    ],
+    [
+      "Alright, buckle up…",
+      "Ладно, пристегнись..."
     ]
   ]
 }
