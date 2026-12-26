@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 3402,
+  "translated_entries": 3452,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -13612,6 +13612,206 @@
     [
       "Okay, now my brother should be able to rest in peace!",
       "Хорошо, теперь мой брат сможет покоиться с миром!"
+    ],
+    [
+      "Okay, now you're a demon too! See you around, bro! cya!",
+      "Ладно, теперь ты тоже демон! Ещё увидимся, братан! Пока!"
+    ],
+    [
+      "Okay, registration is now closed. In a few days I'll be back to let you know the date of your first fight.",
+      "Хорошо, регистрация закрыта. Через несколько дней я вернусь и сообщу дату твоего первого боя."
+    ],
+    [
+      "Okay, the job is done. That giant will never bother you again... Here is some proof, his toenail for you.",
+      "Готово. Этот великан больше никогда тебя не побеспокоит... Вот доказательство — его ноготь на ноге."
+    ],
+    [
+      "Okay, well, I'll go find another victim to steal from, see you later. ",
+      "Ладно, пойду искать следующую жертву для ограбления. До встречи. "
+    ],
+    [
+      "Okay, well, maybe you can help us with these attacks. ",
+      "Что ж, может, ты поможешь нам разобраться с этими нападениями. "
+    ],
+    [
+      "Okay, well, now I'm going to steal again, but first I need to escape from here before the guards arrive.",
+      "Ладно, теперь я снова пойду воровать, но сначала нужно сбежать отсюда, пока не появились стражники."
+    ],
+    [
+      "Okay, you are not in the mood!",
+      "Ладно, ты не в настроении!"
+    ],
+    [
+      "Okay.",
+      "Хорошо."
+    ],
+    [
+      "Okay... just be careful... the monsters are everywhere! Let me heal at least one of your wounds.",
+      "Ладно... Только будь осторожен... Монстры повсюду! Позволь хотя бы одну твою рану исцелить."
+    ],
+    [
+      "Old Lady",
+      "Старушка"
+    ],
+    [
+      "Old laady?",
+      "Стару-у-ушка?"
+    ],
+    [
+      "Old lady?",
+      "Старушка?"
+    ],
+    [
+      "Omenare imperavi",
+      "Оменаре имперавай"
+    ],
+    [
+      "Omenare imperavi emulari",
+      "Оменаре имперавай эмуляри"
+    ],
+    [
+      "Omg",
+      "О боже"
+    ],
+    [
+      "Omg he killed someone, look his bag!",
+      "О боже, он кого-то убил! Посмотри на его сумку!"
+    ],
+    [
+      "Ommmmmm.",
+      "Оммммм."
+    ],
+    [
+      "On Wednesdays, we've got this secret gathering under the church. Dwarves come together for some good ol' carnal fun. Wanna partake?",
+      "По средам у нас проходит тайное собрание под церковью. Гномы собираются там ради старых добрых плотских утех. Хочешь присоединиться?"
+    ],
+    [
+      "On the hunt for the Forge Master as well? Rumor has it, he's a massive Golden Boar.",
+      "Ты тоже ищешь Мастера кузни? Говорят, он огромный Золотой кабан."
+    ],
+    [
+      "On your tab of course, you're the hero here.",
+      "Разумеется, за твой счёт. Ты же здесь герой."
+    ],
+    [
+      "One day I hunted a gold dear",
+      "Однажды я охотился на золотого оленя."
+    ],
+    [
+      "One day I will take you there then, but now I am too busy doing nothing.",
+      "Однажды я отведу тебя туда, но сейчас я слишком занят тем, что ничего не делаю."
+    ],
+    [
+      "One day all of this will make sense to us, do not worry.",
+      "Однажды всё это станет нам понятно, не волнуйся."
+    ],
+    [
+      "One day you are the hunt, and the next you are the hunted. And apparently today I am the hunted. ",
+      "Сегодня ты охотник, а завтра — добыча. И, похоже, сегодня добыча — я. "
+    ],
+    [
+      "One is enough. The human body contains 206 bones, I think that should do it. Unless it's a dwarf, then I'm gonna need two of them.",
+      "Одного достаточно. В человеческом теле 206 костей, думаю, этого хватит. Разве что это гном — тогда мне понадобятся двое."
+    ],
+    [
+      "One of your followers killed my brother and I demand a sacrifice.",
+      "Один из твоих последователей убил моего брата, и я требую жертву."
+    ],
+    [
+      "Only a being who's lived more than 10 millennia and is yet among the living holds the key to their location, given their age-old nature.",
+      "Лишь существо, прожившее более десяти тысячелетий и всё ещё живое, знает, где они находятся, ведь они существуют с незапамятных времён."
+    ],
+    [
+      "Only me",
+      "Только я"
+    ],
+    [
+      "Only mermaids surpass elves in milk production. Give it a taste; it's quite sweet.",
+      "По выработке молока эльфов превосходят только русалки. Попробуй — оно довольно сладкое."
+    ],
+    [
+      "Ooh god, I'll keep looking for her. Here take these gold coins, I still need your help to find her.",
+      "О боже, я продолжу её искать. Вот, возьми эти золотые монеты. Мне всё ещё нужна твоя помощь в поисках."
+    ],
+    [
+      "Oooh that's good news! I'll hurry up before it's too late!",
+      "О-о-о, отличные новости! Потороплюсь, пока не стало слишком поздно!"
+    ],
+    [
+      "Oooinc! (I think he considers me his friend)",
+      "Хрю! (Кажется, он считает меня своим другом.)"
+    ],
+    [
+      "Oookay! Math time. Whatcha think... 7 times 8?",
+      "Лааадно! Время математики. Как думаешь... сколько будет 7 умножить на 8?"
+    ],
+    [
+      "Ooomgg!",
+      "О боже мой!"
+    ],
+    [
+      "Ooooinc! (I think he hates me)",
+      "Хрю! (Кажется, он меня ненавидит.)"
+    ],
+    [
+      "Ooooinc! (I think he likes me)",
+      "Хрю! (Кажется, я ему нравлюсь.)"
+    ],
+    [
+      "Ooooinc! (I think he's lost)",
+      "Хрю! (Кажется, он заблудился.)"
+    ],
+    [
+      "Ooooinc! Oooinc! ( I think he's trying to tell me something, I think he's hungry)",
+      "Хрю! Хрю! (Кажется, он пытается мне что-то сказать. Думаю, он голоден.)"
+    ],
+    [
+      "Ooooinc! Oooinc! (I think he's trying to tell me something, I think he's hungry).",
+      "Хрю! Хрю! (Кажется, он пытается мне что-то сказать. Думаю, он голоден.)"
+    ],
+    [
+      "Ooooinc! Oooinc! (The King's guards must be behind him to make a feast tonight, I think he wants help)",
+      "Хрю! Хрю! (Наверное, стражники короля собираются устроить сегодня пир. Думаю, он хочет, чтобы ему помогли.)"
+    ],
+    [
+      "Ooooinc! Oooinc!( I think he's trying to tell me something, I think he's hungry)",
+      "Хрю! Хрю! (Кажется, он пытается мне что-то сказать. Думаю, он голоден.)"
+    ],
+    [
+      "Ooooinc!(I think he's lost)",
+      "Хрю! (Кажется, он заблудился.)"
+    ],
+    [
+      "Oooook! Enough! You're not a hero anymore. You're a fucking GOD! You should start to create your own universe! ",
+      "Лааадно! Хватит! Ты больше не герой. Ты, чёрт возьми, БОГ! Тебе пора создавать собственную вселенную! "
+    ],
+    [
+      "Oooookay!",
+      "Лааадно!"
+    ],
+    [
+      "Ooops ... that was close ... I almost hit you. Here's your payment!",
+      "Упс... Это было близко... Я чуть не попал в тебя. Вот твоя плата!"
+    ],
+    [
+      "Ooops... I swear I didn't want to hit you.",
+      "Упс... Клянусь, я не хотел в тебя попасть."
+    ],
+    [
+      "Oops, was I off? Ahh... sometimes I mix up others' thoughts with my own... oops.",
+      "Упс, я ошибся? Ах... Иногда я путаю чужие мысли со своими... Упс."
+    ],
+    [
+      "Open",
+      "Открыть"
+    ],
+    [
+      "Opened Treasure Chest",
+      "Открытый сундук с сокровищами"
+    ],
+    [
+      "Or is a family of stones? Maybe they will wake up in a few centuries.",
+      "Или это целое семейство камней? Может, они проснутся через несколько столетий."
     ]
   ]
 }
