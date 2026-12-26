@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 1355,
+  "translated_entries": 1405,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -5424,6 +5424,206 @@
     [
       "Finally the big day is here. Today I'll carve my name in history. I hope your wife is watching.",
       "Наконец настал великий день. Сегодня я впишу своё имя в историю. Надеюсь, твоя жена смотрит."
+    ],
+    [
+      "Finally, Act 2 is available!",
+      "Наконец-то доступен Акт 2!"
+    ],
+    [
+      "Finally, I'm getting ahead in life, isn't that great?",
+      "Наконец-то у меня всё налаживается! Разве не здорово?"
+    ],
+    [
+      "Finally, I've tracked down the legendary fighter! Wasn't easy bringing him here…",
+      "Наконец-то я разыскал легендарного бойца! Привести его сюда было непросто..."
+    ],
+    [
+      "Find me beneath the city, in the sewers. I'll fill you in on my plan.",
+      "Найди меня под городом, в канализации. Там я посвящу тебя в свой план."
+    ],
+    [
+      "Find out the size of the blacksmith's hammer",
+      "Узнать размер молота кузнеца"
+    ],
+    [
+      "Find the 25cm staff",
+      "Найти посох длиной 25 см"
+    ],
+    [
+      "Find the Alchemist",
+      "Найти алхимика"
+    ],
+    [
+      "Find the Merchant and give him some gold coins to open his shop",
+      "Найти торговца и дать ему золотых монет, чтобы он открыл свою лавку"
+    ],
+    [
+      "Find the crippled thief's missing leg",
+      "Найти недостающую ногу хромого вора"
+    ],
+    [
+      "Find the exit of the endless labyrinth",
+      "Найти выход из бесконечного лабиринта"
+    ],
+    [
+      "Find the golden dwarf",
+      "Найти золотого гнома"
+    ],
+    [
+      "Find the wizard's invisible dog",
+      "Найти невидимую собаку волшебника"
+    ],
+    [
+      "Finding her is going to be tough; she was buried with intentions to never be found.",
+      "Найти её будет непросто: её похоронили так, чтобы никто никогда не смог отыскать."
+    ],
+    [
+      "Fine by me. Take down those 3 royal guards, and I'm all yours.",
+      "Меня устраивает. Одолей тех трёх королевских стражников — и я весь твой."
+    ],
+    [
+      "Fine then. I shal return another day",
+      "Ну и ладно. Я вернусь в другой день."
+    ],
+    [
+      "Fine, enjoy the library. All books here are first editions.",
+      "Ладно, наслаждайся библиотекой. Все книги здесь — первые издания."
+    ],
+    [
+      "Fine, fine.",
+      "Ладно, ладно."
+    ],
+    [
+      "Fine. Nevermind then",
+      "Хорошо. Тогда неважно."
+    ],
+    [
+      "Fingers crossed she chooses me...",
+      "Буду держать кулачки, чтобы она выбрала меня..."
+    ],
+    [
+      "Fingers crossed she's still single.",
+      "Надеюсь, она всё ещё свободна."
+    ],
+    [
+      "Finish him off",
+      "Добить его"
+    ],
+    [
+      "Finish the song \"Orgia entre Anões\"",
+      "Закончить песню «Оргия среди гномов»"
+    ],
+    [
+      "Fire magic, you need to u... use fi... fire ma... magic.",
+      "Магия огня, тебе нужно и... использовать о... огненную ма... магию."
+    ],
+    [
+      "Fireball",
+      "Огненный шар"
+    ],
+    [
+      "Fireplace",
+      "Камин"
+    ],
+    [
+      "First things first, a bit of grooming is in order.",
+      "Для начала стоит немного привести себя в порядок."
+    ],
+    [
+      "First, I was like \"Seriously?!\", but then, his not-so-fresh hands worked as a makeshift lubricant to open the sewer.",
+      "Сначала я подумал: «Серьёзно?!», но потом его далеко не чистые руки послужили смазкой, и канализационный люк удалось открыть."
+    ],
+    [
+      "First, we need to decide the material that it will be made upon!",
+      "Для начала нам нужно решить, из какого материала это будет сделано!"
+    ],
+    [
+      "Fish on the Table",
+      "Рыба на столе"
+    ],
+    [
+      "Fish out of water",
+      "Рыба, выброшенная на сушу"
+    ],
+    [
+      "Fishbone Table",
+      "Стол из рыбьих костей"
+    ],
+    [
+      "Fisherman",
+      "Рыбак"
+    ],
+    [
+      "Fisherman's Son",
+      "Сын рыбака"
+    ],
+    [
+      "Fishing?",
+      "Рыбалка?"
+    ],
+    [
+      "Fix",
+      "Починить"
+    ],
+    [
+      "Fix the burning mill",
+      "Починить горящую мельницу"
+    ],
+    [
+      "Flag with the symbol of the Kingdom of Grimar. Not much to say.",
+      "Флаг с символом королевства Гримар. Тут особо нечего добавить."
+    ],
+    [
+      "Flag with the symbol of the Kingdom of Veldor. Not much to say.",
+      "Флаг с символом королевства Велдор. Тут особо нечего добавить."
+    ],
+    [
+      "Flattered by the starry eyes, but it ain't me you're looking for.",
+      "Мне льстит твой восхищённый взгляд, но ты ищешь не меня."
+    ],
+    [
+      "Floor",
+      "Пол"
+    ],
+    [
+      "Floor Bench",
+      "Напольная скамья"
+    ],
+    [
+      "Fly at night and steal a star",
+      "Летать по ночам и красть звёзды"
+    ],
+    [
+      "Folks seem sharper these days; as if their brains went on vacation and just got back...",
+      "В последнее время люди будто поумнели — словно их мозги съездили в отпуск и только что вернулись..."
+    ],
+    [
+      "Follow me",
+      "Следуй за мной"
+    ],
+    [
+      "Follow my lead, I've got a shortcut up my sleeve!",
+      "Иди за мной, у меня есть короткий путь!"
+    ],
+    [
+      "Follow the path, it will lead you to the Forge Master, the Golden Boar. You can’t miss it.",
+      "Следуй по дороге — она приведёт тебя к Мастеру кузни, Золотому кабану. Не ошибёшься."
+    ],
+    [
+      "Followers",
+      "Последователи"
+    ],
+    [
+      "Followers Chat",
+      "Чат последователей"
+    ],
+    [
+      "Foot",
+      "Ступня"
+    ],
+    [
+      "For a few gold coins I can lick your wounds and heal them, what do you say? I'm broke. ",
+      "За несколько золотых монет я могу зализать твои раны и исцелить их. Ну как? Я на мели. "
     ]
   ]
 }
