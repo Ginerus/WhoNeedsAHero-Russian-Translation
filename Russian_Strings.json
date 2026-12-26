@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 1455,
+  "translated_entries": 1505,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -5824,6 +5824,206 @@
     [
       "GRRRR!!!!!",
       "ГРРРР!!!!!"
+    ],
+    [
+      "GUARDS!",
+      "СТРАЖА!"
+    ],
+    [
+      "GUILD:",
+      "ГИЛЬДИЯ:"
+    ],
+    [
+      "Ge that dragon radar at once and give me some rest. Didn't sign up for this much queenly danger.",
+      "Достань этот радар дракона немедленно и дай мне немного отдохнуть. Я не подписывался на столько опасностей при королеве."
+    ],
+    [
+      "Gem of Darkness",
+      "Самоцвет тьмы"
+    ],
+    [
+      "Gem of Darkness to enchant your sword. Its aura is so powerful that it can drive the user insane. +2 Strength +5 Life permanently.",
+      "Самоцвет тьмы для зачарования меча. Его аура настолько сильна, что может свести владельца с ума. Навсегда: +2 к силе и +5 к здоровью."
+    ],
+    [
+      "Gem of Fire",
+      "Самоцвет огня"
+    ],
+    [
+      "Gem of Fire and Ice to enchant your sword. Legend has it that this gem was forged by a Dwarf God. +2 Strength permanently.",
+      "Самоцвет огня и льда для зачарования меча. По легенде, его выковал бог гномов. Навсегда: +2 к силе."
+    ],
+    [
+      "Gem of Fire to enchant your sword. A very rare gem that can only be found inside volcanoes. +1 Strength permanently.",
+      "Самоцвет огня для зачарования меча. Очень редкий камень, который можно найти только внутри вулканов. Навсегда: +1 к силе."
+    ],
+    [
+      "Gem of Ice",
+      "Самоцвет льда"
+    ],
+    [
+      "Gem of Ice to enchant your sword. A rare gem found in the feces of Mountain Yetis. +1 Strength permanently.",
+      "Самоцвет льда для зачарования меча. Редкий камень, который находят в экскрементах горных йети. Навсегда: +1 к силе."
+    ],
+    [
+      "Genjutsu",
+      "Гэндзюцу"
+    ],
+    [
+      "George, king of the jungle",
+      "Джордж, король джунглей"
+    ],
+    [
+      "Get 3 feathers to curse your followers or question their loyalty. It's up to you.",
+      "Получи 3 пера, чтобы проклясть своих последователей или усомниться в их преданности. Решать тебе."
+    ],
+    [
+      "Get closer",
+      "Подойди ближе"
+    ],
+    [
+      "Get lost!",
+      "Проваливай!"
+    ],
+    [
+      "Get lost, I don't wanna see you again.",
+      "Убирайся, я больше не хочу тебя видеть."
+    ],
+    [
+      "Get out of here, I don't need your advice!",
+      "Убирайся отсюда, мне не нужны твои советы!"
+    ],
+    [
+      "Get over it",
+      "Смирись с этим"
+    ],
+    [
+      "Get ready, now I will show the power of my brain!",
+      "Приготовься, сейчас я покажу силу своего разума!"
+    ],
+    [
+      "Get some sleep",
+      "Поспи"
+    ],
+    [
+      "Get that fruit, and I'll give you everything that's forbidden… except the fruit, of course! Will you help me?",
+      "Достань этот плод, и я дам тебе всё запретное... кроме самого плода, разумеется! Поможешь мне?"
+    ],
+    [
+      "Get wasted in the bar",
+      "Напиться в баре"
+    ],
+    [
+      "Ghoul with a Shirt",
+      "Вурдалак в рубашке"
+    ],
+    [
+      "Ghouls",
+      "Вурдалаки"
+    ],
+    [
+      "Giant",
+      "Великан"
+    ],
+    [
+      "Giant Mutant Dwarf",
+      "Огромный мутировавший гном"
+    ],
+    [
+      "Giant Pirate Spider",
+      "Гигантский паук-пират"
+    ],
+    [
+      "Giant Slayer",
+      "Убийца великанов"
+    ],
+    [
+      "Giant Slayer Hammer",
+      "Молот убийцы великанов"
+    ],
+    [
+      "Giant's Brother",
+      "Брат великана"
+    ],
+    [
+      "Giant's brother Finger",
+      "Палец брата великана"
+    ],
+    [
+      "Gift Bag",
+      "Подарочный мешок"
+    ],
+    [
+      "Girl in Danger",
+      "Девушка в опасности"
+    ],
+    [
+      "Girls",
+      "Девушки"
+    ],
+    [
+      "Give back",
+      "Вернуть"
+    ],
+    [
+      "Give her a piece of your mind",
+      "Выскажи ей всё, что думаешь"
+    ],
+    [
+      "Give him a few coins",
+      "Дать ему несколько монет"
+    ],
+    [
+      "Give him a good whack",
+      "Как следует его ударить"
+    ],
+    [
+      "Give him all your gold!",
+      "Отдай ему всё своё золото!"
+    ],
+    [
+      "Give me 400 gold coins. If not, you're toast, and it's back to square one.",
+      "Дай мне 400 золотых монет. Иначе тебе конец, и всё придётся начинать сначала."
+    ],
+    [
+      "Give me 400 gold coins... Otherwise, it's game over and you're going to have to start a new game.",
+      "Дай мне 400 золотых монет... Иначе игра окончена, и тебе придётся начать заново."
+    ],
+    [
+      "Give me a sec to verify... hmmmm... yeah, that's the one.",
+      "Дай секунду проверить... хммм... да, это оно."
+    ],
+    [
+      "Give me coins. Hand me coins.",
+      "Дай мне монеты. Ну же, давай монеты."
+    ],
+    [
+      "Give money",
+      "Дать денег"
+    ],
+    [
+      "Give your room a touch of royal elegance and the seductive scent of a rose's lips. <color=green>(Reduces the cost of coins for House expansion by 25%)</color>",
+      "Добавь своей комнате королевской элегантности и чарующий аромат розовых губ. <color=green>(Снижает стоимость расширения дома в монетах на 25%)</color>"
+    ],
+    [
+      "Given ancient scrolls vanish upon opening, you obviously can't just give it to me.",
+      "Древние свитки исчезают сразу после открытия, так что ты, конечно, не можешь просто отдать его мне."
+    ],
+    [
+      "Given this God's power for siphoning people's intellect, he was the only deity you stood a chance against.",
+      "Учитывая способность этого бога вытягивать из людей интеллект, он был единственным божеством, против которого у тебя был шанс."
+    ],
+    [
+      "Given we've got their address, you want me to continue the heist?",
+      "Раз уж мы узнали их адрес, хочешь, чтобы я продолжил ограбление?"
+    ],
+    [
+      "Gluteus to the maximum smoothness!",
+      "Ягодицы — до максимальной гладкости!"
+    ],
+    [
+      "Go ahead!",
+      "Давай!"
     ]
   ]
 }
