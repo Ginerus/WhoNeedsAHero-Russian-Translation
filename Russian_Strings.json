@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 4208,
+  "translated_entries": 4258,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -16836,6 +16836,206 @@
     [
       "The gods show favour to those who help the less fortunate",
       "Боги благоволят тем, кто помогает обездоленным."
+    ],
+    [
+      "The guard confiscated some gold that I, uh...found...Can I have it back?",
+      "Стражник конфисковал золото, которое я, э-э... нашёл... Можно мне его вернуть?"
+    ],
+    [
+      "The guards are coming, I need to hide, please don't say I stopped by, I promise to reward you.",
+      "Стражники идут! Мне нужно спрятаться. Пожалуйста, не говори, что я заходил. Обещаю тебя вознаградить."
+    ],
+    [
+      "The hammer seems heavier than an asteroid, but brute force isn't an issue for you. Using just your pinky, you lift the hammer and stash it in your bag.",
+      "Молот кажется тяжелее астероида, но грубая сила для тебя не проблема. Одним лишь мизинцем ты поднимаешь молот и прячешь его в сумку."
+    ],
+    [
+      "The heck with it",
+      "Да ну его к чёрту"
+    ],
+    [
+      "The higher your contribution, the grander the prize! What's your bid?",
+      "Чем больше твой вклад, тем ценнее награда! Сколько предложишь?"
+    ],
+    [
+      "The infernal doors are open, and lo and behold, I've procured a diabrete wing for you.",
+      "Врата преисподней открыты, и, о чудо, я раздобыл для тебя крыло бесёнка."
+    ],
+    [
+      "The king hired me to build a 100m Watchtower, and he gave me only 5 days to finish it. Maybe some of your followers can help?",
+      "Король нанял меня построить сторожевую башню высотой 100 метров и дал на это всего 5 дней. Может, кто-нибудь из твоих последователей поможет?"
+    ],
+    [
+      "The king is giving a reward to anyone who saves her! ",
+      "Король наградит каждого, кто её спасёт! "
+    ],
+    [
+      "The king is offering a reward to anyone who defeats the highest number of monsters. They're saying that the reward is his daughter's hand in marriage.",
+      "Король обещает награду тому, кто победит больше всех монстров. Говорят, наградой станет рука его дочери."
+    ],
+    [
+      "The king is throwing a party again, Could you ask some of your followers to take this boar meat to the castle?",
+      "Король снова устраивает пир. Не мог бы ты попросить кого-нибудь из своих последователей отнести это мясо кабана в замок?"
+    ],
+    [
+      "The king sent me! He said that the 1st Totem is under the sea and you will destroy it for us. I've already prepared a vessel that will take you there, just follow this direction.",
+      "Меня прислал король! Он сказал, что первый тотем находится под водой и ты уничтожишь его ради нас. Я уже подготовил судно, которое доставит тебя туда. Просто следуй в этом направлении."
+    ],
+    [
+      "The king told me to be prepared. As soon as we find out who is behind these attacks, we will execute that person. ",
+      "Король велел мне быть готовым. Как только мы выясним, кто стоит за этими нападениями, мы казним виновника. "
+    ],
+    [
+      "The kingdom is under attack, there are pools of blood and people screaming everywhere.",
+      "Королевство атакуют! Повсюду лужи крови и крики людей."
+    ],
+    [
+      "The kingdom will not survive these attacks. They are saying that even the Orc King is being controlled. What do we do if he attacks? ",
+      "Королевство не выдержит этих нападений. Говорят, даже Королём орков кто-то управляет. Что мы будем делать, если он нападёт? "
+    ],
+    [
+      "The knight piss",
+      "Рыцарская моча"
+    ],
+    [
+      "The last fight's set for the Arena; he's keen on keeping the newly swept hall pristine.",
+      "Последний бой назначен на Арене. Он хочет, чтобы только что подметённый зал оставался идеально чистым."
+    ],
+    [
+      "The last king died on hunt, a golden boar killed him",
+      "Последний король погиб на охоте — его убил золотой кабан."
+    ],
+    [
+      "The love between a family should always be remembered and eternalized! <color=green>(5% discount at the merchant's store.)</color>",
+      "Семейную любовь нужно всегда помнить и увековечивать! <color=green>(Скидка 5% в лавке торговца.)</color>"
+    ],
+    [
+      "The lowest of the low",
+      "Последний из последних"
+    ],
+    [
+      "The mailbox is empty or you don't have access to the internet",
+      "Почтовый ящик пуст или у тебя нет доступа к интернету."
+    ],
+    [
+      "The mightiest warrior of all the realms has been found by me! He's on the hunt for worthy opponents to challenge his might...",
+      "Я нашёл величайшего воина всех миров! Он ищет достойных противников, которые смогут испытать его мощь..."
+    ],
+    [
+      "The moment you approach a strong wind surges, it appears to be the beginning of a sandstorm. Even so, you decide to open the coffin and a black spirit appears in front of you. He recites a few words and you pass out. You're cursed.",
+      "Как только ты приближаешься, поднимается сильный ветер — похоже, начинается песчаная буря. Несмотря на это, ты решаешь открыть гроб, и перед тобой появляется чёрный дух. Он произносит несколько слов, и ты теряешь сознание. Ты проклят."
+    ],
+    [
+      "The monsters attacked the farm again. Luckily your followers were there to protect it. Unfortunately, they all died in the battle, I'm sorry.",
+      "Монстры снова напали на ферму. К счастью, твои последователи были там и защищали её. К сожалению, все они погибли в бою. Мне очень жаль."
+    ],
+    [
+      "The monsters destroyed my farm, now my family and I have no way to sustain ourselves.",
+      "Монстры уничтожили мою ферму, и теперь нам с семьёй нечем прокормиться."
+    ],
+    [
+      "The monsters have destroyed some Kingdom houses. Would you like to help rebuilding them?",
+      "Монстры разрушили несколько домов в королевстве. Не хочешь помочь восстановить их?"
+    ],
+    [
+      "The monsters have destroyed the tavern. Would you like to help rebuilding it? ",
+      "Монстры разрушили таверну. Не хочешь помочь восстановить её? "
+    ],
+    [
+      "The more I eat, the stronger I get!",
+      "Чем больше я ем, тем сильнее становлюсь!"
+    ],
+    [
+      "The more green in the house, the more life and freshness!",
+      "Чем больше зелени в доме, тем больше в нём жизни и свежести!"
+    ],
+    [
+      "The more options the better. A true hero knows how to handle all types of weapons.",
+      "Чем больше вариантов, тем лучше. Настоящий герой умеет обращаться с любым оружием."
+    ],
+    [
+      "The more the better!",
+      "Чем больше, тем лучше!"
+    ],
+    [
+      "The more you pay, the better your reward! How much are you willing to pay?",
+      "Чем больше заплатишь, тем лучше будет награда! Сколько ты готов заплатить?"
+    ],
+    [
+      "The most beautiful and fragrant in the Kingdom.",
+      "Самый красивый и ароматный во всём королевстве."
+    ],
+    [
+      "The most comfortable bed, perfect for snuggling and staying up all night....",
+      "Самая удобная кровать — идеально подходит, чтобы прижаться друг к другу и не спать всю ночь..."
+    ],
+    [
+      "The old texts speak of a Mythical Golden Boar, crafting weapons with its blood.",
+      "В древних текстах говорится о мифическом Золотом кабане, из крови которого создают оружие."
+    ],
+    [
+      "The one who holds the seven spheres, is said to be granted a wish by green dragon. <color=green>Summon Shon Leng and make a wish.</color>",
+      "Говорят, тот, кто соберёт семь сфер, получит желание от зелёного дракона. <color=green>Призови Шен Лонга и загадай желание.</color>"
+    ],
+    [
+      "The only problem will be defeating the God of Abundance.",
+      "Единственная проблема — победить Бога Изобилия."
+    ],
+    [
+      "The only thing I ask is that you deliver this letter to the Executioner for me.",
+      "Я прошу лишь об одном: передай это письмо палачу от моего имени."
+    ],
+    [
+      "The only thing I ask is that you take me along. I might throw up a few coins if I get sick... What do you say?",
+      "Я прошу лишь об одном: возьми меня с собой. Если меня укачает, могу выдать тебе несколько монет... Ну что скажешь?"
+    ],
+    [
+      "The only thing you can hear is the noise of the wind, it seems that everyone is afraid to approach because of the curse. The coffin is covered with sand, but you approach and notice that some writing is hidden behind the sand: \"Instruction manual: to open the coffin, press the button located on the back of the coffin.\" You press the button and a device is activated, opening the coffin. At that moment, a mist comes out of the coffin and zombies start to come off the ground. But apparently, they seem to like you! They think you are their father.",
+      "Слышен лишь шум ветра. Похоже, все боятся подходить из-за проклятия. Гроб покрыт песком, но ты приближаешься и замечаешь надпись, скрытую под ним: «Инструкция: чтобы открыть гроб, нажмите кнопку на его задней стенке». Ты нажимаешь кнопку, срабатывает механизм, и гроб открывается. В этот момент из него вырывается туман, а из земли начинают подниматься зомби. Но, похоже, ты им нравишься! Они считают тебя своим отцом."
+    ],
+    [
+      "The only thing you can hear is the noise of the wind, it seems that everyone is afraid to approach because of the curse. The coffin is covered with snow, but you approach and notice that some writing is hidden behind the snow: \"Instruction manual: to open the coffin, press the button located on the back of the coffin.\" You press the button and a device is activated, opening the coffin. At that moment, a mist comes out of the coffin and zombies start to come off the ground. But apparently, they seem to like you! They think you are their father.",
+      "Слышен лишь шум ветра. Похоже, все боятся подходить из-за проклятия. Гроб покрыт снегом, но ты приближаешься и замечаешь надпись, скрытую под ним: «Инструкция: чтобы открыть гроб, нажмите кнопку на его задней стенке». Ты нажимаешь кнопку, срабатывает механизм, и гроб открывается. В этот момент из него вырывается туман, а из земли начинают подниматься зомби. Но, похоже, ты им нравишься! Они считают тебя своим отцом."
+    ],
+    [
+      "The only way to achieve immortality is to become a demon. See you.",
+      "Единственный способ обрести бессмертие — стать демоном. До встречи."
+    ],
+    [
+      "The only way to prevent the portal from opening completely is destroying the 3 magic totems, BUT WE NEED TO BE FAST! I'M COUNTING ON YOU!!!",
+      "Единственный способ не дать порталу открыться полностью — уничтожить три магических тотема, НО МЫ ДОЛЖНЫ ПОТОРОПИТЬСЯ! Я НА ТЕБЯ РАССЧИТЫВАЮ!!!"
+    ],
+    [
+      "The owl symbolizes wisdom",
+      "Сова символизирует мудрость"
+    ],
+    [
+      "The pact is simple, 111 souls for +1 strength.",
+      "Сделка проста: 111 душ за +1 к силе."
+    ],
+    [
+      "The party is growing!",
+      "Отряд растёт!"
+    ],
+    [
+      "The password to enter is Golden Stake, don't forget it.",
+      "Пароль для входа — «Золотой кол». Не забудь его."
+    ],
+    [
+      "The population is getting impatient, they demand answers to these attacks.",
+      "Народ теряет терпение и требует объяснений по поводу этих нападений."
+    ],
+    [
+      "The population will love it! You are our hero!",
+      "Народу это понравится! Ты наш герой!"
+    ],
+    [
+      "The prince wants a mermaid from me, seriously? A dragon would be more reasonable - those actually exist!",
+      "Принц хочет, чтобы я достал ему русалку. Серьёзно? Дракон был бы куда разумнее — они хотя бы существуют!"
+    ],
+    [
+      "The princess said someone from within the castle swiped the King's entire treasure. Trust is hard to come by these days.",
+      "Принцесса сказала, что кто-то из обитателей замка украл все сокровища короля. В наше время так трудно кому-то доверять."
     ]
   ]
 }
