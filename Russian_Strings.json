@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 4751,
+  "translated_entries": 4798,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -19008,6 +19008,194 @@
     [
       "White Cat",
       "Белый кот"
+    ],
+    [
+      "Who Needs a Hero? Discord Fan Art Prize! Congratulations Hero!",
+      "Приз за фан-арт Who Needs a Hero? в Discord! Поздравляем, герой!"
+    ],
+    [
+      "Who are you even? I'm the one this story is all about.",
+      "Ты вообще кто такой? Это ведь обо мне вся эта история."
+    ],
+    [
+      "Who are you?",
+      "Кто ты?"
+    ],
+    [
+      "Who do you think you're talking to?",
+      "Ты хоть понимаешь, с кем разговариваешь?"
+    ],
+    [
+      "Who dress like that?",
+      "Кто так одевается?"
+    ],
+    [
+      "Who drinks coffee with sugar has no salvation",
+      "Тому, кто пьёт кофе с сахаром, нет спасения."
+    ],
+    [
+      "Who even hired me? That's a mystery too...",
+      "Кто вообще меня нанял? Это тоже загадка..."
+    ],
+    [
+      "Who is afraid has a buttocks",
+      "Кто боится, у того есть задница."
+    ],
+    [
+      "Who is it?",
+      "Кто это?"
+    ],
+    [
+      "Who is this guys?",
+      "Кто эти ребята?"
+    ],
+    [
+      "Who knows, maybe now I can fulfill my dream and open my beauty salon.",
+      "Кто знает, может, теперь я смогу осуществить мечту и открыть собственный салон красоты."
+    ],
+    [
+      "Who let these little demons escape? Now I have more work to do...",
+      "Кто выпустил этих маленьких демонов? Теперь у меня прибавилось работы..."
+    ],
+    [
+      "Who said that? Your mother? To me, you are a loser.",
+      "Кто тебе это сказал? Твоя мама? А по-моему, ты неудачник."
+    ],
+    [
+      "Who the hell likes collard greens?",
+      "Кому, чёрт возьми, нравится листовая капуста?"
+    ],
+    [
+      "Who this?",
+      "Кто это?"
+    ],
+    [
+      "Who told you that? My wife mustn't find out.",
+      "Кто тебе это сказал? Моя жена не должна узнать."
+    ],
+    [
+      "Who would have guessed that the Dark Mage is not behind these attacks. Anyway, thanks for investigating.",
+      "Кто бы мог подумать, что Тёмный маг не стоит за этими нападениями. В любом случае спасибо за расследование."
+    ],
+    [
+      "Who's there? Gramps? Is it daytime? Lost my eyesight battling the God of Wisdow.",
+      "Кто там? Дедушка? Уже день? Я потерял зрение в битве с Богом Мудрости."
+    ],
+    [
+      "Who, me? Peeking? Never! But I can tell you about a weird manhole to the city's underworld for a mere 100 souls.",
+      "Кто, я? Подглядываю? Никогда! Но за каких-то 100 душ могу рассказать тебе о странном люке, ведущем в подземелья города."
+    ],
+    [
+      "Who?",
+      "Кто?"
+    ],
+    [
+      "Whoa there",
+      "Полегче"
+    ],
+    [
+      "Whoever frees this little mascot will have their protection and sacrifice at any cost!\n\n\nPASSIVE: <color=#077c07>Reduces DAMAGE RECEIVED in battles by 50%</color>",
+      "Тот, кто освободит этого маленького талисмана, получит его защиту. Он пожертвует собой ради тебя любой ценой!\n\n\nПАССИВНОЕ УМЕНИЕ: <color=#077c07>Снижает ПОЛУЧАЕМЫЙ В БОЮ УРОН на 50%</color>"
+    ],
+    [
+      "Whoopsie",
+      "Упс"
+    ],
+    [
+      "Why are these warriors attacking me? I'm not being controlled by anyone, I'm just looking for my baby, did you see him around?",
+      "Почему эти воины нападают на меня? Никто мной не управляет, я просто ищу своего малыша. Ты не видел его поблизости?"
+    ],
+    [
+      "Why are you down here? Do you want to die? You must be out of breath, let me help you.",
+      "Почему ты здесь внизу? Хочешь умереть? Ты, должно быть, задыхаешься. Позволь помочь тебе."
+    ],
+    [
+      "Why are you lying to me? You know that mermaids don't exist.",
+      "Почему ты мне врёшь? Ты же знаешь, что русалок не существует."
+    ],
+    [
+      "Why are you praying? This won't bring me back to life...I curse you for the rest of your life.",
+      "Зачем ты молишься? Это не вернёт меня к жизни... Я проклинаю тебя до конца твоих дней."
+    ],
+    [
+      "Why are you riding my boar?",
+      "Почему ты оседлал моего кабана?"
+    ],
+    [
+      "Why are you standing still? MOVE ON, HUMAN!",
+      "Почему ты стоишь на месте? ДВИГАЙСЯ, ЧЕЛОВЕК!"
+    ],
+    [
+      "Why are you staring at me? OH YOU CHUNK OF MEAT!",
+      "Чего уставился? АХ ТЫ КУСОК МЯСА!"
+    ],
+    [
+      "Why are you still around? I thought you'd be six feet under already!",
+      "Почему ты всё ещё здесь? Я думал, ты уже лежишь в могиле!"
+    ],
+    [
+      "Why can't I be both?",
+      "Почему я не могу быть и тем и другим?"
+    ],
+    [
+      "Why clueless?",
+      "Почему ты такой бестолковый?"
+    ],
+    [
+      "Why didn't you tell me that before? We are childhood friends. I just got back from there, we were playing cards. ",
+      "Почему ты не сказал мне раньше? Мы же друзья детства. Я только что оттуда вернулся, мы играли в карты. "
+    ],
+    [
+      "Why dig me up then? I settled all my debts before I died. Not only did I settle the debt, but there was also extra. Here, you can take it all.",
+      "Тогда зачем ты меня откопал? Я расплатился со всеми долгами ещё до смерти. Более того, у меня даже остались деньги. Вот, забирай всё."
+    ],
+    [
+      "Why do you humans like gold so much? Okay then, only half will do.",
+      "Почему вы, люди, так любите золото? Ладно, тогда хватит и половины."
+    ],
+    [
+      "Why do you think all the guards are corrupt? 300 coins plus two dwarves and I can let you pass.",
+      "Почему ты решил, что все стражники продажные? 300 монет и два гнома — и я тебя пропущу."
+    ],
+    [
+      "Why do you want to scare people away?",
+      "Зачем ты хочешь распугать людей?"
+    ],
+    [
+      "Why don't you touch me?",
+      "Почему ты меня не трогаешь?"
+    ],
+    [
+      "Why get married?",
+      "Зачем жениться?"
+    ],
+    [
+      "Why is he using a mask?",
+      "Почему он носит маску?"
+    ],
+    [
+      "Why is there a human down here? Just when we're heading for the surface...I wish we could stay and get to know each other better.",
+      "Почему здесь внизу человек? И как раз тогда, когда мы собираемся на поверхность... Хотелось бы остаться и узнать друг друга получше."
+    ],
+    [
+      "Why lie, dude? That ain't how you start a friendship. By the way, my name's Saori.",
+      "Зачем врать, приятель? Так дружбу не заводят. Кстати, меня зовут Саори."
+    ],
+    [
+      "Why not get a boar buddy too?",
+      "Почему бы тебе тоже не завести кабана-друга?"
+    ],
+    [
+      "Why not? He considered you a great friend.",
+      "Почему бы и нет? Он считал тебя отличным другом."
+    ],
+    [
+      "Why not? I am a demon! We are at the top of the food chain!",
+      "Почему бы и нет? Я демон! Мы на вершине пищевой цепи!"
+    ],
+    [
+      "Why not? I even brought my new soap, only used it once.",
+      "Почему бы и нет? Я даже принёс своё новое мыло, которым пользовался всего один раз."
     ]
   ]
 }
