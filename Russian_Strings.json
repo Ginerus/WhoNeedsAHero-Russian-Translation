@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 4408,
+  "translated_entries": 4457,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -17636,6 +17636,202 @@
     [
       "Tournament of Heroes Organizer",
       "Организатор Турнира героев"
+    ],
+    [
+      "Tower of Happiness",
+      "Башня Счастья"
+    ],
+    [
+      "Trail of Shit",
+      "След из дерьма"
+    ],
+    [
+      "Trap",
+      "Ловушка"
+    ],
+    [
+      "Trap for catching bears and dwarfs. Adds a dice to the battle. (Can only be used in battle)",
+      "Ловушка для поимки медведей и гномов. Добавляет один кубик в бою. (Можно использовать только в бою.)"
+    ],
+    [
+      "Traveling through kingdoms has shown me that, although people may have different beliefs, we all want the same thing.",
+      "Путешествия по королевствам показали мне, что, несмотря на разные убеждения, все мы хотим одного и того же."
+    ],
+    [
+      "Treasure Chest",
+      "Сундук с сокровищами"
+    ],
+    [
+      "Treasure Map",
+      "Карта сокровищ"
+    ],
+    [
+      "Tree Vase",
+      "Ваза с деревом"
+    ],
+    [
+      "Trick queeestion! But you are right, you are more than that.",
+      "Каверзный вопрос! Но ты прав: ты нечто большее."
+    ],
+    [
+      "Trident",
+      "Трезубец"
+    ],
+    [
+      "Troll",
+      "Тролль"
+    ],
+    [
+      "Troll Eye",
+      "Глаз тролля"
+    ],
+    [
+      "Troublemaker",
+      "Задира"
+    ],
+    [
+      "True heroes don't play the lying game",
+      "Настоящие герои не лгут."
+    ],
+    [
+      "True that",
+      "Это правда"
+    ],
+    [
+      "Truly? I'll keep those prayers coming then! While I chat with the Big Guy, consider yourself covered.",
+      "Правда? Тогда продолжу молиться за тебя! Пока буду беседовать с Большим Боссом, считай, что ты под защитой."
+    ],
+    [
+      "Trust me, she was pretty tired when she left this place...",
+      "Поверь мне, когда она уходила отсюда, она была очень уставшей..."
+    ],
+    [
+      "Trust!",
+      "Доверяй!"
+    ],
+    [
+      "Truth",
+      "Правда"
+    ],
+    [
+      "Truth be told, I rock the same undies for weeks, then toss 'em and snag a fresh pair.",
+      "По правде говоря, я неделями ношу одни и те же трусы, а потом выбрасываю их и надеваю свежую пару."
+    ],
+    [
+      "Truuust",
+      "Дове-е-еряй"
+    ],
+    [
+      "Truuust him, is a good person",
+      "Дове-е-еряй ему, он хороший человек."
+    ],
+    [
+      "Try harder to win the next fight, slime hands.",
+      "Постарайся выиграть следующий бой, слизнерукий."
+    ],
+    [
+      "Try this dish I just whipped up, Buttered Bone.",
+      "Попробуй блюдо, которое я только что приготовил, — кость в масле."
+    ],
+    [
+      "Try to look for the skeleton, it should have more information.",
+      "Попробуй поискать скелета, у него должно быть больше информации."
+    ],
+    [
+      "Trying to be helpful, you somehow manage to stumble and squash it. It meets its end before even getting the chance to toddle around and gawk at the world's marvels. Who does that to a tiny baby?",
+      "Пытаясь помочь, ты каким-то образом спотыкаешься и раздавливаешь его. Он погибает, даже не успев сделать первые шаги и увидеть чудеса этого мира. Кто так поступает с крошечным малышом?"
+    ],
+    [
+      "Trying to pinpoint the year... give me a sec, it's on the tip of my tongue...",
+      "Пытаюсь вспомнить год... Дай секунду, он вертится у меня на языке..."
+    ],
+    [
+      "Tsk, these scoundrels, I'll chop them to bits.",
+      "Цык, мерзавцы! Я разрублю их на куски."
+    ],
+    [
+      "Turns out I’m poor? Luckily, I’ve already passed on.",
+      "Выходит, я бедняк? К счастью, я уже умер."
+    ],
+    [
+      "Turns out, the entry fee for the race is a hundred sacrifices and milk-guzzling bonanza.",
+      "Оказывается, плата за участие в гонке — сто жертв и пиршество с молоком."
+    ],
+    [
+      "Two dwarfs should do!",
+      "Двух гномов должно хватить!"
+    ],
+    [
+      "Two gods have already been slain, now three more to go! I need to attend to some matters in the city. I'll come looking for you in 10 days!",
+      "Два бога уже повержены, осталось ещё трое! Мне нужно уладить кое-какие дела в городе. Я найду тебя через 10 дней!"
+    ],
+    [
+      "Two-Headed Troll",
+      "Двухголовый тролль"
+    ],
+    [
+      "Two-headed Ogre",
+      "Двухголовый огр"
+    ],
+    [
+      "Two-seater table",
+      "Стол на двоих"
+    ],
+    [
+      "Type your code here...",
+      "Введи свой код здесь..."
+    ],
+    [
+      "U",
+      "У"
+    ],
+    [
+      "U whatcha up to? That's all my pocket money and munchies.",
+      "Эй, ты чего творишь? Это все мои карманные деньги и вкусняшки."
+    ],
+    [
+      "UGH! UGH! (Is that the princess' horse? It seems to be very strong and resistant. Maybe I can get it for me?)",
+      "УХ! УХ! (Это что, лошадь принцессы? Похоже, она очень сильная и выносливая. Может, мне удастся её заполучить?)"
+    ],
+    [
+      "ULALA",
+      "УЛАЛА"
+    ],
+    [
+      "ULOLUOULUUOULUUOLO!",
+      "УЛОЛУОУЛУУОУЛУУОЛО!"
+    ],
+    [
+      "ULTRA-RARE FURNITURES",
+      "СВЕРХРЕДКАЯ МЕБЕЛЬ"
+    ],
+    [
+      "UNIQUE ATTRIBUTE:",
+      "УНИКАЛЬНЫЙ АТРИБУТ:"
+    ],
+    [
+      "UUUUUUGHH! (I think it has some kind of paralysis)",
+      "УУУУУУХ! (Кажется, у него какой-то паралич.)"
+    ],
+    [
+      "Ugly",
+      "Уродливый"
+    ],
+    [
+      "Ultimate Evolution",
+      "Абсолютная эволюция"
+    ],
+    [
+      "Ultimate God, final form",
+      "Верховный бог, финальная форма"
+    ],
+    [
+      "Ultra-rare furniture items come with passive effects that can be immensely helpful in your journey. To benefit from these advantages, all you need to do is access your home and position the furniture items inside it to activate their passive effect.",
+      "Предметы сверхредкой мебели обладают пассивными эффектами, которые могут значительно помочь тебе в путешествии. Чтобы воспользоваться этими преимуществами, просто зайди домой и расставь мебель внутри — её пассивные эффекты активируются автоматически."
+    ],
+    [
+      "Unable to load your saved data in the Cloud. Check your internet and restart the game again.",
+      "Не удалось загрузить сохранённые данные из облака. Проверь подключение к интернету и перезапусти игру."
     ]
   ]
 }
