@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 6201,
+  "translated_entries": 6204,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -24807,6 +24807,18 @@
     ],
     [
       "\"Dear Executioner <3. I know you wear this hood because you’re ugly as hell, but I love you with all my heart! My hammer will always be yours. With love, John the Blacksmith”\"",
+      "«Дорогой палач <3. Я знаю, что ты носишь этот капюшон, потому что ты чертовски уродлив, но я люблю тебя всем сердцем! Мой молот всегда будет твоим. С любовью, Джон Кузнец»"
+    ],
+    [
+      "Hey there, adventurous soul. It’s me again, just a relic in not-so-old garb. Baked another pie—slice has your name on it.",
+      "Привет, отважная душа. Это снова я — всего лишь реликвия в не такой уж старой одежде. Испёк ещё один пирог — кусочек уже ждёт тебя."
+    ],
+    [
+      "You are very brave, a real dragon slayer.  I will introduce you to my beautiful daughter!",
+      "Ты очень храбрый, настоящий убийца драконов. Я познакомлю тебя со своей прекрасной дочерью!"
+    ],
+    [
+      "“\"Dear Executioner <3. I know you wear this hood because you’re ugly as hell, but I love you with all my heart! My hammer will always be yours. With love, John the Blacksmith”\"",
       "«Дорогой палач <3. Я знаю, что ты носишь этот капюшон, потому что ты чертовски уродлив, но я люблю тебя всем сердцем! Мой молот всегда будет твоим. С любовью, Джон Кузнец»"
     ]
   ]
