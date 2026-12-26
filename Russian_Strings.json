@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 1905,
+  "translated_entries": 1955,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -7624,6 +7624,206 @@
     [
       "However, I’m an exxxxxception. Come closssser and I'll sssshow you why.",
       "Но я — ииисключение. Подойди поблиииже, и я тебе покажу почему."
+    ],
+    [
+      "However, a refusal can open doors to unforeseen possibilities.",
+      "Однако отказ может открыть двери к неожиданным возможностям."
+    ],
+    [
+      "Huh? Sorry, you lost us there. You’re expecting a reward for saving the day?",
+      "А? Прости, мы не поняли. Ты ждёшь награду за спасение положения?"
+    ],
+    [
+      "Huh? We're puzzled. Are you suggesting a payment for our salvation?",
+      "А? Мы в недоумении. Ты предлагаешь заплатить нам за спасение?"
+    ],
+    [
+      "Human",
+      "Человек"
+    ],
+    [
+      "Humans are so appetizing!",
+      "Люди такие аппетитные!"
+    ],
+    [
+      "Humans only learn things to take advantage of other humans. The last one here sought a way to defeat his enemy.",
+      "Люди учатся лишь для того, чтобы использовать других людей. Последний посетитель искал способ победить своего врага."
+    ],
+    [
+      "Humans...",
+      "Люди..."
+    ],
+    [
+      "Hunter",
+      "Охотник"
+    ],
+    [
+      "Hunter Ghost",
+      "Призрак охотника"
+    ],
+    [
+      "Hush, before we're overheard. See me in 2 DAYS, OUT FRONT OF THE BAR, NIGHTTIME!!",
+      "Тише, а то нас подслушают. ВСТРЕТЬСЯ СО МНОЙ ЧЕРЕЗ 2 ДНЯ, ПЕРЕД БАРОМ, НОЧЬЮ!!"
+    ],
+    [
+      "I BELIEVE U",
+      "Я ТЕБЕ ВЕРЮ"
+    ],
+    [
+      "I DID IT!! I told you wouldn't regret it... I finally managed to create a Chimera! An equivalent exchange was all that was needed.",
+      "У МЕНЯ ПОЛУЧИЛОСЬ!! Я же говорил, ты не пожалеешь... Мне наконец удалось создать химеру! Нужно было лишь совершить равноценный обмен."
+    ],
+    [
+      "I DREAM ABOUT YOUR SWORD EVERY DAY...AAAAAAAAHN! *Boing Boing*",
+      "Я КАЖДЫЙ ДЕНЬ МЕЧТАЮ О ТВОЁМ МЕЧЕ... АААААХ! *Прыг-прыг*"
+    ],
+    [
+      "I FIIINALLY FOUND IT!!! You are riiich! It wasn't easy, but I did it. It amounts to 3000 gold coins! Maybe you want to share it with me?",
+      "Я НАКОНЕЦ-ТО НАШЁЛ ЭТО!!! Ты бога-а-ат! Это было непросто, но я справился. Здесь целых 3000 золотых монет! Может, поделишься со мной?"
+    ],
+    [
+      "I FOUND IT! I FINALLY FOUND IT!",
+      "Я НАШЁЛ! НАКОНЕЦ-ТО НАШЁЛ!"
+    ],
+    [
+      "I FOUND THE BABY STONE! He was eating ice cream behind the castle with the Skeleton. But he doesn't want to tell us the location of the third totem...",
+      "Я НАШЁЛ КАМЕШКА-МАЛЫША! Он ел мороженое за замком вместе со скелетом. Но он не хочет говорить нам, где находится третий тотем..."
+    ],
+    [
+      "I JUST SEE GOOD ITEMS",
+      "Я ВИЖУ ТОЛЬКО ХОРОШИЕ ПРЕДМЕТЫ"
+    ],
+    [
+      "I KNEW IT! SHE EXIST",
+      "Я ТАК И ЗНАЛ! ОНА СУЩЕСТВУЕТ"
+    ],
+    [
+      "I KNEW IT! YOU'RE THE CHOSEN ONE! I can hardly believe you defeated a God.",
+      "Я ТАК И ЗНАЛ! ТЫ ИЗБРАННЫЙ! Не могу поверить, что ты победил бога."
+    ],
+    [
+      "I KNOW IT WAS YOU. How could you??? You and the Dark Mage created that poor creature... how was that homunculus supposed to live like that?",
+      "Я ЗНАЮ, ЧТО ЭТО БЫЛ ТЫ. Как ты мог??? Вы с Тёмным магом создали это несчастное существо... Как гомункул должен был жить в таком состоянии?"
+    ],
+    [
+      "I LOVE CHEESE!!!",
+      "Я ОБОЖАЮ СЫР!!!"
+    ],
+    [
+      "I LOVE HIM",
+      "Я ЛЮБЛЮ ЕГО"
+    ],
+    [
+      "I LOVE QUEEN I LIVE FOR YOU",
+      "Я ЛЮБЛЮ КОРОЛЕВУ, Я ЖИВУ РАДИ ТЕБЯ"
+    ],
+    [
+      "I MUST BE WORTH SOMETHING",
+      "Я ДОЛЖЕН ХОТЬ ЧЕГО-ТО СТОИТЬ"
+    ],
+    [
+      "I NEED A HERO! I'M HOLDING OUT FOR A HERO TILL THE END OF THE NIGHT! HE'S GOTTA BE STRONG... Have you never heard this song? Anyway, welcome to the town.",
+      "МНЕ НУЖЕН ГЕРОЙ! Я ЖДУ ГЕРОЯ! ОН ДОЛЖЕН БЫТЬ СИЛЬНЫМ... Ты разве не слышал эту песню? Впрочем, добро пожаловать в город."
+    ],
+    [
+      "I NEED A VACATION",
+      "МНЕ НУЖЕН ОТПУСК"
+    ],
+    [
+      "I Need A Hero - Bonnie Tyler",
+      "Мне нужен герой — Бонни Тайлер"
+    ],
+    [
+      "I ORDERED YOU TO RETURN!",
+      "Я ПРИКАЗАЛ ТЕБЕ ВЕРНУТЬСЯ!"
+    ],
+    [
+      "I WANT COOOOFOFFEFEEFE",
+      "Я ХОЧУ КООООФЕЕЕЕ"
+    ],
+    [
+      "I WANT WINGS TOO",
+      "Я ТОЖЕ ХОЧУ КРЫЛЬЯ"
+    ],
+    [
+      "I WASN'T SNOOPING AROUND, I SWEAR! Buuut if you want to go to Veldor's kingdom, I know a friend of a friend of mine who can help you.",
+      "Я НЕ ШПИОНИЛ, КЛЯНУСЬ! Н-но если ты хочешь попасть в королевство Велдор, я знаю одного знакомого моего знакомого, который может тебе помочь."
+    ],
+    [
+      "I accept",
+      "Я согласен"
+    ],
+    [
+      "I accidentally created a homunculus during my experiments, if you see any strange monsters, don't be alarmed.",
+      "Во время экспериментов я случайно создал гомункула. Если увидишь каких-нибудь странных монстров, не пугайся."
+    ],
+    [
+      "I accidentally stayed up all night eating candies...Can I have some gold to go to the doctor?",
+      "Я случайно прогулял всю ночь, поедая конфеты... Не дашь немного золота на визит к врачу?"
+    ],
+    [
+      "I agree",
+      "Я согласен"
+    ],
+    [
+      "I ain't been eavesdropping, honest! But hey, a hundred souls and I'll spill the beans on the queen's whereabouts – and throw in a backflip for good measure.",
+      "Честное слово, я не подслушивал! Но за сотню душ расскажу, где находится королева, да ещё и сальто назад в придачу."
+    ],
+    [
+      "I already hunted a dragon with 32 heads and 9 tails",
+      "Я уже охотился на дракона с 32 головами и 9 хвостами."
+    ],
+    [
+      "I already know what the remaining Gods plan. They will use the Chalice of Reincarnation.",
+      "Я уже знаю, что замышляют оставшиеся боги. Они собираются использовать Чашу Перерождения."
+    ],
+    [
+      "I already looked and earned gold coins",
+      "Я уже посмотрел и получил золотые монеты."
+    ],
+    [
+      "I already saw this cactus",
+      "Я уже видел этот кактус."
+    ],
+    [
+      "I always wanted to see a naked dwarf",
+      "Я всегда хотел увидеть голого гнома."
+    ],
+    [
+      "I always wondered what music was going to be played at my funeral. Maybe I should play my own song, my last song.",
+      "Мне всегда было интересно, какую музыку сыграют на моих похоронах. Может, мне самому исполнить свою песню — последнюю песню."
+    ],
+    [
+      "I am Ascalaphus, the one who knows 100,000 things. And you, being clearly human, no longer have permission to be in this library.",
+      "Я Аскалаф, тот, кто знает сто тысяч вещей. А ты, будучи очевидным человеком, больше не имеешь права находиться в этой библиотеке."
+    ],
+    [
+      "I am a traveler from the future, 2023 to be exact. I'm here just to make sure you're having fun and ask you a favor.",
+      "Я путешественник из будущего, точнее, из 2023 года. Я здесь, чтобы убедиться, что тебе весело, и попросить об одной услуге."
+    ],
+    [
+      "I am a traveler from the future, 2023 to be exact. I'm here just to make sure you're having fun. Are you having fun?",
+      "Я путешественник из будущего, точнее, из 2023 года. Я здесь, чтобы убедиться, что тебе весело. Тебе весело?"
+    ],
+    [
+      "I am a traveler from the future, 2025 to be exact. I'm here just to make sure you're having fun.",
+      "Я путешественник из будущего, точнее, из 2025 года. Я здесь, чтобы убедиться, что тебе весело."
+    ],
+    [
+      "I am blind but I can sense the intention that emanates from people's hearts. Have you come to set me free?",
+      "Я слеп, но чувствую намерения, исходящие из сердец людей. Ты пришёл освободить меня?"
+    ],
+    [
+      "I am enlightened.",
+      "Я просветлён."
+    ],
+    [
+      "I am hungry, could I eat some of your followers? I can afford that.",
+      "Я голоден. Можно мне съесть нескольких твоих последователей? Я могу за это заплатить."
+    ],
+    [
+      "I am illiterate",
+      "Я неграмотен"
     ]
   ]
 }
