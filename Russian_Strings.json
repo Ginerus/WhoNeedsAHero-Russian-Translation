@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 3781,
+  "translated_entries": 3831,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -15128,6 +15128,206 @@
     [
       "Saori's Sweater",
       "Свитер Саори"
+    ],
+    [
+      "Sasori, is that you?",
+      "Сасори, это ты?"
+    ],
+    [
+      "Sasque",
+      "Саске"
+    ],
+    [
+      "Saturu",
+      "Сатору"
+    ],
+    [
+      "Save",
+      "Сохранить"
+    ],
+    [
+      "Save him to get his mount",
+      "Спаси его, чтобы получить его скакуна"
+    ],
+    [
+      "Save the Chicken",
+      "Спасти курицу"
+    ],
+    [
+      "Save them",
+      "Спасти их"
+    ],
+    [
+      "Say that Juliet's checked out",
+      "Скажи, что Джульетта ушла"
+    ],
+    [
+      "Say you off those 3 guards—think you could handle the King, too? It'll be our little secret.",
+      "Скажи, что расправишься с теми тремя стражниками. Думаешь, справишься и с королём? Это останется нашим маленьким секретом."
+    ],
+    [
+      "Say you're a friend",
+      "Скажи, что ты друг"
+    ],
+    [
+      "Scare him away",
+      "Отпугнуть его"
+    ],
+    [
+      "Scratch the dwarf's back in the mine",
+      "Почесать гному спину в шахте"
+    ],
+    [
+      "Scythe of Doom",
+      "Коса погибели"
+    ],
+    [
+      "Search body",
+      "Обыскать тело"
+    ],
+    [
+      "Searching for the pub, got directions to climb up here, obviously not the right spot.",
+      "Искал паб, мне сказали подняться сюда. Очевидно, я пришёл не туда."
+    ],
+    [
+      "Secret Passage",
+      "Тайный проход"
+    ],
+    [
+      "Secretion",
+      "Выделение"
+    ],
+    [
+      "Secure his entire soap stash for me.",
+      "Забери для меня все его запасы мыла."
+    ],
+    [
+      "See my plight; helpless and friendless.",
+      "Посмотри, в каком я положении: беспомощный и совсем один."
+    ],
+    [
+      "See this ring I'm holding?",
+      "Видишь кольцо, которое я держу?"
+    ],
+    [
+      "See you soon!...on level 116 to be more exact! And take these coins, you deserve it!",
+      "До скорой встречи!... Точнее, на 116-м уровне! И возьми эти монеты, ты их заслужил!"
+    ],
+    [
+      "See you soon, on level 116 to be more exactly.",
+      "До скорой встречи — точнее, на 116-м уровне."
+    ],
+    [
+      "See you soon, on level 116 to be more exactly. Take these coins, you deserve it.",
+      "До скорой встречи — точнее, на 116-м уровне. Возьми эти монеты, ты их заслужил."
+    ],
+    [
+      "See, letting me go was the best move you've ever made!",
+      "Вот видишь, отпустить меня было лучшим решением в твоей жизни!"
+    ],
+    [
+      "See? It's huge, impossible not to see.",
+      "Видишь? Он огромный, его невозможно не заметить."
+    ],
+    [
+      "Seeing as he robs people of their smarts, and you're... somewhat lacking in that department, I thought you'd have the upper hand.",
+      "Раз он лишает людей ума, а у тебя... с этим и так не всё гладко, я подумал, что у тебя будет преимущество."
+    ],
+    [
+      "Seems I must reveal my hidden technique to you after all.",
+      "Похоже, мне всё-таки придётся раскрыть тебе свою тайную технику."
+    ],
+    [
+      "Seems like someone was in a hurry and had to leave in the middle of their meal.",
+      "Похоже, кто-то очень спешил и ушёл прямо посреди трапезы."
+    ],
+    [
+      "Seems like there's no more room in this tub, but I know where we can find another empty one. What do you think? No homo.",
+      "Похоже, в этой ванне больше нет места, но я знаю, где найти другую свободную. Что скажешь? Без всякого подтекста."
+    ],
+    [
+      "Seems the festival has been scrapped, the place is deserted.",
+      "Похоже, фестиваль отменили, здесь никого нет."
+    ],
+    [
+      "Seems we've gathered everything we need to make the most lethal poison ever.",
+      "Похоже, мы собрали всё необходимое для создания самого смертоносного яда в истории."
+    ],
+    [
+      "Selfish! I hope you choke on all that gold!",
+      "Эгоист! Надеюсь, ты подавишься всем этим золотом!"
+    ],
+    [
+      "Send him to his room to play",
+      "Отправить его играть в свою комнату"
+    ],
+    [
+      "Seriously, don't show him your back",
+      "Серьёзно, не поворачивайся к нему спиной"
+    ],
+    [
+      "Seriously? The nerve!",
+      "Серьёзно? Какая наглость!"
+    ],
+    [
+      "Serpent Path Entrance",
+      "Вход на Змеиную тропу"
+    ],
+    [
+      "Set on fire",
+      "Поджечь"
+    ],
+    [
+      "Sets everything ablaze, down to the last thread. Suffers a -5 HEALTH penalty per day. (Ice Wings prevents burn damage).",
+      "Сжигает всё дотла, до последней нитки. Каждый день отнимает 5 ЕДИНИЦ ЗДОРОВЬЯ. (Ледяные крылья защищают от урона огнём.)"
+    ],
+    [
+      "Seven Seas Sword",
+      "Меч Семи морей"
+    ],
+    [
+      "Severed Head",
+      "Отрубленная голова"
+    ],
+    [
+      "Sha-la, head sha-la? I know this cloud from somewhere...",
+      "Ша-ла, хед ша-ла? Кажется, я где-то видел это облако..."
+    ],
+    [
+      "Shattered Heart",
+      "Разбитое сердце"
+    ],
+    [
+      "Shaved",
+      "Бритый"
+    ],
+    [
+      "She appears to be looking for a mermaid or merman, and you clearly don't have a fish tail. She becomes scared and paralyzed. You decide not to frighten her even more and continue on your journey.",
+      "Похоже, она ищет русалку или русала, а у тебя явно нет рыбьего хвоста. Она пугается и цепенеет. Ты решаешь не пугать её ещё сильнее и продолжаешь путь."
+    ],
+    [
+      "She is cute, and we can't disagree with that!",
+      "Она милая, тут не поспоришь!"
+    ],
+    [
+      "She is the color of my hair, with white polka dots.",
+      "Она цвета моих волос, с белыми горошинами."
+    ],
+    [
+      "She looks dangerous",
+      "Она выглядит опасной"
+    ],
+    [
+      "She must be furious!",
+      "Она, должно быть, в ярости!"
+    ],
+    [
+      "She must be furious! My little brother must be worried too.",
+      "Она, должно быть, в ярости! Мой младший брат тоже наверняка волнуется."
+    ],
+    [
+      "She preached the whole \"booze ain't good news\" thing.",
+      "Она читала мне целую лекцию о том, что алкоголь до добра не доводит."
     ]
   ]
 }
