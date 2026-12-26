@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 2055,
+  "translated_entries": 2105,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -8224,6 +8224,206 @@
     [
       "I found it! I found it!! The legendary armor of the Sun God!! Take 7 steps in a straight line and you'll find it buried in the sand.",
       "Я нашёл её! Нашёл!! Легендарную броню Бога Солнца!! Сделай 7 шагов по прямой — и найдёшь её, зарытую в песке."
+    ],
+    [
+      "I found my dad, he was being controlled by someone soooooooooo evil. But when he saw me, he went back to normal. ",
+      "Я нашёл своего папу. Им управлял кто-то о-о-о-очень злой. Но когда он увидел меня, то снова стал прежним. "
+    ],
+    [
+      "I found out who's got the Radar. Looks like the queen's got it stashed inside the Castle. Go find her, maybe you guys can cut a deal.",
+      "Я выяснил, у кого радар. Похоже, королева спрятала его в замке. Найди её — может, вам удастся договориться."
+    ],
+    [
+      "I found this scroll that seems to be written the truth about centaurs, how they really came about. ",
+      "Я нашёл свиток, в котором, похоже, написана правда о кентаврах и о том, как они появились на самом деле. "
+    ],
+    [
+      "I get you, I would also be afraid. Maybe another adventurer can help me.",
+      "Я тебя понимаю, я бы тоже испугался. Может, другой искатель приключений сможет мне помочь."
+    ],
+    [
+      "I guess",
+      "Полагаю"
+    ],
+    [
+      "I guess I've said too much, huh?",
+      "Кажется, я сказал лишнего, да?"
+    ],
+    [
+      "I guess even treasure chests need love",
+      "Похоже, даже сундукам с сокровищами нужна любовь."
+    ],
+    [
+      "I guess no one can enter the library",
+      "Похоже, в библиотеку никому нельзя входить."
+    ],
+    [
+      "I have a cactus but he doesnt talk",
+      "У меня есть кактус, но он не разговаривает."
+    ],
+    [
+      "I have a crush for adventurers.",
+      "Мне нравятся искатели приключений."
+    ],
+    [
+      "I have a heart too, you know?",
+      "Знаешь, у меня тоже есть сердце."
+    ],
+    [
+      "I have a little kitty too.",
+      "У меня тоже есть маленький котёнок."
+    ],
+    [
+      "I have a new fight for you, but the opponent is formidable this time! He has a cartel of 1000 wins and 0 losses. Do you really want to face it?",
+      "У меня для тебя новый бой, но на этот раз противник грозный! На его счету 1000 побед и 0 поражений. Ты действительно хочешь с ним сразиться?"
+    ],
+    [
+      "I have a plan",
+      "У меня есть план"
+    ],
+    [
+      "I have bad news! There is no potion to achieve immortality. I did several experiments and they all failed.",
+      "У меня плохие новости! Зелья бессмертия не существует. Я провёл несколько экспериментов, и все они провалились."
+    ],
+    [
+      "I have city affairs to settle before we hunt the next God. In the interim, get some rest and make sure to purchase necessary items.",
+      "Прежде чем мы отправимся на охоту за следующим богом, мне нужно уладить городские дела. А пока отдохни и не забудь купить всё необходимое."
+    ],
+    [
+      "I have inside information that she knows the location of the third Totem.",
+      "У меня есть сведения из надёжного источника: она знает, где находится третий тотем."
+    ],
+    [
+      "I have memory lapses and forget things. Here, take half of the payment.",
+      "У меня бывают провалы в памяти, и я всё забываю. Вот, возьми половину платы."
+    ],
+    [
+      "I have memory lapses and forget things. Thanks for being honest, the world needs more people like you.",
+      "У меня бывают провалы в памяти, и я всё забываю. Спасибо за честность — миру нужно больше таких людей, как ты."
+    ],
+    [
+      "I have more power than he",
+      "У меня больше силы, чем у него."
+    ],
+    [
+      "I have never seen this before in all my predictions, what did you do?",
+      "За все мои предсказания я никогда не видел ничего подобного. Что ты сделал?"
+    ],
+    [
+      "I have no hands",
+      "У меня нет рук"
+    ],
+    [
+      "I have no salvation",
+      "Мне нет спасения"
+    ],
+    [
+      "I have not yet overcome my brother's death, I demand another sacrifice. Otherwise, I will do something very bad.",
+      "Я ещё не смирился со смертью брата и требую новую жертву. Иначе я натворю что-нибудь очень плохое."
+    ],
+    [
+      "I have nothing against you, but I was hired to kill you.",
+      "Я ничего против тебя не имею, но меня наняли тебя убить."
+    ],
+    [
+      "I have nothing left...they stole everything while I was locked up.",
+      "У меня ничего не осталось... Пока я сидел взаперти, они всё украли."
+    ],
+    [
+      "I have nothing more to say.",
+      "Мне больше нечего сказать."
+    ],
+    [
+      "I have nothing to lose!",
+      "Мне нечего терять!"
+    ],
+    [
+      "I have pity for you, adventurer.",
+      "Мне жаль тебя, искатель приключений."
+    ],
+    [
+      "I have some good things for sale. Wanna take a look?",
+      "У меня есть несколько отличных товаров. Хочешь взглянуть?"
+    ],
+    [
+      "I have something very important to tell you, it's about the three reapers. So I need you to pay attention, alright?",
+      "Мне нужно сообщить тебе кое-что очень важное. Это касается трёх Жнецов. Так что слушай внимательно, хорошо?"
+    ],
+    [
+      "I have that hunch.",
+      "У меня такое предчувствие."
+    ],
+    [
+      "I have to execute the Alchemist in public, maybe you wanna deal with that for me for some gold coins?",
+      "Я должен казнить алхимика на глазах у всех. Может, ты сделаешь это за меня за несколько золотых монет?"
+    ],
+    [
+      "I heard some rumors that an Elder Dwarf Warrior Turtle duked it out with one of the Gods, like, 3000 years ago. She might have some dope intel.",
+      "Я слышал слухи, что около 3000 лет назад древняя гномья черепаха-воительница сразилась с одним из богов. Возможно, у неё есть ценная информация."
+    ],
+    [
+      "I heard that you are looking for the Dark Mage. For a few gold coins I can help you find him.",
+      "Я слышал, что ты ищешь Тёмного мага. За несколько золотых монет я помогу тебе его найти."
+    ],
+    [
+      "I hold the record for splitting 14 tiles with just one hit!",
+      "Я держу рекорд: раскалываю 14 досок одним ударом!"
+    ],
+    [
+      "I honestly don't remember the rest, I've already sold her diary on the black market.",
+      "Честно говоря, остального я не помню. Её дневник я уже продал на чёрном рынке."
+    ],
+    [
+      "I hope so! Keep these gold coins for you, I found them in a corpse's pocket while crossing the desert.",
+      "Надеюсь! Оставь эти золотые монеты себе. Я нашёл их в кармане трупа, когда пересекал пустыню."
+    ],
+    [
+      "I hope so, I don't want to have to pick you up too soon.",
+      "Надеюсь. Не хотелось бы забирать тебя раньше времени."
+    ],
+    [
+      "I hope so... my day is already coming",
+      "Надеюсь... мой час уже близок."
+    ],
+    [
+      "I hope you will live for many years, so we can be friends for longer. Here, take these gold coins as proof of our friendship.",
+      "Надеюсь, ты проживёшь ещё много лет, и мы дольше будем друзьями. Вот, возьми эти золотые монеты в знак нашей дружбы."
+    ],
+    [
+      "I hope you're right this time. Here, drink this potion I won during my trip, it must renew your strength.",
+      "Надеюсь, на этот раз ты прав. Вот, выпей это зелье, которое я выиграл в путешествии. Оно должно вернуть тебе силы."
+    ],
+    [
+      "I hunted my wife’s lover",
+      "Я выследил любовника своей жены."
+    ],
+    [
+      "I just bumped my tits against a man in a hood, he told me you know the location of the Legendary Armor of the Sun God.",
+      "Я только что столкнулась грудью с мужчиной в капюшоне. Он сказал, что ты знаешь, где находится легендарная броня Бога Солнца."
+    ],
+    [
+      "I just hope I'm on the right track, hopefully there's a sign showing the correct direction so I don't get lost.",
+      "Надеюсь, я на правильном пути. Хорошо бы найти указатель, который покажет верное направление и не даст мне заблудиться."
+    ],
+    [
+      "I just hope she hasn't gotten married yet.",
+      "Надеюсь, она ещё не вышла замуж."
+    ],
+    [
+      "I just hope the King doesn't see me in a towel; I'm not in shape like I used to be. If he sees me without armor, I'll be fired.",
+      "Надеюсь, король не увидит меня в одном полотенце. Я уже не в такой форме, как раньше. Если он увидит меня без брони, меня уволят."
+    ],
+    [
+      "I just invented a new drink while I was taking a shower. Would you like to try it?",
+      "Я только что придумал новый напиток, пока принимал душ. Хочешь попробовать?"
+    ],
+    [
+      "I just need some blood. Some of your followers should suffice.",
+      "Мне нужно лишь немного крови. Нескольких твоих последователей будет достаточно."
+    ],
+    [
+      "I just saw the giant's brother who died, and it looks like he's coming towards here... what does he want? I hope it's not me.",
+      "Я только что видел брата великана, который погиб, и, похоже, он направляется сюда... Чего ему нужно? Надеюсь, не меня."
     ]
   ]
 }
