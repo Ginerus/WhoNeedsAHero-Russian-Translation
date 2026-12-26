@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 2554,
+  "translated_entries": 2604,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -10220,6 +10220,206 @@
     [
       "Im feeling the energy",
       "Я чувствую эту энергию"
+    ],
+    [
+      "Im so fucked",
+      "Мне конец."
+    ],
+    [
+      "Imhi aspok hui asdjqp okl bye",
+      "Imhi aspok hui asdjqp okl bye"
+    ],
+    [
+      "Immortality",
+      "Бессмертие"
+    ],
+    [
+      "Imposters",
+      "Самозванцы"
+    ],
+    [
+      "Impostor",
+      "Самозванец"
+    ],
+    [
+      "Impregnate us, please! We long for an heir who will rule the underworld one day.",
+      "Оплодотвори нас, пожалуйста! Мы мечтаем о наследнике, который однажды будет править подземным миром."
+    ],
+    [
+      "Impressive, you must have gone through a lot in order to be here.",
+      "Впечатляет. Должно быть, тебе пришлось многое пережить, чтобы оказаться здесь."
+    ],
+    [
+      "In my book, there's just one hero",
+      "В моей книге есть только один герой."
+    ],
+    [
+      "In my free time, I like to sew, but the King has forbidden me. Perhaps you could make better use of my needle.",
+      "В свободное время я люблю шить, но король запретил мне это. Возможно, ты найдёшь моей игле лучшее применение."
+    ],
+    [
+      "In my royal capacity, I order you to seek the Blacksmith. Need more soap for my royal bath.",
+      "Властью, данной мне короной, приказываю тебе разыскать кузнеца. Мне нужно ещё мыла для королевской ванны."
+    ],
+    [
+      "In the absence of a new Demon King, I'm the one in control. And you don't seem like a saint yourself...",
+      "Пока нет нового Короля демонов, здесь всем заправляю я. Да и ты сам не похож на святого..."
+    ],
+    [
+      "In the castle",
+      "В замке"
+    ],
+    [
+      "In the heart of the desert, just follow your heart.",
+      "В самом сердце пустыни просто следуй зову сердца."
+    ],
+    [
+      "In the heart of the desert, whispers abound about the Tower of Happiness. Legend has it that within lies the secret to true bliss.",
+      "В самом сердце пустыни повсюду шепчутся о Башне Счастья. По легенде, в ней скрыт секрет истинного блаженства."
+    ],
+    [
+      "In the meantime I recommend you to train and to buy many potions, you will need them.",
+      "А пока советую тебе тренироваться и купить побольше зелий — они тебе понадобятся."
+    ],
+    [
+      "In the meantime, use the next few days to rest and buy items.",
+      "А пока используй ближайшие несколько дней, чтобы отдохнуть и купить предметы."
+    ],
+    [
+      "In this Special Christmas event, you need to play online to enjoy all the rewards.",
+      "В этом особом рождественском событии нужно играть онлайн, чтобы получить все награды."
+    ],
+    [
+      "In time, we'll get all buddy-buddy, and you'll find out!",
+      "Со временем мы подружимся, и ты всё узнаешь!"
+    ],
+    [
+      "In use",
+      "Используется"
+    ],
+    [
+      "Incorrect, life perpetuates; our physical form is what ceases.",
+      "Неверно. Жизнь продолжается, а прекращает существование лишь наша физическая оболочка."
+    ],
+    [
+      "Incorrect. The third lesson is we're perpetually learning and evolving, never knowing it all.",
+      "Неверно. Третий урок гласит: мы постоянно учимся и развиваемся и никогда не знаем всего."
+    ],
+    [
+      "Increases lockpick success rate. Wait a minute... what are you going to use that for??? I hope it's not to steal!",
+      "Повышает шанс успешного взлома замков. Погоди-ка... Для чего ты собираешься это использовать??? Надеюсь, не для воровства!"
+    ],
+    [
+      "Increases the chance to decrypt old writings. They are saying that you are Pharaoh's reincarnation.",
+      "Повышает шанс расшифровать древние письмена. Говорят, ты — реинкарнация фараона."
+    ],
+    [
+      "Indeed",
+      "Именно"
+    ],
+    [
+      "Indeed, only one person has made it across.",
+      "И правда, перебраться удалось лишь одному человеку."
+    ],
+    [
+      "Indeed, the day's festivities are far from over.",
+      "И правда, празднества ещё далеко не закончились."
+    ],
+    [
+      "Infiltrate the assassins' guild",
+      "Проникнуть в гильдию ассасинов"
+    ],
+    [
+      "Injured man on the Road",
+      "Раненый мужчина на дороге"
+    ],
+    [
+      "Inside the dungeon, you'll find that sewer entrance.",
+      "Внутри подземелья ты найдёшь тот вход в канализацию."
+    ],
+    [
+      "Interested in hiring my services?",
+      "Не хочешь воспользоваться моими услугами?"
+    ],
+    [
+      "Interested in learning the fines arts? Of theft, I mean. We stick to robbing the wealthy, so it's all good.",
+      "Хочешь освоить тонкое искусство? Я имею в виду воровство. Мы грабим только богачей, так что всё честно."
+    ],
+    [
+      "Interested in purchasing my shovel? It was once used to aid my pup Noah in hiding his treasures, but it's surplus to requirements now.",
+      "Не хочешь купить мою лопату? Когда-то она помогала моему псу Ноа закапывать сокровища, но теперь она мне больше не нужна."
+    ],
+    [
+      "Interested in seeing the head of the snake?",
+      "Хочешь увидеть голову змея?"
+    ],
+    [
+      "Interesting, I will research more on the subject",
+      "Интересно, я изучу этот вопрос подробнее."
+    ],
+    [
+      "Interesting, I will research more on the subject.",
+      "Интересно, я изучу этот вопрос подробнее."
+    ],
+    [
+      "Interesting…",
+      "Интересно..."
+    ],
+    [
+      "Interimo adapare",
+      "Interimo adapare"
+    ],
+    [
+      "Intriguing, an enlightened being.",
+      "Любопытно. Просветлённое существо."
+    ],
+    [
+      "Investigate",
+      "Расследовать"
+    ],
+    [
+      "Invisible Man",
+      "Человек-невидимка"
+    ],
+    [
+      "Invokes the spirit of a virgin elf to cry by your side. Her tears are so powerful that even dragons are moved and cry together.(Cures poison, Curse, Depression and Exhaustion.)",
+      "Призывает дух девственной эльфийки, которая плачет рядом с тобой. Её слёзы настолько сильны, что даже драконы проникаются ими и начинают плакать.(Излечивает отравление, проклятие, депрессию и истощение.)"
+    ],
+    [
+      "Is Dead",
+      "Мёртв"
+    ],
+    [
+      "Is a dead body there?",
+      "Там что, труп?"
+    ],
+    [
+      "Is all of this fear? Just kidding, haha. Good luck, hero, may the Gods be prepared.",
+      "Это всё из-за страха? Да шучу я, ха-ха. Удачи, герой. Пусть боги будут готовы."
+    ],
+    [
+      "Is he dead?",
+      "Он мёртв?"
+    ],
+    [
+      "Is he gay too?",
+      "Он тоже гей?"
+    ],
+    [
+      "Is he gay?",
+      "Он гей?"
+    ],
+    [
+      "Is he supposed to be our hero? I’m not sure yet",
+      "Он должен стать нашим героем? Я пока не уверен."
+    ],
+    [
+      "Is he the legendary blacksmith?",
+      "Он и есть легендарный кузнец?"
+    ],
+    [
+      "Is it already Friday?",
+      "Уже пятница?"
     ]
   ]
 }
