@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 1405,
+  "translated_entries": 1455,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -5624,6 +5624,206 @@
     [
       "For a few gold coins I can lick your wounds and heal them, what do you say? I'm broke. ",
       "За несколько золотых монет я могу зализать твои раны и исцелить их. Ну как? Я на мели. "
+    ],
+    [
+      "For keeping your precious treasures safe in the most secure and non-suspicious way!",
+      "Чтобы хранить твои драгоценные сокровища самым надёжным и совершенно не подозрительным способом!"
+    ],
+    [
+      "For me it's eee... een... enough, I resign my position as knight. The kingdom is in your hands now!",
+      "С меня хва... хва... хватит! Я отказываюсь от звания рыцаря. Теперь королевство в твоих руках!"
+    ],
+    [
+      "For only 1000 gold coins I can tell you...but I promise that this advice will change your life. FOREVER!",
+      "Всего за 1000 золотых монет я всё тебе расскажу... И обещаю, этот совет изменит твою жизнь. НАВСЕГДА!"
+    ],
+    [
+      "For real? Alright, cover his tab for now, and he'll square up with you later. He's down for 369 soaps—738 coins in all.",
+      "Серьёзно? Ладно, пока заплати за него, а он потом с тобой рассчитается. Он задолжал за 369 кусков мыла — всего 738 монет."
+    ],
+    [
+      "For someone going after the gods, a concrete wall shouldn't be a problem. You hear the snoring of a sleeping giant behind some trees and sever one of its fingers. With a thumb as big as a rock, you hurl it toward the wall, breaking through the castle.",
+      "Для того, кто охотится на богов, бетонная стена не должна быть проблемой. Услышав храп спящего великана за деревьями, ты отрубаешь ему палец. Его огромный, словно валун, палец ты швыряешь в стену и пробиваешь проход в замок."
+    ],
+    [
+      "For the laypeople, this is how a skeleton is born.",
+      "Для непосвящённых: вот так и рождаются скелеты."
+    ],
+    [
+      "For thousands of years, the gods have been filling this Chalice with human blood, and whoever fills the chalice will be able to control all the universes.",
+      "Тысячи лет боги наполняли эту Чашу человеческой кровью. Тот, кто наполнит её до краёв, сможет управлять всеми вселенными."
+    ],
+    [
+      "For you",
+      "Для тебя"
+    ],
+    [
+      "For you!",
+      "Это тебе!"
+    ],
+    [
+      "Forbidden Fruit",
+      "Запретный плод"
+    ],
+    [
+      "Forbidden Substance",
+      "Запрещённое вещество"
+    ],
+    [
+      "Forbidden fruit",
+      "Запретный плод"
+    ],
+    [
+      "Forever in your debt for the rescue. On a side note, jacked up the taxes a smidge; peasants aren't too pleased.",
+      "Я навеки твой должник за спасение. Кстати, я немного поднял налоги — крестьяне этим не слишком довольны."
+    ],
+    [
+      "Forge My Heart",
+      "Выкуй моё сердце"
+    ],
+    [
+      "Forge Room",
+      "Кузница"
+    ],
+    [
+      "Forge anything your disturbed... I mean creative mind can come up with.",
+      "Выкуй всё, что подскажет твой больной... то есть творческий разум."
+    ],
+    [
+      "Forged in sugar and dread, this lollipop axe is lethally effective and sticky. +2 Strength",
+      "Этот топор-леденец выкован из сахара и ужаса. Он смертельно опасен и липок. +2 к силе."
+    ],
+    [
+      "Forgive me",
+      "Прости меня"
+    ],
+    [
+      "Forgiveness is beyond me, for I'm merely an angel, not an archangel.",
+      "Мне не дано прощать, ведь я всего лишь ангел, а не архангел."
+    ],
+    [
+      "Fortune",
+      "Удача"
+    ],
+    [
+      "Found out, huh? She's my sweet strawberry, quite delightful, right? Names Popsicle by the way.",
+      "Узнал, да? Она моя сладкая клубничка, чудо, правда? Кстати, меня зовут Эскимо."
+    ],
+    [
+      "Freak",
+      "Урод"
+    ],
+    [
+      "Free events available today: <color=red>{...}</color>",
+      "Сегодня доступны бесплатные события: <color=red>{...}</color>"
+    ],
+    [
+      "French Bread",
+      "Французский хлеб"
+    ],
+    [
+      "Fresh and delicious potatoes. Perfect to share with enemies.",
+      "Свежая и вкусная картошка. Отлично подходит, чтобы поделиться с врагами."
+    ],
+    [
+      "Freshly Recruited Grim Reaper",
+      "Недавно завербованный Жнец"
+    ],
+    [
+      "Front Leg Ancient Dragon",
+      "Передняя лапа Древнего дракона"
+    ],
+    [
+      "Frozen Land location",
+      "Местоположение Ледяной земли"
+    ],
+    [
+      "Fry",
+      "Жарить"
+    ],
+    [
+      "Fuck you",
+      "Пошёл ты"
+    ],
+    [
+      "Fuck you! You are pathetic and a coward!",
+      "Да пошёл ты! Ты жалкий трус!"
+    ],
+    [
+      "Fuck!!!! I have a short sword!",
+      "Чёрт!!!! У меня короткий меч!"
+    ],
+    [
+      "Furniture space:",
+      "Место для мебели:"
+    ],
+    [
+      "Future Traveler",
+      "Путешественник из будущего"
+    ],
+    [
+      "GET HIS MOUNT!",
+      "ЗАБЕРИ ЕГО СКАКУНА!"
+    ],
+    [
+      "GET READY! THE GRAND FINALE IS HAPPENING TOMORROW!",
+      "ГОТОВЬСЯ! ЗАВТРА СОСТОИТСЯ ГРАНДИОЗНЫЙ ФИНАЛ!"
+    ],
+    [
+      "GG",
+      "ХОРОШАЯ ИГРА"
+    ],
+    [
+      "GG WP",
+      "ХОРОШАЯ ИГРА, ОТЛИЧНАЯ РАБОТА"
+    ],
+    [
+      "GIANT ROCK BLOCKING THE WAY",
+      "ОГРОМНЫЙ КАМЕНЬ ПЕРЕГОРОДИЛ ДОРОГУ"
+    ],
+    [
+      "GIFTS FALL FROM THE SKY",
+      "ПОДАРКИ ПАДАЮТ С НЕБА"
+    ],
+    [
+      "GO ALL OUT",
+      "ВЫКЛАДЫВАЙСЯ НА ПОЛНУЮ"
+    ],
+    [
+      "GO EAT A LOT OF BEANS AND RICE",
+      "ИДИ ЕШЬ ПОБОЛЬШЕ ФАСОЛИ И РИСА"
+    ],
+    [
+      "GOAT = GREATEST OF ALL TIME",
+      "GOAT = ВЕЛИЧАЙШИЙ ВСЕХ ВРЕМЁН"
+    ],
+    [
+      "GOD OF ABUNDANCE PACK",
+      "НАБОР БОГА ИЗОБИЛИЯ"
+    ],
+    [
+      "GOD listened my prays",
+      "БОГ УСЛЫШАЛ МОИ МОЛИТВЫ"
+    ],
+    [
+      "GOLD COINS",
+      "ЗОЛОТЫЕ МОНЕТЫ"
+    ],
+    [
+      "GOOD JOB",
+      "ОТЛИЧНАЯ РАБОТА"
+    ],
+    [
+      "GRRRR!",
+      "ГРРРР!"
+    ],
+    [
+      "GRRRR!!! (He doesn't want to let the sword go, better get going before it bites me)",
+      "ГРРРР!!! (Он не хочет отпускать меч. Лучше уйти, пока он меня не укусил.)"
+    ],
+    [
+      "GRRRR!!!!!",
+      "ГРРРР!!!!!"
     ]
   ]
 }
