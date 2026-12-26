@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 4158,
+  "translated_entries": 4208,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -16636,6 +16636,206 @@
     [
       "The Bare-Naked Miner Dwarf",
       "Голый гном-шахтёр"
+    ],
+    [
+      "The Demon King is selling his pet because he is behind on rent.",
+      "Король демонов продаёт своего питомца, потому что задолжал за аренду."
+    ],
+    [
+      "The Enlightened",
+      "Просветлённый"
+    ],
+    [
+      "The Final Act starts now, where everything is designed to test your mettle and choices.",
+      "Начинается Финальный акт, в котором всё будет проверять твою стойкость и решения."
+    ],
+    [
+      "The Fisherman seems to know something about it, go and speak to him.",
+      "Похоже, Рыбак что-то об этом знает. Иди поговори с ним."
+    ],
+    [
+      "The Goat",
+      "Величайший всех времён"
+    ],
+    [
+      "The Gods",
+      "Боги"
+    ],
+    [
+      "The Gods themselves are clueless about its whereabouts.",
+      "Даже сами боги не знают, где оно находится."
+    ],
+    [
+      "The King",
+      "Король"
+    ],
+    [
+      "The Kingdom of God is already within you.",
+      "Царство Божие уже внутри тебя."
+    ],
+    [
+      "The Kingdom of God is not a place you need to go. It does not come with an outward appearance.",
+      "Царство Божие — не место, куда нужно отправляться. У него нет внешнего облика."
+    ],
+    [
+      "The Kingdom's gone topsy-turvy lately… whispers say the king's barricaded in the Throne Room…",
+      "В последнее время в королевстве всё вверх дном... Ходят слухи, что король забаррикадировался в тронном зале..."
+    ],
+    [
+      "The Mage ChatGPT is generating... please wait.",
+      "Маг ChatGPT создаёт текст... пожалуйста, подожди."
+    ],
+    [
+      "The PecoPeco is used by the royal guard and is a symbol of courage.",
+      "Пеко-Пеко используется королевской стражей и является символом храбрости."
+    ],
+    [
+      "The Third Eye",
+      "Третий глаз"
+    ],
+    [
+      "The Troll Forest is in the opposite direction.",
+      "Лес троллей находится в противоположной стороне."
+    ],
+    [
+      "The ability to decline is vital for maintaining equilibrium in life.",
+      "Умение отказывать необходимо для поддержания равновесия в жизни."
+    ],
+    [
+      "The adventurers here are surprisingly polite and understanding, aren't they? I was wondering why... Every query of mine got a response, some even tried to treat me to a drink...",
+      "Местные искатели приключений на удивление вежливы и отзывчивы, не так ли? Я всё думал, почему... На каждый мой вопрос находился ответ, а некоторые даже пытались угостить меня выпивкой..."
+    ],
+    [
+      "The angel's sword of light will enlighten me",
+      "Меч света ангела просветит меня."
+    ],
+    [
+      "The beer gods are in our favor!",
+      "Боги пива на нашей стороне!"
+    ],
+    [
+      "The black cat, a symbol of good fortune, bestows upon its owner the blessings of the cosmos. <color=green>(5% discount at the witch's store and 30% more in donations from followers.)</color>",
+      "Чёрный кот — символ удачи, дарующий своему владельцу благословение космоса. <color=green>(Скидка 5% в лавке ведьмы и на 30% больше пожертвований от последователей.)</color>"
+    ],
+    [
+      "The chalice creates an impenetrable blood shield around them.",
+      "Чаша создаёт вокруг них непробиваемый кровавый щит."
+    ],
+    [
+      "The chalice creates an impenetrable blood shield around them. But reading his thoughts, I sensed a flicker of fear from his heart.",
+      "Чаша создаёт вокруг них непробиваемый кровавый щит. Но, прочитав его мысли, я уловил в глубине его души искру страха."
+    ],
+    [
+      "The chalice wields a power beyond imagination, a force you never dreamed possible. For four whole hours, you're as still as a statue, totally zonked out by its vibe. Lucky for you, your drool turns out to be the secret weapon that snaps you out of it.",
+      "Чаша обладает немыслимой силой, о которой ты даже не мечтал. Целых четыре часа ты стоишь неподвижно, словно статуя, полностью ошеломлённый её энергией. К счастью, твоё слюнотечение оказывается секретным оружием, которое выводит тебя из этого состояния."
+    ],
+    [
+      "The chest radiates immense power, mesmerizing everyone. In a trance, you end up hugging it like a long-lost friend. Surprise—it just wanted some love. The treasure is beyond value.",
+      "Сундук излучает огромную силу и завораживает всех вокруг. Впав в транс, ты обнимаешь его, словно давно потерянного друга. Сюрприз — ему просто хотелось немного любви. Сокровище бесценно."
+    ],
+    [
+      "The chest, untouched by dust, hints at mystery given the library's ancient vibe. Yet, it's the treasure room, where riches abound. Opening it reveals a heap of coins.",
+      "Сундук, на котором нет ни пылинки, кажется загадочным на фоне древней библиотеки. Но это сокровищница, где полно богатств. Открыв его, ты обнаруживаешь целую груду монет."
+    ],
+    [
+      "The church is a sacred place. We need to protect it!",
+      "Церковь — священное место. Мы должны защитить её!"
+    ],
+    [
+      "The code is valid but its processing has failed. Please contact support to generate another code.",
+      "Код действителен, но обработать его не удалось. Обратись в службу поддержки, чтобы получить новый код."
+    ],
+    [
+      "The concoction to end the King's reign is prepared, or perhaps you'd prefer to handle it personally?",
+      "Снадобье, которое положит конец правлению короля, готово. Или, может, ты предпочитаешь разобраться с ним лично?"
+    ],
+    [
+      "The doctor says it's incurable, and now it won't stop growing.",
+      "Доктор говорит, что это неизлечимо, а теперь оно ещё и продолжает расти."
+    ],
+    [
+      "The dragon appears to be in a deep sleep. But when you try to get one of his diamonds he wakes up. Luckily you know the language of the dragons and you can convince him that the diamond is actually yours. A family heirloom. The dragon believes in you and lets you go.",
+      "Похоже, дракон крепко спит. Но, когда ты пытаешься забрать один из его алмазов, он просыпается. К счастью, ты знаешь язык драконов и убеждаешь его, что алмаз на самом деле твой — семейная реликвия. Дракон верит тебе и отпускает."
+    ],
+    [
+      "The drain's right there, but there's no way I'm opening it. You go ahead, but drink this potion of fall protection first.",
+      "Сток прямо там, но я ни за что не стану его открывать. Иди сам, но сначала выпей это зелье защиты от падения."
+    ],
+    [
+      "The enemy will never know which head is the right one. Use it to confuse the enemy and avoid taking damage if you lose in the dice roll. (Can only be used in battle)",
+      "Враг никогда не поймёт, какая голова настоящая. Используй её, чтобы запутать противника и избежать урона, если проиграешь бросок кубиков. (Можно использовать только в бою.)"
+    ],
+    [
+      "The farmer hid something inside my barn.",
+      "Фермер спрятал кое-что в моём сарае."
+    ],
+    [
+      "The festival starts tomorrow, it will be the biggest festival ever! I'm taking the whole family, it will be wonderful.",
+      "Фестиваль начинается завтра! Это будет величайший фестиваль всех времён! Я беру всю семью, будет чудесно."
+    ],
+    [
+      "The festival was magical, the first time Junior saw such a spectacle. How did they do it? Felt so lifelike and genuine.",
+      "Фестиваль был волшебным. Джуниор впервые увидел такое зрелище. Как им удалось это сделать? Всё выглядело настолько живым и настоящим."
+    ],
+    [
+      "The final deity is just ahead...the time has come...",
+      "Последнее божество уже впереди... Время пришло..."
+    ],
+    [
+      "The fire is blazing; reaching in would cause a serious burn. Instead, you ingeniously decide to read the poster without touching it. It reads: \"EXTRA EXTRA, the king is tired of his daughter, first to arrive gets her!... correction... The missing King of Grimar announces the hand of the princess to the most handsome knight. Everyone who married the princess before disappeared, and now she wants a new prince charming...Appear in 3 days at the castle entrance.\"",
+      "Огонь полыхает; если сунуть руку внутрь, можно получить серьёзный ожог. Вместо этого ты гениально решаешь прочитать плакат, не прикасаясь к нему. На нём написано: «СРОЧНЫЕ НОВОСТИ! Король устал от своей дочери, и тот, кто придёт первым, получит её в жёны!... Исправление... Пропавший король Гримара обещает руку принцессы самому красивому рыцарю. Все, кто прежде женился на принцессе, исчезли, и теперь она ищет нового прекрасного принца... Явиться через 3 дня ко входу в замок»."
+    ],
+    [
+      "The first God is in here. I can feel their power radiating. Are you set?",
+      "Первый бог находится здесь. Я чувствую исходящую от него силу. Ты готов?"
+    ],
+    [
+      "The first is a virus that spreads through the air, the second are geophysical events… the planet will seem to be alive!",
+      "Первое — это вирус, распространяющийся по воздуху, второе — геофизические явления... Планета словно оживёт!"
+    ],
+    [
+      "The first lesson is that there's no one to blame, everything happening around you is your responsibility. That's called spiritual and emotional maturity.",
+      "Первый урок: винить некого, всё происходящее вокруг тебя — твоя ответственность. Это называется духовной и эмоциональной зрелостью."
+    ],
+    [
+      "The first time I saw you, you were just a wildling, naked with a stick in your hand.",
+      "Когда я впервые увидел тебя, ты был всего лишь дикарём — голым, с палкой в руке."
+    ],
+    [
+      "The fisherman met his end, but the Fish lives on…",
+      "Рыбак погиб, но Рыба продолжает жить..."
+    ],
+    [
+      "The fisherman?",
+      "Рыбак?"
+    ],
+    [
+      "The fright got me, now I'm all in a mess...",
+      "Я так испугался, что теперь весь перепачкался..."
+    ],
+    [
+      "The funeral is scheduled for tomorrow, will you go too?",
+      "Похороны назначены на завтра. Ты тоже пойдёшь?"
+    ],
+    [
+      "The funny thing is that it emits animal sounds. I think you'll get along with it just fine.",
+      "Забавно, что он издаёт звуки животных. Думаю, вы прекрасно поладите."
+    ],
+    [
+      "The future's all about innovation, and that requires capital. Spot me some coinage, will ya? Thanks.",
+      "Будущее за инновациями, а для них нужен капитал. Не одолжишь немного монет? Спасибо."
+    ],
+    [
+      "The gathering begins at 03:33, but they won't let you in with that attire.",
+      "Собрание начинается в 03:33, но в таком наряде тебя не впустят."
+    ],
+    [
+      "The gloves once worn by a great boxer, now retired. +1 STRENGTH permanently.",
+      "Перчатки, которые когда-то носил великий боксёр, ныне завершивший карьеру. Навсегда: +1 к СИЛЕ."
+    ],
+    [
+      "The gods show favour to those who help the less fortunate",
+      "Боги благоволят тем, кто помогает обездоленным."
     ]
   ]
 }
