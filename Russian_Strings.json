@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 4601,
+  "translated_entries": 4651,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -18408,6 +18408,206 @@
     [
       "We're not wearing panties...",
       "На нас нет трусиков..."
+    ],
+    [
+      "We're on to you! Know what I mean?",
+      "Мы тебя раскусили! Понимаешь, о чём я?"
+    ],
+    [
+      "We're trying to have a serious conversation here, so let's talk like two civilized beings.",
+      "Мы пытаемся вести серьёзный разговор, так что давай общаться как два цивилизованных существа."
+    ],
+    [
+      "We're twins - identical in age and scent.",
+      "Мы близнецы — одного возраста и с одинаковым запахом."
+    ],
+    [
+      "We're twins. Identical in age and even scent.",
+      "Мы близнецы. Одного возраста и даже пахнем одинаково."
+    ],
+    [
+      "Weird handle this... or is it just me?",
+      "Странно с этим обращаться... Или мне одному так кажется?"
+    ],
+    [
+      "Well okay then. I was worried.",
+      "Ну ладно. А я уже волновался."
+    ],
+    [
+      "Well, if you go that route, you'll never find it.",
+      "Что ж, если пойдёшь туда, никогда его не найдёшь."
+    ],
+    [
+      "Well, well, our paths have crossed once more. If you chew my nails, you can become my disciple, what do you think?",
+      "Ну надо же, наши пути снова пересеклись. Если пожуёшь мои ногти, сможешь стать моим учеником. Что скажешь?"
+    ],
+    [
+      "Well, well, what have we here? A brave and oh-so-fine adventurer stepping into my lair.",
+      "Ну-ну, кто это у нас тут? Храбрый и невероятно привлекательный искатель приключений пожаловал в моё логово."
+    ],
+    [
+      "Were I in your shoes, I'd steer clear of making an adversary of the New Order.",
+      "На твоём месте я бы не стал наживать себе врагов в лице Нового ордена."
+    ],
+    [
+      "West",
+      "Запад"
+    ],
+    [
+      "Whaaaaaaaaat? Who the hell are you? The gods must be at your side! Or are you cheating again? Okay, you deserved it... here's your payment!",
+      "ЧТООООО? Кто ты вообще такой? Должно быть, боги на твоей стороне! Или ты опять жульничаешь? Ладно, ты заслужил это... Вот твоя награда!"
+    ],
+    [
+      "Whaaat? Do you think I'm corrupt? 20 gold coins and you can pass!",
+      "Чего-о? Думаешь, я продажный? 20 золотых монет — и можешь проходить!"
+    ],
+    [
+      "Whaaat? I don’t believe you... but if you're telling the truth, keep those gold coins for yourself. The kingdom needs more warriors like you.",
+      "Чего-о? Не верю тебе... Но если ты говоришь правду, оставь эти золотые монеты себе. Королевству нужно больше таких воинов, как ты."
+    ],
+    [
+      "What a bunch...",
+      "Ну и компания..."
+    ],
+    [
+      "What a clueless little fuc… I mean… The wishing well thanks you… freshly baked legendary item coming right out!",
+      "Ну и бестолковый же ты... кхм... Колодец желаний благодарит тебя... Легендарный предмет только что испёкся и уже готов к выдаче!"
+    ],
+    [
+      "What a coincidence, we've got one, or rather...I, a frail old lady, have one for sale. What do you say?",
+      "Какое совпадение! У нас есть такой, точнее... У меня, хрупкой старушки, один есть на продажу. Что скажешь?"
+    ],
+    [
+      "What a delightful surprise, my old chum gracing me with their presence!",
+      "Какой приятный сюрприз! Мой старый приятель почтил меня своим присутствием!"
+    ],
+    [
+      "What a hell? Is that a dead rat?",
+      "Какого чёрта? Это что, мёртвая крыса?"
+    ],
+    [
+      "What a human is doing down here in the water kingdom. Should I call the guards?",
+      "Что человек забыл здесь, в водном королевстве? Позвать стражу?"
+    ],
+    [
+      "What a lovely pair",
+      "Какая милая парочка"
+    ],
+    [
+      "What a pity, I liked you so much. See you around.",
+      "Какая жалость, ты мне так нравился. Ещё увидимся."
+    ],
+    [
+      "What a shock...",
+      "Вот это шок..."
+    ],
+    [
+      "What a sleep!",
+      "Вот это сон!"
+    ],
+    [
+      "What a sleepy!",
+      "Какой соня!"
+    ],
+    [
+      "What a strange question that is.",
+      "Какой странный вопрос."
+    ],
+    [
+      "What a useless vase...",
+      "Какая бесполезная ваза..."
+    ],
+    [
+      "What about his mustache?",
+      "А как насчёт его усов?"
+    ],
+    [
+      "What am… am… I?",
+      "Кто я... я... такой?"
+    ],
+    [
+      "What are you afraid of?",
+      "Чего ты боишься?"
+    ],
+    [
+      "What are you doing here? Do we have a date or something?",
+      "Что ты здесь делаешь? У нас что, свидание или что-то в этом роде?"
+    ],
+    [
+      "What are you doing here?! I just moved in and I'm working at the new bar. You should visit me sometime, what do you think?",
+      "Что ты здесь делаешь?! Я только переехал и работаю в новом баре. Как-нибудь загляни ко мне, что скажешь?"
+    ],
+    [
+      "What are you doing in the Dragon Lands? We're nearing our 1000-year hibernation. No intruders will be tolerated during this period!!!",
+      "Что ты делаешь в Землях драконов? Мы приближаемся к тысячелетней спячке. В этот период незваным гостям здесь не рады!!!"
+    ],
+    [
+      "What are you doing out here? There's a snowstorm coming; we really should head back!",
+      "Что ты здесь делаешь? Надвигается метель, нам правда пора возвращаться!"
+    ],
+    [
+      "What are you doing?",
+      "Что ты делаешь?"
+    ],
+    [
+      "What are you doing? Get out....Jesus Christ...",
+      "Что ты делаешь? Убирайся... Господи Иисусе..."
+    ],
+    [
+      "What are you doing? Mom's married.",
+      "Что ты делаешь? Мама замужем."
+    ],
+    [
+      "What are you going to do with so many mushrooms?",
+      "Что ты собираешься делать с таким количеством грибов?"
+    ],
+    [
+      "What are you scared of?",
+      "Чего ты боишься?"
+    ],
+    [
+      "What are you staring at? Got a problem with me?",
+      "Чего уставился? Есть ко мне претензии?"
+    ],
+    [
+      "What are you suggesting? I still have a lot longer to live.",
+      "На что ты намекаешь? Мне ещё долго жить."
+    ],
+    [
+      "What are you talking about? ",
+      "О чём ты говоришь? "
+    ],
+    [
+      "What are you talking about? I'm not a murderer!",
+      "О чём ты говоришь? Я не убийца!"
+    ],
+    [
+      "What can I say? You can't fight against love.",
+      "Что тут скажешь? С любовью не поспоришь."
+    ],
+    [
+      "What dad makes clothes for their kids",
+      "Какой отец шьёт одежду своим детям?"
+    ],
+    [
+      "What did I do?",
+      "Что я сделал?"
+    ],
+    [
+      "What did I just say about destroying? I won't allow knowledge to be used for evil.",
+      "Что я только что сказал об уничтожении? Я не позволю использовать знания во зло."
+    ],
+    [
+      "What did they decide?",
+      "Что они решили?"
+    ],
+    [
+      "What do you know?",
+      "Что ты знаешь?"
+    ],
+    [
+      "What do you know? You wield a sword, not a fishing rod...",
+      "Да что ты знаешь? Ты владеешь мечом, а не удочкой..."
     ]
   ]
 }
