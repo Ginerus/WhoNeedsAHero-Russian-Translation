@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 805,
+  "translated_entries": 855,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -3224,6 +3224,206 @@
     [
       "CLOSE",
       "ЗАКРЫТЬ"
+    ],
+    [
+      "CLUUCK CLUUCK! (This PecoPeco is Durak's best friend, should I catch it anyway?)",
+      "КЛУК-КЛУК! (Этот Пеко-Пеко — лучший друг Дурака. Может, всё равно его поймать?)"
+    ],
+    [
+      "CLUUCK CLUUCK! (This PecoPeco sure is fast!)",
+      "КЛУК-КЛУК! (А этот Пеко-Пеко и правда быстрый!)"
+    ],
+    [
+      "COFFFFFEEEEEEE",
+      "КОФЕЕЕЕЕЕЕ"
+    ],
+    [
+      "COME BACK HERE…",
+      "А НУ ВЕРНИСЬ СЮДА..."
+    ],
+    [
+      "COMING SOON...",
+      "СКОРО..."
+    ],
+    [
+      "COMPLETE FORM",
+      "ЗАПОЛНИТЬ ФОРМУ"
+    ],
+    [
+      "COMPLETE THE REQUIREMENTS TO INCREASE THE CHANCE OF SUCCESS",
+      "ВЫПОЛНИ УСЛОВИЯ, ЧТОБЫ ПОВЫСИТЬ ШАНС НА УСПЕХ"
+    ],
+    [
+      "CONTINUE",
+      "ПРОДОЛЖИТЬ"
+    ],
+    [
+      "CREATE YOUR CHARACTER:",
+      "СОЗДАЙ СВОЕГО ПЕРСОНАЖА:"
+    ],
+    [
+      "CREDITS!",
+      "АВТОРЫ!"
+    ],
+    [
+      "CRITICAL CHANCE:",
+      "ШАНС КРИТИЧЕСКОГО УДАРА:"
+    ],
+    [
+      "Cabbage Garden",
+      "Капустная грядка"
+    ],
+    [
+      "Cake Recipe",
+      "Рецепт торта"
+    ],
+    [
+      "Called off, you say? A letdown after our lengthy journey. Still, more chances will come our way.",
+      "Отменили, говоришь? Какая досада после такого долгого путешествия. Что ж, у нас ещё будут возможности."
+    ],
+    [
+      "Can I hang my helmet too? Oh I don't use helmets... maybe the developer could add that feature.",
+      "А я могу повесить и свой шлем? Хотя я не ношу шлемы... Может, разработчик добавит такую возможность."
+    ],
+    [
+      "Can I unplug you?",
+      "Можно тебя отключить от сети?"
+    ],
+    [
+      "Can someone help me with my homework?",
+      "Кто-нибудь может помочь мне с домашним заданием?"
+    ],
+    [
+      "Can we tell you a secret?",
+      "Можно рассказать тебе секрет?"
+    ],
+    [
+      "Can you believe how old-school this Demon King is?",
+      "Можешь поверить, насколько этот Король демонов старомоден?"
+    ],
+    [
+      "Can you even guess? I doubt it.",
+      "Сможешь угадать? Сомневаюсь."
+    ],
+    [
+      "Can you get someone from your crew to help? I'll pay up.",
+      "Можешь попросить кого-нибудь из своей команды помочь? Я заплачу."
+    ],
+    [
+      "Can you giv me coin fo sweets? The prince's got a lollipop, and I want one too!",
+      "Можешь дать мне монетку на сладости? У принца есть леденец, и я тоже такой хочу!"
+    ],
+    [
+      "Can you help us? Some gold coins would be enough. ",
+      "Можешь нам помочь? Нам хватит нескольких золотых монет. "
+    ],
+    [
+      "Can't even take a shower anymore. The queen has commanded me to stay on guard until I pass out.",
+      "Мне уже даже помыться нельзя. Королева приказала мне стоять на страже, пока я не потеряю сознание."
+    ],
+    [
+      "Can't manage the bar and serve folks at the same time. How about you help as my bartender?",
+      "Я не могу одновременно управлять баром и обслуживать посетителей. Может, поможешь мне и побудешь барменом?"
+    ],
+    [
+      "Cancel whenever you want",
+      "Отмена в любое время"
+    ],
+    [
+      "Capture",
+      "Поймать"
+    ],
+    [
+      "Capture a mischievous fairy",
+      "Поймать озорную фею"
+    ],
+    [
+      "Capture it",
+      "Поймать"
+    ],
+    [
+      "Carpet",
+      "Ковёр"
+    ],
+    [
+      "Carrot Garden",
+      "Морковная грядка"
+    ],
+    [
+      "Carrots of all types, small, medium, large... All very nutritious to keep a healthy body.",
+      "Морковь всех размеров: маленькая, средняя, большая... Вся очень питательная и полезная для здоровья."
+    ],
+    [
+      "Castle's Back Wall",
+      "Задняя стена замка"
+    ],
+    [
+      "Catch you later",
+      "До скорого"
+    ],
+    [
+      "Cats are true spiritual guardians, they cleanse all negative energy from your home.",
+      "Кошки — настоящие духовные хранители, они очищают твой дом от всей негативной энергии."
+    ],
+    [
+      "Cats are true spiritual guardians; they cleanse all the negative energy from your home.",
+      "Кошки — настоящие духовные хранители: они очищают твой дом от всей негативной энергии."
+    ],
+    [
+      "Caught you having a chit-chat with that Sword Demon! What's that all about? Got a little something going on? How can I be sure you're not under that demon's spell now, huh?",
+      "Ага, попался! Болтаешь с этим Демоном меча! Что это ещё такое? У вас там что-то намечается? Откуда мне знать, что ты теперь не под его чарами, а?"
+    ],
+    [
+      "Cauldron",
+      "Котёл"
+    ],
+    [
+      "Centaur",
+      "Кентавр"
+    ],
+    [
+      "Chained Juliet",
+      "Прикованная Джульетта"
+    ],
+    [
+      "Chair Cushion",
+      "Подушка для стула"
+    ],
+    [
+      "Chair of the Gods",
+      "Трон богов"
+    ],
+    [
+      "Chalice of Reincarnation",
+      "Чаша Перерождения"
+    ],
+    [
+      "Chandelier Table",
+      "Стол с люстрой"
+    ],
+    [
+      "Chanel",
+      "Шанель"
+    ],
+    [
+      "Change Sword",
+      "Сменить меч"
+    ],
+    [
+      "Change direction",
+      "Изменить направление"
+    ],
+    [
+      "Change name",
+      "Изменить имя"
+    ],
+    [
+      "Change your character's name once.",
+      "Изменить имя персонажа один раз."
+    ],
+    [
+      "Change your sword.",
+      "Сменить меч."
     ]
   ]
 }
