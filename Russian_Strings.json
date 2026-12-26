@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 1505,
+  "translated_entries": 1555,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -6024,6 +6024,206 @@
     [
       "Go ahead!",
       "Давай!"
+    ],
+    [
+      "Go ahead, it'll be waiting for you.",
+      "Иди, тебя там уже ждут."
+    ],
+    [
+      "Go ahead, it's yours.",
+      "Давай, это твоё."
+    ],
+    [
+      "Go back a bit, that's not the head.",
+      "Отойди немного назад, это не голова."
+    ],
+    [
+      "Go for it!",
+      "Действуй!"
+    ],
+    [
+      "Go fu** yours***!",
+      "Да пошёл ты ***!"
+    ],
+    [
+      "Go home",
+      "Иди домой"
+    ],
+    [
+      "Goat",
+      "Козёл"
+    ],
+    [
+      "Goats are usually attracted to large sources of energy, and you seem to have a lot of it…",
+      "Козлов обычно притягивают мощные источники энергии, а у тебя её, похоже, хоть отбавляй..."
+    ],
+    [
+      "God have mercy on us all. The Church was invaded by several rats. Could you finish them off? ",
+      "Господи, помилуй нас всех. В церковь пробралось несколько крыс. Не мог бы ты с ними разобраться? "
+    ],
+    [
+      "God of Abundance",
+      "Бог Изобилия"
+    ],
+    [
+      "God of Abundance Perfect Form",
+      "Бог Изобилия: совершенная форма"
+    ],
+    [
+      "God of Abundance Perfect Form 120%",
+      "Бог Изобилия: совершенная форма 120%"
+    ],
+    [
+      "God of Wisdom",
+      "Бог Мудрости"
+    ],
+    [
+      "Goddess of Beauty",
+      "Богиня Красоты"
+    ],
+    [
+      "Gods can't be beaten",
+      "Богов невозможно победить"
+    ],
+    [
+      "Goku was dropped in the head as a child after all",
+      "В детстве Гоку, похоже, всё-таки уронили на голову."
+    ],
+    [
+      "Gold",
+      "Золото"
+    ],
+    [
+      "Gold's no problem, I'll just hike up taxes tomorrow and squeeze the people dry.",
+      "С золотом проблем нет: завтра просто повышу налоги и выжму из народа все соки."
+    ],
+    [
+      "Golden Anvil",
+      "Золотая наковальня"
+    ],
+    [
+      "Golden Boar Location",
+      "Местоположение Золотого кабана"
+    ],
+    [
+      "Golden Brain",
+      "Золотой мозг"
+    ],
+    [
+      "Golden Knight",
+      "Золотой рыцарь"
+    ],
+    [
+      "Golden Ruby",
+      "Золотой рубин"
+    ],
+    [
+      "Golden Stake",
+      "Золотой кол"
+    ],
+    [
+      "Golden Sword",
+      "Золотой меч"
+    ],
+    [
+      "Gon the Skeleton",
+      "Гон-скелет"
+    ],
+    [
+      "Good as well.",
+      "У меня тоже всё хорошо."
+    ],
+    [
+      "Good luck",
+      "Удачи"
+    ],
+    [
+      "Good luck then.",
+      "Тогда удачи."
+    ],
+    [
+      "Good luck, you're not the only crazy one trying to cross right now.",
+      "Удачи! Ты не единственный сумасшедший, который сейчас пытается перебраться."
+    ],
+    [
+      "Good luck...",
+      "Удачи..."
+    ],
+    [
+      "Good news is I'm building a boat. Give me one more day and some gold coins it'll be ready!",
+      "Хорошая новость: я строю лодку. Дай мне ещё один день и немного золотых монет — и она будет готова!"
+    ],
+    [
+      "Good to know, I won't let you know when I have new goods.",
+      "Хорошо знать. Я не стану сообщать тебе, когда у меня появятся новые товары."
+    ],
+    [
+      "Good, you've got the hang of it.",
+      "Хорошо, ты уже освоился."
+    ],
+    [
+      "Goood boy! Now sit down... lie down... roll...... give paw... good boy, here's a gold coin for you...",
+      "Хоро-о-оший мальчик! А теперь сядь... лежать... кувырок... дай лапу... Молодец, вот тебе золотая монетка..."
+    ],
+    [
+      "Goooooood news! I finally managed to find a way to transmute a metal into another! Are you aware of what that means????? We are rich hahahaha!",
+      "О-о-о-очень хорошие новости! Я наконец нашёл способ превращать один металл в другой! Ты понимаешь, что это значит????? Мы богаты, ха-ха-ха!"
+    ],
+    [
+      "Got a bonkers priest hot on my tail, wanting to do the exorcism dance on me. Mind telling him to chill out?",
+      "За мной гонится чокнутый священник и хочет исполнить надо мной танец экзорцизма. Не мог бы ты сказать ему, чтобы он успокоился?"
+    ],
+    [
+      "Got a case of swamp butt",
+      "Похоже, у меня болотная задница."
+    ],
+    [
+      "Got a feeling you're after the big guy too. Mind if I take a crack first?",
+      "Чую, ты тоже охотишься за здоровяком. Не против, если я попробую первым?"
+    ],
+    [
+      "Got a fix on her location, no need for hints.",
+      "Я выяснил, где она находится. Подсказки не нужны."
+    ],
+    [
+      "Got a shovel for sale, special deal just for you",
+      "У меня есть лопата на продажу. Специальное предложение только для тебя."
+    ],
+    [
+      "Got a tech problem? Green cloak dude's your man. Rumor has it he fixes things using tech from the future!",
+      "Проблемы с техникой? Тебе нужен парень в зелёном плаще. Говорят, он чинит всё с помощью технологий из будущего!"
+    ],
+    [
+      "Got all that? Because ancient scrolls disintegrate immediately after. It's a security measure we Valkyries devised.",
+      "Всё запомнил? Древние свитки сразу же рассыпаются после прочтения. Это мера безопасности, придуманная нами, валькириями."
+    ],
+    [
+      "Got any secrets up your sleeve?",
+      "Есть у тебя какие-нибудь секреты?"
+    ],
+    [
+      "Got any spare change for me to pick up some threads?",
+      "Не найдётся мелочи, чтобы я мог прикупить себе одежду?"
+    ],
+    [
+      "Got it! I need to hurry. Need that Zoa Zoa no Mi before we get a city filled with animal whisperers who can't even nap.",
+      "Понял! Мне нужно спешить. Надо заполучить Зоа Зоа но Ми, пока наш город не заполонили укротители животных, которые даже вздремнуть не могут."
+    ],
+    [
+      "Got it, you'll need a nickname for this. Let's go with 'Ravenous Cheeks.'",
+      "Понял. Тебе понадобится для этого прозвище. Пусть будет «Прожорливые щёчки»."
+    ],
+    [
+      "Got it.",
+      "Понял."
+    ],
+    [
+      "Got some gold to spare for my shop expansion? I'd hit up the King, but the guards are all \"Access Denied.\"",
+      "Не найдётся немного золота на расширение моей лавки? Я бы обратился к королю, но стражники только и твердят: «Доступ запрещён»."
+    ],
+    [
+      "Gotta serve out my notice... so...",
+      "Мне нужно доработать срок предупреждения об увольнении... так что..."
     ]
   ]
 }
