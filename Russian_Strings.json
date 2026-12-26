@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 3004,
+  "translated_entries": 3054,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -12020,6 +12020,206 @@
     [
       "MOOOOOOOOOOOOM!!!",
       "МАМО-О-О-О-ОЧКА!!!"
+    ],
+    [
+      "MOUNT",
+      "СКАКУН"
+    ],
+    [
+      "MOUNT HER",
+      "ОСЕДЛАТЬ ЕЁ"
+    ],
+    [
+      "MOUNT:",
+      "СКАКУН:"
+    ],
+    [
+      "MOUNTS",
+      "СКАКУНЫ"
+    ],
+    [
+      "MU",
+      "МУ"
+    ],
+    [
+      "MUMU",
+      "МУМУ"
+    ],
+    [
+      "MUST HAVE THE FLYING PET:",
+      "НЕОБХОДИМ ЛЕТАЮЩИЙ ПИТОМЕЦ:"
+    ],
+    [
+      "MUST HAVE THE FURNITURE:",
+      "НЕОБХОДИМА МЕБЕЛЬ:"
+    ],
+    [
+      "MUST HAVE THE MOUNT:",
+      "НЕОБХОДИМ СКАКУН:"
+    ],
+    [
+      "MUST HAVE THE PET:",
+      "НЕОБХОДИМ ПИТОМЕЦ:"
+    ],
+    [
+      "MUST HAVE THE TITLE:",
+      "НЕОБХОДИМО ЗВАНИЕ:"
+    ],
+    [
+      "MUST HAVE THE WEAPON:",
+      "НЕОБХОДИМО ОРУЖИЕ:"
+    ],
+    [
+      "MUUUHI! GRRRR! SNIIIIISH!",
+      "МУУУХИ! ГРРРР! ССНИИИШ!"
+    ],
+    [
+      "MUUUHI! GRRRR! SNIIIIISH! (It seems to be the Chimera that the alchemist created… what a poor little creature. Maybe I can use it as a mount?)",
+      "МУУУХИ! ГРРРР! ССНИИИШ! (Похоже, это химера, которую создал алхимик... Бедное маленькое создание. Может, использовать её как скакуна?)"
+    ],
+    [
+      "MUUUUUU",
+      "МУУУУУ"
+    ],
+    [
+      "MUUUUUUU! (What the heck, did this place become a farm or somethin'?)",
+      "МУУУУУ! (Какого чёрта, это место что, превратилось в ферму?)"
+    ],
+    [
+      "MUUUUUUUU",
+      "МУУУУУУ"
+    ],
+    [
+      "MUUUUUUUU!",
+      "МУУУУУУ!"
+    ],
+    [
+      "MUUUUUUUUUUUK!",
+      "МУУУУУУУУУК!"
+    ],
+    [
+      "MUY BELO MUY BELO! MAGNIFIQUE!",
+      "МУЙ БЕЛО, МУЙ БЕЛО! МАГНИФИК!"
+    ],
+    [
+      "MY EYES",
+      "МОИ ГЛАЗА"
+    ],
+    [
+      "MY EYES!",
+      "МОИ ГЛАЗА!"
+    ],
+    [
+      "MY GIRL! Where could she be??? Letting her attend that festival was a mistake.",
+      "МОЯ ДЕВОЧКА! Где же она может быть??? Не стоило отпускать её на тот фестиваль."
+    ],
+    [
+      "Maaary me too Im not jealous",
+      "Выйди за меня тоже, я не ревную."
+    ],
+    [
+      "Maaary me, I leave my wife",
+      "Выходи за меня, я брошу жену."
+    ],
+    [
+      "Made of copper and with a layer of sludge at the bottom, this bathtub is the perfect choice for ultimate relaxation and leaving your skin feeling soft and silky.",
+      "Эта медная ванна со слоем ила на дне — идеальный выбор для полного расслабления. После неё кожа станет мягкой и шелковистой."
+    ],
+    [
+      "Made with a durable metal, adds more lighting to your home.",
+      "Изготовлено из прочного металла и добавит света в твой дом."
+    ],
+    [
+      "Made with advanced technology and magic, this radar lights up when near a God, showing their location.",
+      "Созданный с помощью передовых технологий и магии, этот радар загорается рядом с богом и показывает его местоположение."
+    ],
+    [
+      "Mage",
+      "Маг"
+    ],
+    [
+      "Magic Stone",
+      "Магический камень"
+    ],
+    [
+      "Magic Totem 1",
+      "Магический тотем 1"
+    ],
+    [
+      "Magic Totem 2",
+      "Магический тотем 2"
+    ],
+    [
+      "Magic Totem 3",
+      "Магический тотем 3"
+    ],
+    [
+      "Magic magic magic",
+      "Магия, магия, магия"
+    ],
+    [
+      "Make a juice",
+      "Приготовить сок"
+    ],
+    [
+      "Make a potion with elf menstruation",
+      "Приготовить зелье из эльфийской менструальной крови"
+    ],
+    [
+      "Make friends with a giant",
+      "Подружиться с великаном"
+    ],
+    [
+      "Make him carry your backpack",
+      "Заставить его нести твой рюкзак"
+    ],
+    [
+      "Make the fisherman see a mermaid",
+      "Заставить рыбака увидеть русалку"
+    ],
+    [
+      "Make yourself at home, call me if you need anything.",
+      "Чувствуй себя как дома. Позови меня, если что-нибудь понадобится."
+    ],
+    [
+      "Man, this is super intriguing! It's been ages since I've had such a blast!",
+      "Чувак, это невероятно увлекательно! Давненько я так не развлекался!"
+    ],
+    [
+      "Man, you're the coolest.",
+      "Чувак, ты просто круче всех."
+    ],
+    [
+      "Manipulation",
+      "Манипуляция"
+    ],
+    [
+      "Many thanks! Rest easy; I'm not against you. We can restructure the world as partners!",
+      "Большое спасибо! Не волнуйся, я не твой враг. Вместе мы сможем перестроить мир!"
+    ],
+    [
+      "Many will not believe it, but this vase has already fought in the tournament of heroes.",
+      "Многие не поверят, но эта ваза уже участвовала в Турнире героев."
+    ],
+    [
+      "March right in",
+      "Смело входи"
+    ],
+    [
+      "Margarine > Cream Cheese",
+      "Маргарин > Сливочный сыр"
+    ],
+    [
+      "Married Killer Cat",
+      "Женатый кот-убийца"
+    ],
+    [
+      "Marry her, she wants you",
+      "Женись на ней, она тебя хочет"
+    ],
+    [
+      "Marrying you would be the last thing she'd do. Here, have some coins and let's ensure we find her first.",
+      "Последнее, чего она хотела бы, — выйти за тебя замуж. Вот, возьми монеты. Давай сначала убедимся, что мы её найдём."
     ]
   ]
 }
