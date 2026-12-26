@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 4258,
+  "translated_entries": 4308,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -17036,6 +17036,206 @@
     [
       "The princess said someone from within the castle swiped the King's entire treasure. Trust is hard to come by these days.",
       "Принцесса сказала, что кто-то из обитателей замка украл все сокровища короля. В наше время так трудно кому-то доверять."
+    ],
+    [
+      "The problem is the entrance is blocked by 3 guards who ingested some dangerous substance.",
+      "Проблема в том, что вход охраняют трое стражников, принявших опасное вещество."
+    ],
+    [
+      "The queen claims to be worried, but in truth, she's enjoying the King's absence... They say she's living on milk now.",
+      "Королева делает вид, что волнуется, но на самом деле наслаждается отсутствием короля... Говорят, теперь она питается одним молоком."
+    ],
+    [
+      "The queen hired me, but the kingdom's situation is worse than I thought.",
+      "Меня наняла королева, но положение дел в королевстве оказалось хуже, чем я думал."
+    ],
+    [
+      "The queen is a redhead, the king is dark-haired.",
+      "Королева рыжеволосая, а король — темноволосый."
+    ],
+    [
+      "The rarest item of all.",
+      "Самый редкий предмет из всех."
+    ],
+    [
+      "The realm's got new rulers, and mercy isn't in our vocabulary.",
+      "У королевства новые правители, и слово «милосердие» нам незнакомо."
+    ],
+    [
+      "The recipe is simple: Dragon scale, Dwarf Pubes, and Spoiled Mermaid Milk. Get these items and bring them to me.",
+      "Рецепт прост: чешуя дракона, лобковые волосы гнома и испорченное молоко русалки. Достань эти ингредиенты и принеси мне."
+    ],
+    [
+      "The result could not be any different. Good always triumphs over evil. As a reward, would you like to receive the Angel Wings?",
+      "Другого результата и быть не могло. Добро всегда побеждает зло. В награду хочешь получить Крылья ангела?"
+    ],
+    [
+      "The result could not be different. Turns out you're one of us! And evil will always triumph over good! Now I'm going back to the party, goodbye human.",
+      "Иного результата быть не могло. Оказывается, ты один из нас! Зло всегда будет побеждать добро! А теперь я возвращаюсь на вечеринку. Прощай, человек."
+    ],
+    [
+      "The ring's quite modest.",
+      "Кольцо довольно скромное."
+    ],
+    [
+      "The rumors are true!",
+      "Слухи оказались правдой!"
+    ],
+    [
+      "The scale never lies.",
+      "Весы никогда не лгут."
+    ],
+    [
+      "The sea is my restroom",
+      "Море — мой туалет."
+    ],
+    [
+      "The smell of blood was very strong. Without getting too close you say a prayer and go on your journey.",
+      "Запах крови был очень сильным. Не подходя слишком близко, ты произносишь молитву и продолжаешь путь."
+    ],
+    [
+      "The smell of shit is so overwhelming that you decide to jump over it to avoid the misery. Thinking that leap was genius, right? Think again. You land on a jagged bone, leaving the scene not only seriously injured but also smelling like yesterday's refuse.",
+      "Запах дерьма настолько невыносим, что ты решаешь перепрыгнуть через него, чтобы избежать мучений. Решил, что это гениальный прыжок? Подумай ещё раз. Ты приземляешься на острый обломок кости и уходишь оттуда не только серьёзно раненым, но и воняющим вчерашними отходами."
+    ],
+    [
+      "The stories tell that whoever owns the Golden Ruby can marry a mermaid and be happy ever after.",
+      "Согласно легендам, владелец Золотого рубина может жениться на русалке и жить с ней долго и счастливо."
+    ],
+    [
+      "The strongest of the heroes",
+      "Сильнейший из героев"
+    ],
+    [
+      "The tears of an elf hold curative powers and fetch a pretty penny. Accept this coinage and aid in her search before she's seized.",
+      "Слёзы эльфов обладают целебной силой и дорого ценятся. Возьми эти деньги и помоги найти её, пока её не схватили."
+    ],
+    [
+      "The ticket price is 20 humans and 100 gold coins. As soon as I buy it, I'll give it to you.",
+      "Билет стоит 20 человек и 100 золотых монет. Как только я его куплю, сразу отдам тебе."
+    ],
+    [
+      "The tournament is about to begin! Your first opponent was meant to be Parge Lenis, but he ended up dying of natural causes.",
+      "Турнир вот-вот начнётся! Твоим первым противником должен был стать Парге Ленис, но он умер естественной смертью."
+    ],
+    [
+      "The tournament will take place in the Capital of Veldor, just across the ocean. I'll be waiting for you.",
+      "Турнир пройдёт в столице Велдора, за океаном. Буду ждать тебя там."
+    ],
+    [
+      "The true hero is the one who has the courage to ask for help.",
+      "Настоящий герой — тот, у кого хватает смелости попросить о помощи."
+    ],
+    [
+      "The truth",
+      "Правда"
+    ],
+    [
+      "The underworld is ours now!",
+      "Подземный мир теперь наш!"
+    ],
+    [
+      "The vault of treasures is now yours to claim!",
+      "Сокровищница теперь в твоём распоряжении!"
+    ],
+    [
+      "The world is just an illusion, always tryin' to change you... Your coins ain't any different, they're illusions as well.",
+      "Мир — всего лишь иллюзия, которая постоянно пытается изменить тебя... Твои монеты ничем не отличаются: они тоже иллюзия."
+    ],
+    [
+      "Then an ice cream and I'll search him for you! ",
+      "Тогда купи мне мороженое, и я поищу его для тебя! "
+    ],
+    [
+      "Then drink this water, it'll ward off all the obsessors hanging around you.",
+      "Тогда выпей эту воду — она отпугнёт всех навязчивых поклонников, которые крутятся вокруг тебя."
+    ],
+    [
+      "Then tell me, what are you?",
+      "Тогда скажи мне, кто ты?"
+    ],
+    [
+      "Then think again!",
+      "Тогда подумай ещё раз!"
+    ],
+    [
+      "Then today I'm going to throw a party! Main course: human barbecue!",
+      "Тогда сегодня я устрою вечеринку! Главное блюдо — шашлык из людей!"
+    ],
+    [
+      "Then we need to find the serpent's head that will lead us to the Golden Boar.",
+      "Тогда нам нужно найти голову змея, которая приведёт нас к Золотому кабану."
+    ],
+    [
+      "Then why are you here?",
+      "Тогда зачем ты здесь?"
+    ],
+    [
+      "Then why not catch one yourself and stick it in a tank at home?",
+      "Тогда почему бы тебе самому не поймать одну и не поселить её в аквариуме дома?"
+    ],
+    [
+      "There I was at the church, prayin' for you to score a bigger blade, and suddenly a gang of mercs busts in!",
+      "Я стоял в церкви и молился, чтобы ты раздобыл клинок побольше, как вдруг туда ворвалась банда наёмников!"
+    ],
+    [
+      "There are only retarded people here ahsdhasdh",
+      "Здесь одни тупицы, ахсдхасдх."
+    ],
+    [
+      "There are rumors that a Mage lives in a tower to the south, I just hope he is not messing with black magic.",
+      "Ходят слухи, что на юге, в башне, живёт маг. Надеюсь, он не занимается чёрной магией."
+    ],
+    [
+      "There's a Hidden Library beneath the city's sewers.",
+      "Под городской канализацией находится Тайная библиотека."
+    ],
+    [
+      "There's a huge monster just up ahead, but I'm not going anywhere, I'm too old to run. Maybe this is my chance to get rich.",
+      "Впереди огромный монстр, но я никуда не уйду — я слишком стар, чтобы убегать. Может, это мой шанс разбогатеть."
+    ],
+    [
+      "There's a little surprise waiting for you in my hand.",
+      "У меня в руке для тебя приготовлен небольшой сюрприз."
+    ],
+    [
+      "There's an entrance to the sewers in the dungeon.",
+      "В подземелье есть вход в канализацию."
+    ],
+    [
+      "There's more left to me!",
+      "У меня ещё кое-что осталось!"
+    ],
+    [
+      "There's no way we're findin' those Gods without that radar, man. They can hide their presence and power, like, real good.",
+      "Без этого радара нам ни за что не найти богов, приятель. Они отлично умеют скрывать своё присутствие и силу."
+    ],
+    [
+      "There's nothing more I can do, but at least we've lived without regrets.",
+      "Больше я ничего не могу сделать, но, по крайней мере, мы прожили жизнь без сожалений."
+    ],
+    [
+      "There's nothing you can do, my time has come.",
+      "Ты ничего не можешь сделать. Мой час настал."
+    ],
+    [
+      "There's only one true hero",
+      "Есть только один настоящий герой"
+    ],
+    [
+      "There's someone I know who offers a devilish fruit enabling animal conversations.",
+      "Я знаю одного человека, который предлагает дьявольский фрукт, позволяющий разговаривать с животными."
+    ],
+    [
+      "There's your cash, thanks.",
+      "Вот твои деньги. Спасибо."
+    ],
+    [
+      "There, now you will be able to face stronger opponents.",
+      "Вот, теперь ты сможешь сражаться с более сильными противниками."
+    ],
+    [
+      "There, we're good to go for the reading.",
+      "Вот и всё, теперь можно приступать к чтению."
     ]
   ]
 }
