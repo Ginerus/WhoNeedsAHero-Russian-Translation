@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 4701,
+  "translated_entries": 4751,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -18808,6 +18808,206 @@
     [
       "When it's a rare chest, you've got no choice but to open it, consequences be damned. Inside, treasures beyond imagination await.",
       "Когда перед тобой редкий сундук, остаётся только открыть его, будь что будет. Внутри ждут несметные сокровища."
+    ],
+    [
+      "When the heck did I sign up for this gig? Can't recall... Maybe I should bail?",
+      "Когда же я, чёрт возьми, подписался на эту работу? Не помню... Может, пора сматываться?"
+    ],
+    [
+      "When you reach level 40 I will talk to you again. Try not to die. From now on, things will be tougher.",
+      "Когда достигнешь 40-го уровня, мы поговорим снова. Постарайся не умереть. Дальше будет сложнее."
+    ],
+    [
+      "When you see signs pointing in a direction, just go the opposite way.",
+      "Когда увидишь указатели, просто иди в противоположную сторону."
+    ],
+    [
+      "When you went God-huntin', the new Demon King went on break—no more clothes for us!",
+      "Пока ты охотился на богов, новый Король демонов ушёл в отпуск — теперь нам не видать новой одежды!"
+    ],
+    [
+      "When you were about to decrypt, you feel the ground shake. At first, you think it is an earthquake, but you look back and see 2 giants running towards you. It looks like they're racing and you're in the middle of the track. One of them ends up stepping on you and breaking all your bones.",
+      "Когда ты уже собирался расшифровать текст, земля содрогнулась. Сначала ты подумал, что это землетрясение, но, обернувшись, увидел двух великанов, бегущих прямо на тебя. Похоже, они соревнуются в беге, а ты оказался посреди трассы. Один из них наступает на тебя и ломает все твои кости."
+    ],
+    [
+      "When's playtime today?",
+      "Когда сегодня время игр?"
+    ],
+    [
+      "When's the next one? Can't wait.",
+      "Когда будет следующий? Не терпится."
+    ],
+    [
+      "Whenever I make new friends, a few years later they die and I am alone again. Isn't that sad?",
+      "Каждый раз, когда я завожу новых друзей, через несколько лет они умирают, и я снова остаюсь один. Разве это не грустно?"
+    ],
+    [
+      "Whenever I'm sleeping, a son of a b... comes and shoves a key inside me. What do they think I am? Some kind of treasure?",
+      "Каждый раз, когда я сплю, какой-то сукин сын приходит и засовывает в меня ключ. Кем они меня считают? Сокровищем каким-то?"
+    ],
+    [
+      "Whenever a traveler arrives at the bar to drink, I speak of his courage and bravery.",
+      "Каждый раз, когда путник приходит выпить в бар, я рассказываю о его смелости и отваге."
+    ],
+    [
+      "Where am I?",
+      "Где я?"
+    ],
+    [
+      "Where are you going with that raft?? Hasn't anyone taught you how to call an angel when you're in a dangerous situation?",
+      "Куда ты собрался на этом плоту?? Тебя разве не учили призывать ангела, когда попадаешь в опасную ситуацию?"
+    ],
+    [
+      "Where are your gloves?",
+      "Где твои перчатки?"
+    ],
+    [
+      "Where can I find it?",
+      "Где я могу это найти?"
+    ],
+    [
+      "Where did you come from? Everyone knows about it, some reading can do you good. (This hero must be illiterate)",
+      "Откуда ты взялся? Это всем известно, тебе бы не помешало немного почитать. (Похоже, этот герой неграмотен.)"
+    ],
+    [
+      "Where did you find that bracelet?",
+      "Где ты нашёл этот браслет?"
+    ],
+    [
+      "Where have you been? I've been looking for you!",
+      "Где ты был? Я тебя искал!"
+    ],
+    [
+      "Where is it?",
+      "Где это?"
+    ],
+    [
+      "Where is she?",
+      "Где она?"
+    ],
+    [
+      "Where is she? WHERE IS SHE?",
+      "Где она? ГДЕ ОНА?"
+    ],
+    [
+      "Where is the Demon King?",
+      "Где Король демонов?"
+    ],
+    [
+      "Where should I put this? If there is an appropriate place to put a bag with remains ...",
+      "Куда мне это положить? Есть ли подходящее место для мешка с останками..."
+    ],
+    [
+      "Where's Juliet",
+      "Где Джульетта?"
+    ],
+    [
+      "Where's Tanjiro?",
+      "Где Тандзиро?"
+    ],
+    [
+      "Where's my boy?! Still needs his milk and can't even do 7x8... Get him back, will you?",
+      "Где мой мальчик?! Ему всё ещё нужно молоко, и он даже не может решить 7 × 8... Верни его, пожалуйста!"
+    ],
+    [
+      "Where's son goku",
+      "Где Сон Гоку?"
+    ],
+    [
+      "Where's the fisherman now???",
+      "Где теперь рыбак???"
+    ],
+    [
+      "Where's the goblet?",
+      "Где кубок?"
+    ],
+    [
+      "Where's the restroom?",
+      "Где туалет?"
+    ],
+    [
+      "Where's your dad?",
+      "Где твой отец?"
+    ],
+    [
+      "Where's your hood?",
+      "Где твой капюшон?"
+    ],
+    [
+      "Where’s this bar?",
+      "Где этот бар?"
+    ],
+    [
+      "Whiasd oppok ijsd gootij muuuwo wooompanb adsve jaop.",
+      "Whiasd oppok ijsd gootij muuuwo wooompanb adsve jaop."
+    ],
+    [
+      "Which superpower would you prefer? Flying or pooping without getting dirty?",
+      "Какую суперспособность ты бы предпочёл? Умение летать или какать, не пачкаясь?"
+    ],
+    [
+      "Which universe shall we conquer today? Take your time, then let me know...",
+      "Какую вселенную мы сегодня покорим? Не торопись, а потом скажи мне..."
+    ],
+    [
+      "Which way is the bar again?",
+      "Напомни, в какую сторону бар?"
+    ],
+    [
+      "Which way to the bar? Lost my Devil's Fruit there after one too many. Need it back ASAP!",
+      "Как пройти к бару? Я оставил там свой Дьявольский фрукт после лишней кружки. Нужно срочно его вернуть!"
+    ],
+    [
+      "Which?",
+      "Какой?"
+    ],
+    [
+      "While I could use it to bury you, you happen to be my sole companion.",
+      "Я мог бы использовать это, чтобы похоронить тебя, но ты, как ни странно, мой единственный спутник."
+    ],
+    [
+      "While I was looking for my mother, I found these rainbow diamonds buried. Here, you can have it.",
+      "Пока я искал маму, я нашёл зарытые радужные алмазы. Вот, можешь забрать их."
+    ],
+    [
+      "While I was looking for my mother, I found this coin purse buried. Here, you can have it.",
+      "Пока я искал маму, я нашёл зарытый кошелёк с монетами. Вот, можешь забрать его."
+    ],
+    [
+      "While looking for some coins, a group of bandits also appears to plunder the camp. You are hit by several arrows. Bleeding and outnumbered, you flee towards the nearest trees.",
+      "Пока ты искал монеты, на лагерь напала группа бандитов, чтобы его разграбить. В тебя попадает несколько стрел. Истекающий кровью и уступающий числом противникам, ты убегаешь к ближайшим деревьям."
+    ],
+    [
+      "While looking for some coins, you hear a scream in the distance. “HEEEEEY YOU! What are you doing?” Before he can see your face, you run away but end up dropping some of your coins.",
+      "Пока ты искал монеты, вдали раздался крик: «ЭЙ, ТЫЫЫ! Что ты делаешь?» Прежде чем он успевает увидеть твоё лицо, ты убегаешь, по дороге обронив несколько монет."
+    ],
+    [
+      "While mermaid huntin', I found a fire-breathin' fish and an opera shrimp. Weird how they're real, but mermaids ain't!",
+      "Во время охоты на русалок я нашёл огнедышащую рыбу и креветку-оперного певца. Странно, что они существуют, а русалок нет!"
+    ],
+    [
+      "While the skeleton’s mom remains missing, you stumble upon a cool fridge and a ruby-eyed skull. Maybe it could be useful for something – a bit of dark magic, or maybe spice up your soup. Who knows? Sky's the limit.",
+      "Пока мать скелета всё ещё пропала, ты натыкаешься на крутой холодильник и череп с рубиновыми глазами. Возможно, они для чего-нибудь пригодятся — для чёрной магии или, например, чтобы добавить изюминку в суп. Кто знает? Возможности безграничны."
+    ],
+    [
+      "While you were distracting him, I managed to access his thoughts and discover how to defeat them.",
+      "Пока ты отвлекал его, мне удалось проникнуть в его мысли и узнать, как их победить."
+    ],
+    [
+      "While you were offline, your dwarf was in tears, wandering through the mine. He went down several floors but mined only a few rubies.",
+      "Пока тебя не было в сети, твой гном, весь в слезах, бродил по шахте. Он спустился на несколько этажей, но добыл всего несколько рубинов."
+    ],
+    [
+      "Whippin' ain't my style for executin'—you'll have to step in.",
+      "Порка — не мой стиль казни. Тебе придётся вмешаться."
+    ],
+    [
+      "White",
+      "Белый"
+    ],
+    [
+      "White Cat",
+      "Белый кот"
     ]
   ]
 }
