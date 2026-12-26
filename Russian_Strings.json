@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 372,
+  "translated_entries": 422,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -1492,6 +1492,206 @@
     [
       "Alright, buckle up…",
       "Ладно, пристегнись..."
+    ],
+    [
+      "Alright, fair enough.",
+      "Ладно, справедливо."
+    ],
+    [
+      "Alright, just a little clue for ya: starts with \"Sub\" and ends with \"World.\"",
+      "Ладно, вот небольшая подсказка: начинается на «Под» и заканчивается на «Мир»."
+    ],
+    [
+      "Alright, just one more thing I gotta share...",
+      "Ладно, мне осталось рассказать ещё кое-что..."
+    ],
+    [
+      "Alright, now leave me alone.",
+      "Ладно, теперь оставь меня в покое."
+    ],
+    [
+      "Alright, say 'ahh'.",
+      "Хорошо, скажи «а-а-а»."
+    ],
+    [
+      "Alright, tune in closely, as bizarre as it sounds, this is the real deal...",
+      "Ладно, слушай внимательно. Как бы странно это ни звучало, всё это чистая правда..."
+    ],
+    [
+      "Always good to protect the house against bears, thieves, and dwarves. The more the better.",
+      "Дом всегда полезно защищать от медведей, воров и гномов. Чем больше защиты, тем лучше."
+    ],
+    [
+      "Am I doomed to be a prisoner forever?",
+      "Неужели мне суждено навсегда остаться пленником?"
+    ],
+    [
+      "Am I going crazy? Or maybe you need a shower. Take these gold coins.",
+      "Я схожу с ума? Или тебе просто нужно помыться? Вот, возьми эти золотые монеты."
+    ],
+    [
+      "Am I high????",
+      "Я что, под кайфом????"
+    ],
+    [
+      "Am I really that ugly?",
+      "Неужели я и правда настолько уродлив?"
+    ],
+    [
+      "Am I the only one who came with a dagger instead of a sword?",
+      "Я один пришёл с кинжалом вместо меча?"
+    ],
+    [
+      "Am I white or black?",
+      "Я белый или чёрный?"
+    ],
+    [
+      "Ameno",
+      "Ameno"
+    ],
+    [
+      "Ameno ameno",
+      "Ameno ameno"
+    ],
+    [
+      "Ameno dore",
+      "Ameno dore"
+    ],
+    [
+      "Ameno dori me",
+      "Ameno dori me"
+    ],
+    [
+      "Among the thousands of books in the library, you pick the first edition of \"The Ultimate Guide to Iron Biceps.\" You haven't even started reading, and you've already gained +5 strength.",
+      "Среди тысяч книг в библиотеке ты выбираешь первое издание «Полного руководства по железным бицепсам». Ты ещё даже не начал читать, а уже получил +5 к силе."
+    ],
+    [
+      "An extra leaf glued with adhesive to ensure that luck is always stuck with you!",
+      "Дополнительный листок, приклеенный клеем, чтобы удача всегда держалась рядом с тобой!"
+    ],
+    [
+      "An extra leaf glued with adhesive to ensure that luck is always stuck with you! +(15% chance of getting furniture boxes.)",
+      "Дополнительный листок, приклеенный клеем, чтобы удача всегда держалась рядом с тобой! (+15% к шансу получить ящики с мебелью.)"
+    ],
+    [
+      "An immense energy radiates from the object, as if it were alive and craving for blood. Hesitant, you place your hand inside, but the object detects your fear. A voice resonates in your mind: \"You are unworthy of my armor; begone!\" The object snaps shut, almost severing your arm. You flee, bleeding and horrified.",
+      "От предмета исходит огромная энергия, словно он живой и жаждет крови. Сомневаясь, ты просовываешь внутрь руку, но предмет чувствует твой страх. В голове раздаётся голос: «Ты недостоин моей брони. Прочь!» Предмет захлопывается, едва не отсекая тебе руку. Ты убегаешь, истекая кровью и объятый ужасом."
+    ],
+    [
+      "An immense energy radiates from the object, as if it were alive and craving for blood. Resolved to make sacrifices to conquer the gods, you choose to place your hand inside the object. Almost immediately, a voice resonates in your mind: \"Seek the other pieces of the armor, and your power shall be boundless.\"",
+      "От предмета исходит огромная энергия, словно он живой и жаждет крови. Решив принести жертвы ради победы над богами, ты засовываешь руку внутрь. Почти сразу в голове раздаётся голос: «Найди остальные части брони, и твоя сила станет безграничной»."
+    ],
+    [
+      "An not very secure bench. But if you still sit, you have to sit in the right place.",
+      "Не слишком надёжная скамья. Но если всё же решишь присесть, выбирай правильное место."
+    ],
+    [
+      "An old wise man once said to me: \"Size doesn't matter.\" I'm sure you agree with me, right?",
+      "Один мудрый старик как-то сказал мне: «Размер не имеет значения». Уверен, ты со мной согласен, верно?"
+    ],
+    [
+      "Ancient Blind Baby Samurai Turtle",
+      "Древняя слепая черепашка-самурай"
+    ],
+    [
+      "Ancient Bracelet",
+      "Древний браслет"
+    ],
+    [
+      "Ancient Dragon's asshole",
+      "Задница Древнего дракона"
+    ],
+    [
+      "Ancient Scroll",
+      "Древний свиток"
+    ],
+    [
+      "Ancient Wise",
+      "Древняя мудрость"
+    ],
+    [
+      "And I've got plans for you! Meet me behind the church, we'll exorcise the Sword Demon.",
+      "И у меня на тебя свои планы! Встретимся за церковью — изгоним демона меча."
+    ],
+    [
+      "And Santa has also brought a new game set in the universe of Who Needs a Hero?!",
+      "А ещё Санта принёс новую игру во вселенной Who Needs a Hero?!"
+    ],
+    [
+      "And as two gods were killed, they are feeling threatened.",
+      "После гибели двух богов остальные почувствовали угрозу."
+    ],
+    [
+      "And did you find it?",
+      "Ну что, нашёл?"
+    ],
+    [
+      "And done! Topped up your soul-meter with 111 innocent-ish souls. Don't forget to rate my service on the way out.",
+      "Готово! Я пополнил твой счётчик душ 111 почти невинными душами. Не забудь оценить мой сервис на выходе."
+    ],
+    [
+      "And hallelujah for the hood; his face was giving me nightmares!",
+      "И слава богу, что он надел капюшон: его лицо снилось мне в кошмарах!"
+    ],
+    [
+      "And here it is. Pleasure doing business with ya!",
+      "Вот и оно. Было приятно иметь с тобой дело!"
+    ],
+    [
+      "And lastly and most importantly, which outfit do you want it to wear?",
+      "И последнее, но самое важное: какой наряд ты хочешь на него надеть?"
+    ],
+    [
+      "And now?",
+      "А теперь?"
+    ],
+    [
+      "And that it spans 62,137 miles?",
+      "И что его длина составляет 62 137 миль?"
+    ],
+    [
+      "And the third will be a disease that will be transmitted by animal flesh. So be careful, see you later!",
+      "А третьей станет болезнь, которая будет передаваться через мясо животных. Так что будь осторожен. До встречи!"
+    ],
+    [
+      "And watch out for a guy with a bandaged sword. He seems to be out of his senses.",
+      "И остерегайся парня с мечом в бинтах. Кажется, он совсем не в себе."
+    ],
+    [
+      "And who the hell are you?",
+      "И кто ты, чёрт возьми, такой?"
+    ],
+    [
+      "And you already have a dragon scale. Just give me a bit to whip up the poison.",
+      "А чешуя дракона у тебя уже есть. Дай мне немного времени, и я приготовлю яд."
+    ],
+    [
+      "And... first installment coming right up!",
+      "И... вот первый взнос!"
+    ],
+    [
+      "And... you're back! This isn't a cat's life; make it count!",
+      "И... ты вернулся! Это тебе не кошачья жизнь — цени каждый миг!"
+    ],
+    [
+      "Andromeda",
+      "Андромеда"
+    ],
+    [
+      "Angel",
+      "Ангел"
+    ],
+    [
+      "Angel Wings",
+      "Крылья ангела"
+    ],
+    [
+      "Annihilate everyone",
+      "Уничтожить всех"
+    ],
+    [
+      "Another horde of monsters is coming towards us! We need to find out who is controlling these monsters, otherwise these attacks will never end. I count on you!",
+      "На нас надвигается ещё одна орда монстров! Нужно выяснить, кто ими управляет, иначе эти нападения никогда не прекратятся. Я рассчитываю на тебя!"
     ]
   ]
 }
