@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 1655,
+  "translated_entries": 1705,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -6624,6 +6624,206 @@
     [
       "Have I mentioned? I know a lot about you...",
       "Я уже говорил? Я многое о тебе знаю..."
+    ],
+    [
+      "Have a safe trip and be careful what you put in your mouth.",
+      "Счастливого пути и следи за тем, что берёшь в рот."
+    ],
+    [
+      "Have a safe trip!",
+      "Счастливого пути!"
+    ],
+    [
+      "Have another sip",
+      "Сделай ещё глоток"
+    ],
+    [
+      "Have they already done the White Dragon's posture?",
+      "Они уже приняли позу Белого дракона?"
+    ],
+    [
+      "Have you ever heard of the legendary armor forged by the stars? No armor can match it, not even this one.",
+      "Ты слышал о легендарной броне, выкованной звёздами? Ни одна другая броня не сравнится с ней, даже эта."
+    ],
+    [
+      "Have you ever heard of the three-eyed monster with his sack hanging out? He can see everything, find him and uncover what the gods are plotting.",
+      "Ты слышал о трёхглазом чудовище с болтающимся мешком? Он всё видит. Найди его и раскрой замыслы богов."
+    ],
+    [
+      "Have you ever played mother cow?",
+      "Ты когда-нибудь играл в маму-корову?"
+    ],
+    [
+      "Have you ever tried setting a skull amidst a blood-drawn pentagram?",
+      "Ты когда-нибудь пробовал поставить череп в центр пентаграммы, нарисованной кровью?"
+    ],
+    [
+      "Have you forgotten that we need to track down the deeds and find the Amulet?",
+      "Ты забыл, что нам нужно разыскать документы и найти амулет?"
+    ],
+    [
+      "Have you gave a little more thought to my proposal? Do you agree to marry my daughter?",
+      "Ты ещё подумал над моим предложением? Согласен жениться на моей дочери?"
+    ],
+    [
+      "Have you heard of the 12 golden knights who protected the goddess Athena?",
+      "Ты слышал о двенадцати золотых рыцарях, защищавших богиню Афину?"
+    ],
+    [
+      "Have you heard of the three-eyed monster with his sack hanging out? He can see everything, find him and discover what the gods are plotting.",
+      "Ты слышал о трёхглазом чудовище с болтающимся мешком? Он всё видит. Найди его и узнай, что замышляют боги."
+    ],
+    [
+      "Have you seen Charlotte around?",
+      "Ты не видел поблизости Шарлотту?"
+    ],
+    [
+      "Have you seen a boar around? Today is his birthday and I bought him a present.",
+      "Ты не видел поблизости кабана? Сегодня у него день рождения, и я купил ему подарок."
+    ],
+    [
+      "Haven't you been taught to reach out to others?",
+      "Разве тебя не учили помогать другим?"
+    ],
+    [
+      "Haven't you seen a naked rat running around? Today is our wedding anniversary, and we wanna have rat sachet for dinner.",
+      "Ты не видел голую крысу, которая тут бегает? Сегодня годовщина нашей свадьбы, и мы хотим приготовить на ужин крысиный саше."
+    ],
+    [
+      "He bad careful",
+      "Он опасен, будь осторожен."
+    ],
+    [
+      "He cant survive without his parents",
+      "Он не выживет без родителей."
+    ],
+    [
+      "He can’t the save the kingdom",
+      "Он не может спасти королевство."
+    ],
+    [
+      "He doesn't like you",
+      "Ты ему не нравишься."
+    ],
+    [
+      "He doesn't look so aggressive now...",
+      "Теперь он уже не выглядит таким агрессивным..."
+    ],
+    [
+      "He is experimenting on people and turning them into giants. We need to find out who's doing it fast!",
+      "Он ставит эксперименты на людях и превращает их в великанов. Нам нужно как можно скорее выяснить, кто за этим стоит!"
+    ],
+    [
+      "He is famous now",
+      "Теперь он знаменит."
+    ],
+    [
+      "He is still a baby, so he cannot grant any wish. Choose 1 out of these 3 wishes below.",
+      "Он ещё совсем малыш, поэтому не может исполнить желания. Выбери одно из трёх желаний ниже."
+    ],
+    [
+      "He left me as a child to become a professional hunter.",
+      "Он бросил меня в детстве, чтобы стать профессиональным охотником."
+    ],
+    [
+      "He looks like me",
+      "Он похож на меня."
+    ],
+    [
+      "He needs a drink mate",
+      "Дружище, ему нужно выпить."
+    ],
+    [
+      "He seems smart",
+      "Он кажется умным."
+    ],
+    [
+      "He seems to be very agressive",
+      "Он кажется очень агрессивным."
+    ],
+    [
+      "He seems to enjoy fighting, a rather odd fellow with a monkey tail.",
+      "Похоже, он любит драться. Довольно странный тип с обезьяньим хвостом."
+    ],
+    [
+      "He steals everyone's joy to hide his own sadness. That's why there are so many sad and depressed people around.",
+      "Он крадёт радость у всех, чтобы скрыть собственную печаль. Вот почему вокруг так много грустных и подавленных людей."
+    ],
+    [
+      "He still needs his milk and can't do basic math... Get him back, will you?",
+      "Ему всё ещё нужно молоко, и он даже не умеет считать... Верни его, пожалуйста."
+    ],
+    [
+      "He walks so weird, is he ok?",
+      "Он так странно ходит. С ним всё в порядке?"
+    ],
+    [
+      "He was saying something about transmuting metals into gold.",
+      "Он что-то говорил о превращении металлов в золото."
+    ],
+    [
+      "He wears size 56",
+      "У него 56-й размер."
+    ],
+    [
+      "He's a total sham, that guy",
+      "Да он полный самозванец."
+    ],
+    [
+      "He's been drowning in drink his whole life; poison won't touch him. You'd better rely on your blade.",
+      "Он всю жизнь заливает себя выпивкой, так что яд на него не подействует. Лучше положись на свой клинок."
+    ],
+    [
+      "He's bitten, but must satisfy his hunger.",
+      "Он укушен, но должен утолить голод."
+    ],
+    [
+      "He's deemed the strongest man alive.",
+      "Его считают сильнейшим человеком на свете."
+    ],
+    [
+      "He's going beak-first to hell again",
+      "Он снова летит прямиком в ад клювом вперёд."
+    ],
+    [
+      "He's injured",
+      "Он ранен."
+    ],
+    [
+      "He's lost.",
+      "Он потерялся."
+    ],
+    [
+      "He's my friend",
+      "Он мой друг."
+    ],
+    [
+      "He's no hero",
+      "Он не герой."
+    ],
+    [
+      "He's right there, but you know, turtle speed, might take a while...",
+      "Он прямо там, но, знаешь ли, скорость у него черепашья. Это может занять время..."
+    ],
+    [
+      "He's wearing it on his left arm, you can't miss it. Could you recover it for me?",
+      "Он носит его на левой руке, ты не пропустишь. Не мог бы ты вернуть его мне?"
+    ],
+    [
+      "Head",
+      "Голова"
+    ],
+    [
+      "Heading to paradise too?",
+      "Тоже направляешься в рай?"
+    ],
+    [
+      "Headless Rat",
+      "Крыса без головы"
+    ],
+    [
+      "Heal 50% of your Life whenever you eliminate an Enemy.",
+      "Восстанавливай 50% здоровья каждый раз, когда уничтожаешь врага."
     ]
   ]
 }
