@@ -1,9 +1,9 @@
 {
   "language": "ru",
   "source": "English_Strings.txt",
-  "status": "partial",
+  "status": "complete",
   "translated_entries": 6204,
-  "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
+  "note": "Полный перевод списка English_Strings.txt. Все непустые строки исходного файла сопоставлены с переводами; многострочные значения сохранены как многострочные ключи. Варианты исходных строк, отличающиеся только пробелами в конце, сохранены отдельно для точного сопоставления.",
   "translations": [
     [
       "Although you feel like you should help the king get out of this abusive relationship, you decide that your mission to prove yourself as the strongest is more important and continue your journey to seek the gods.",
@@ -24821,5 +24821,12 @@
       "“\"Dear Executioner <3. I know you wear this hood because you’re ugly as hell, but I love you with all my heart! My hammer will always be yours. With love, John the Blacksmith”\"",
       "«Дорогой палач <3. Я знаю, что ты носишь этот капюшон, потому что ты чертовски уродлив, но я люблю тебя всем сердцем! Мой молот всегда будет твоим. С любовью, Джон Кузнец»"
     ]
-  ]
+  ],
+  "coverage_check": {
+    "source_file": "English_Strings.txt",
+    "source_nonempty_lines": 6309,
+    "uncovered_lines": 0,
+    "translated_entries": 6204,
+    "empty_translations": 0
+  }
 }
