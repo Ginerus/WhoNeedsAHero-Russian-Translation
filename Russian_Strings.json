@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 1705,
+  "translated_entries": 1755,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -6824,6 +6824,206 @@
     [
       "Heal 50% of your Life whenever you eliminate an Enemy.",
       "Восстанавливай 50% здоровья каждый раз, когда уничтожаешь врага."
+    ],
+    [
+      "Heard from Mom you're squaring off with the Gods. Mind if I tag along?",
+      "Мама сказала, что ты собираешься сразиться с богами. Не возражаешь, если я пойду с тобой?"
+    ],
+    [
+      "Heard there's this fighter across the globe who took down one of the Gods.",
+      "Слышал, где-то на другом конце света есть боец, который одолел одного из богов."
+    ],
+    [
+      "Heart of someone who's had a heartache. +5 LIFE permanently.",
+      "Сердце того, кто пережил душевную боль. Навсегда: +5 к ЖИЗНИ."
+    ],
+    [
+      "Heart of someone whose heart was broken after a 10-year relationship.",
+      "Сердце того, кому разбили сердце после десяти лет отношений."
+    ],
+    [
+      "Heaven",
+      "Рай"
+    ],
+    [
+      "Heeelp her",
+      "Помоги-и-и ей"
+    ],
+    [
+      "Heeey uuuh! Remember me? I am the talking vase, thanks to you I was able to return to normal.",
+      "Эй-й-й, эм! Помнишь меня? Я та самая говорящая ваза. Благодаря тебе я смог снова стать нормальным."
+    ],
+    [
+      "Heey uhhhhh! I'm here because I want to help you destroy the totem. I want to be a hero like you.",
+      "Эй, э-э-э! Я здесь, потому что хочу помочь тебе уничтожить тотем. Я хочу стать таким же героем, как ты."
+    ],
+    [
+      "Helga",
+      "Хельга"
+    ],
+    [
+      "Helga Ass Statue",
+      "Статуя задницы Хельги"
+    ],
+    [
+      "Helga Nun",
+      "Монахиня Хельга"
+    ],
+    [
+      "Helga's Panties",
+      "Трусики Хельги"
+    ],
+    [
+      "Hell",
+      "Ад"
+    ],
+    [
+      "Hell's Gate",
+      "Врата ада"
+    ],
+    [
+      "Hello",
+      "Привет"
+    ],
+    [
+      "Hello adventurer! I am leaving on a journey now. Maybe do you want to wish me good luck?",
+      "Привет, искатель приключений! Я отправляюсь в путешествие. Может, пожелаешь мне удачи?"
+    ],
+    [
+      "Hello adventurer, I am the King of the Kingdom of Grimar, everything you see around you is mine. I heard many stories about your strength, bravery and courage.",
+      "Приветствую, искатель приключений. Я король королевства Гримар, и всё, что ты видишь вокруг, принадлежит мне. Я многое слышал о твоей силе, храбрости и отваге."
+    ],
+    [
+      "Hello adventurer, do you need a dwarf warrior in your group? It would be an honor to follow you! ",
+      "Привет, искатель приключений! Тебе не нужен в команду гном-воин? Для меня будет честью последовать за тобой! "
+    ],
+    [
+      "Hello adventurer, you don't know me yet, but my name is Godwin, people that live in the realm know me as a class master.",
+      "Привет, искатель приключений! Мы ещё не знакомы, меня зовут Годвин. Жители этих земель знают меня как наставника классов."
+    ],
+    [
+      "Hello good hero I have returned. Will you give me some money this time?",
+      "Привет, добрый герой! Я вернулся. Может, в этот раз дашь мне немного денег?"
+    ],
+    [
+      "Hello hero, I've been told you were coming. Registration for the Grand Tournament starts tomorrow and they are being held at the Arena.",
+      "Привет, герой! Мне сообщили, что ты придёшь. Завтра начинается регистрация на Великий турнир, который пройдёт на арене."
+    ],
+    [
+      "Hello my dear traveler, as you can see, I am a very generous old lady. I made you a pie, do you want a piece?",
+      "Здравствуй, дорогой путник! Как видишь, я очень щедрая старушка. Я испекла для тебя пирог. Хочешь кусочек?"
+    ],
+    [
+      "Hello my old old old friend, but I think you arrived too late.",
+      "Здравствуй, мой старый-престарый-престарый друг. Но, боюсь, ты пришёл слишком поздно."
+    ],
+    [
+      "Hello! I am PhereTheQueen, queen of the neighboring kingdom. ",
+      "Привет! Я PhereTheQueen, королева соседнего королевства. "
+    ],
+    [
+      "Hello, my dear traveler, as you can see, I am a helpless old lady. Wouldn't you have some gold coins for me?",
+      "Здравствуй, дорогой путник! Как видишь, я беспомощная старушка. Не найдётся ли у тебя для меня немного золотых монет?"
+    ],
+    [
+      "Hello, my dear traveler, as you can see, I'm an old lady with semi-new clothes. I baked a pie for you, fancy a piece?",
+      "Здравствуй, дорогой путник! Как видишь, я старушка в почти новой одежде. Я испекла для тебя пирог. Не хочешь кусочек?"
+    ],
+    [
+      "Hello, my name is Durak, and I belong to the highest level of knights in the Kingdom. We are always fighting against the forces of evil.",
+      "Привет, меня зовут Дурак, и я принадлежу к высшему ордену рыцарей королевства. Мы постоянно сражаемся с силами зла."
+    ],
+    [
+      "Hello, my name is Steffo, but you can call me Stef2317.",
+      "Привет, меня зовут Стеффо, но можешь звать меня Stef2317."
+    ],
+    [
+      "Hello, see you!",
+      "Привет, до встречи!"
+    ],
+    [
+      "Help",
+      "Помощь"
+    ],
+    [
+      "Help Mom!",
+      "Помоги маме!"
+    ],
+    [
+      "Help a little dragon learn to breathe fire",
+      "Помочь маленькому дракону научиться извергать огонь"
+    ],
+    [
+      "Help her!",
+      "Помоги ей!"
+    ],
+    [
+      "Help me",
+      "Помоги мне"
+    ],
+    [
+      "Help me, they've captured me!",
+      "Помоги мне, они схватили меня!"
+    ],
+    [
+      "Help poor Chico!",
+      "Помоги бедняге Чико!"
+    ],
+    [
+      "Help prepare the Elf King's banquet",
+      "Помочь подготовить пир для короля эльфов"
+    ],
+    [
+      "Help the King's assassin to prove his innocence",
+      "Помочь королевскому убийце доказать свою невиновность"
+    ],
+    [
+      "Help the blacksmith forge a sword",
+      "Помочь кузнецу выковать меч"
+    ],
+    [
+      "Help the elf clean his ring",
+      "Помочь эльфу почистить его кольцо"
+    ],
+    [
+      "Help the elf cross the road",
+      "Помочь эльфу перейти дорогу"
+    ],
+    [
+      "Help the princess put on her dress",
+      "Помочь принцессе надеть платье"
+    ],
+    [
+      "Help the spirit of the forest",
+      "Помочь духу леса"
+    ],
+    [
+      "Help the unicorn find its horn",
+      "Помочь единорогу найти свой рог"
+    ],
+    [
+      "Help, I'm melting.",
+      "Помогите, я таю."
+    ],
+    [
+      "Help, I'm melting. Please save me!",
+      "Помогите, я таю. Пожалуйста, спасите меня!"
+    ],
+    [
+      "Her name was Erza, we had a child, but I couldn't acknowledge him. He must be about 8 years old now.",
+      "Её звали Эрза. У нас родился ребёнок, но я не смог признать его. Сейчас ему должно быть около восьми лет."
+    ],
+    [
+      "Her twin, no less?",
+      "И к тому же её близнец?"
+    ],
+    [
+      "Here again, the trustworthy well of miracles. Making dreams come true since... well, forever.",
+      "И снова перед тобой надёжный Колодец чудес. Исполняет мечты с... да, с незапамятных времён."
+    ],
+    [
+      "Here are some coins as a reward for your accomplishment.",
+      "Вот немного монет в награду за твои достижения."
     ]
   ]
 }
