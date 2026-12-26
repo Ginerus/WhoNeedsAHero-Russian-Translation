@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 1555,
+  "translated_entries": 1605,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -6224,6 +6224,206 @@
     [
       "Gotta serve out my notice... so...",
       "Мне нужно доработать срок предупреждения об увольнении... так что..."
+    ],
+    [
+      "Gotta smuggle, uh, escort some stuff to the back alleys.",
+      "Нужно тайно провезти... то есть сопроводить кое-какие товары в переулки."
+    ],
+    [
+      "Grab",
+      "Хватай"
+    ],
+    [
+      "Grab another round for us, buddy. Tonight, we're leavin' our worries behind.",
+      "Закажи нам ещё по кружке, приятель. Сегодня вечером забудем обо всех заботах."
+    ],
+    [
+      "Grab that diabrete's wing right away.",
+      "Немедленно забери крыло того бесёнка."
+    ],
+    [
+      "Graci… hic... as. That brings us to a neat 11.120, 'cause lady's night is still young.",
+      "Спаси... ик... бо. Итого с тебя 11 120: дамская ночь ещё только начинается."
+    ],
+    [
+      "Grateful for the guidance.",
+      "Благодарю за наставление."
+    ],
+    [
+      "Gray",
+      "Серый"
+    ],
+    [
+      "Great! Now give me your diamonds!",
+      "Отлично! А теперь отдай мне свои бриллианты!"
+    ],
+    [
+      "Great, I was just looking to test my new katana, Enma!",
+      "Отлично! Я как раз хотел испытать свою новую катану Энму!"
+    ],
+    [
+      "Great, I was starting to get bored!",
+      "Отлично, а то мне уже становилось скучно!"
+    ],
+    [
+      "Great, a giant scythe. Was the universe out of fun-sized versions?",
+      "Отлично, гигантская коса. Во вселенной закончились обычные размеры?"
+    ],
+    [
+      "Great, good to know that there are more people willing to fight against evil.",
+      "Отлично! Рад знать, что есть ещё люди, готовые сражаться со злом."
+    ],
+    [
+      "Great, my friend Floki will teach me how to build a sturdy and safe boat.",
+      "Отлично! Мой друг Флоки научит меня строить крепкую и надёжную лодку."
+    ],
+    [
+      "Great, now I don't have to keep watching anymore. Thank you! Keep those coins and have fun in town.",
+      "Отлично, теперь мне больше не нужно за этим следить. Спасибо! Оставь монеты себе и повеселись в городе."
+    ],
+    [
+      "Great, take that bag of coins, it may be useful for you!",
+      "Отлично, возьми этот мешочек с монетами, он может тебе пригодиться!"
+    ],
+    [
+      "Great, there's more left for me.",
+      "Отлично, значит, мне достанется больше."
+    ],
+    [
+      "Green",
+      "Зелёный"
+    ],
+    [
+      "Greetings, esteemed wanderer. As evident, I'm just an elderly woman donning fresh attire. Care for a slice of homemade pie?",
+      "Приветствую, достопочтенный странник. Как видишь, я всего лишь пожилая женщина в новой одежде. Не желаешь кусочек домашнего пирога?"
+    ],
+    [
+      "Greetings, esteemed wanderer. Behold, just your average old-timer sporting some fresh threads. Care for a piece of pie I’ve baked?",
+      "Приветствую, достопочтенный странник. Перед тобой обычный старик в обновках. Не хочешь попробовать пирог, который я испёк?"
+    ],
+    [
+      "Greetings, old friend! From tipsy alley wanderer to King - quite the glow-up, right?",
+      "Приветствую, старый друг! Из подвыпившего бродяги в переулке — в короли. Вот это преображение, а?"
+    ],
+    [
+      "Greetings, traveler. Care for a beverage?",
+      "Приветствую, путник. Не желаешь чего-нибудь выпить?"
+    ],
+    [
+      "Greetings, valiant knight, what will it be for you today? Sacred Secretion or Celestial Vomit?",
+      "Приветствую, доблестный рыцарь! Что сегодня желаете? Священный секрет или Небесную блевотину?"
+    ],
+    [
+      "Grey Cat",
+      "Серый кот"
+    ],
+    [
+      "Grimar Flag",
+      "Флаг Гримара"
+    ],
+    [
+      "Grimar's King",
+      "Король Гримара"
+    ],
+    [
+      "Grimar's New King",
+      "Новый король Гримара"
+    ],
+    [
+      "Grimar's Revived Folk",
+      "Воскрешённые жители Гримара"
+    ],
+    [
+      "Group of Warrior Rats",
+      "Отряд крыс-воинов"
+    ],
+    [
+      "Guard with Substance",
+      "Стражник с веществом"
+    ],
+    [
+      "Guard without Substance",
+      "Стражник без вещества"
+    ],
+    [
+      "Guess I don't need this anymore.",
+      "Полагаю, мне это больше не понадобится."
+    ],
+    [
+      "Guess I gotta keep prayin' then!",
+      "Похоже, придётся продолжать молиться!"
+    ],
+    [
+      "Guess it's just in my head...",
+      "Наверное, мне это просто показалось..."
+    ],
+    [
+      "Guess it's time for you to head home then.",
+      "Полагаю, тебе пора возвращаться домой."
+    ],
+    [
+      "Guess what animal I captured? If you get it right I will give you some gold coins.",
+      "Угадай, какого животного я поймал. Если угадаешь, дам тебе немного золотых монет."
+    ],
+    [
+      "Guess what? I found a way to turn brains into pure gold by injecting them with a special solution.",
+      "Знаешь что? Я нашёл способ превращать мозги в чистое золото, вводя в них особый раствор."
+    ],
+    [
+      "Guess you dealt with muscle-orc, 'cause she picked me! Princess went for me! Good guys win.",
+      "Похоже, ты разобрался с качком-орком, потому что она выбрала меня! Принцесса предпочла меня! Добро победило."
+    ],
+    [
+      "Guests from all over the world are coming to watch and to honor the NEXT SUPREME HERO.",
+      "Гости со всего мира съезжаются посмотреть на состязание и почтить СЛЕДУЮЩЕГО ВЕРХОВНОГО ГЕРОЯ."
+    ],
+    [
+      "Guilty as charged, it's yours truly",
+      "Виновен по всем пунктам — это я собственной персоной."
+    ],
+    [
+      "HA! Sucker! Enjoy that poison pie! Snatch his cash while he's still frozen stiff.",
+      "ХА! Попался, простак! Наслаждайся отравленным пирогом! Забирай его деньги, пока он неподвижен."
+    ],
+    [
+      "HAHA",
+      "ХА-ХА"
+    ],
+    [
+      "HAHAA",
+      "ХА-ХА-ХА"
+    ],
+    [
+      "HAHAH",
+      "ХАХАХ"
+    ],
+    [
+      "HAHAHA",
+      "ХА-ХА-ХА"
+    ],
+    [
+      "HAHAHA fuck you",
+      "ХА-ХА-ХА, ПОШЁЛ ТЫ"
+    ],
+    [
+      "HAHAHA we’re so dead",
+      "ХА-ХА-ХА, НАМ КОНЕЦ"
+    ],
+    [
+      "HAHAHA! Fell for it, hook, line, and sinker! Savor the poisoned pastry! Now, swiftly relieve him of his purse while he's immobilized.",
+      "ХА-ХА-ХА! Попался на крючок целиком и полностью! Наслаждайся отравленной выпечкой! А теперь скорее забери его кошелёк, пока он обездвижен."
+    ],
+    [
+      "HAHAHA! I might be on the chopping block, but there's no way I'm leaving you alone with the mini-king!",
+      "ХА-ХА-ХА! Возможно, мне самому грозит казнь, но я ни за что не оставлю тебя наедине с мини-королём!"
+    ],
+    [
+      "HAHAHA! We've got him! I hope you like the poisoned pie! Quickly, take his money while he's still paralyzed.",
+      "ХА-ХА-ХА! Мы его поймали! Надеюсь, тебе понравится отравленный пирог! Скорее забирай его деньги, пока он парализован."
+    ],
+    [
+      "HAHAHAHA",
+      "ХА-ХА-ХА-ХА"
     ]
   ]
 }
