@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 5898,
+  "translated_entries": 5948,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -23596,6 +23596,206 @@
     [
       "that symbol",
       "Этот символ"
+    ],
+    [
+      "that's a crime",
+      "Это преступление."
+    ],
+    [
+      "that's asking too much",
+      "Это уже слишком."
+    ],
+    [
+      "that's bad for you",
+      "Это вредно для тебя."
+    ],
+    [
+      "that's gross",
+      "Какая гадость."
+    ],
+    [
+      "that's kinda cute I guess",
+      "Наверное, это даже мило."
+    ],
+    [
+      "that's some serious whipping",
+      "Вот это серьёзная порка."
+    ],
+    [
+      "that's too far for me",
+      "Для меня это уже слишком."
+    ],
+    [
+      "that's too much",
+      "Это чересчур."
+    ],
+    [
+      "that's why im not a kingds",
+      "Вот почему я не король."
+    ],
+    [
+      "the bard is very sussspiciousss",
+      "Бард очень подозрителен."
+    ],
+    [
+      "the bigger sword wins",
+      "Побеждает тот, у кого меч больше."
+    ],
+    [
+      "the bs or me?",
+      "Чепуха или я?"
+    ],
+    [
+      "the castle will fall apart",
+      "Замок развалится."
+    ],
+    [
+      "the demons will destroy the kingdom",
+      "Демоны уничтожат королевство."
+    ],
+    [
+      "the drunk man should be the next king",
+      "Следующим королём должен стать пьяница."
+    ],
+    [
+      "the executioner has a similar tattoo...",
+      "У палача похожая татуировка..."
+    ],
+    [
+      "the fat king",
+      "Толстый король"
+    ],
+    [
+      "the goat?",
+      "Козёл?"
+    ],
+    [
+      "the obsessors are gonna get you",
+      "Навязчивые поклонники тебя достанут."
+    ],
+    [
+      "the princess was cursed",
+      "Принцесса была проклята."
+    ],
+    [
+      "the queen!",
+      "Королева!"
+    ],
+    [
+      "the what?",
+      "Что?"
+    ],
+    [
+      "there's life after death",
+      "Жизнь после смерти существует."
+    ],
+    [
+      "they are in love",
+      "Они влюблены."
+    ],
+    [
+      "they call me pink dolphin at school",
+      "В школе меня называют Розовым дельфином."
+    ],
+    [
+      "they had so much energy to give, sad",
+      "У них было столько энергии, которую они могли отдать... Как жаль."
+    ],
+    [
+      "they had to do a tournament of heroes",
+      "Им пришлось провести Турнир героев."
+    ],
+    [
+      "they nerfed that rat",
+      "Они ослабили эту крысу."
+    ],
+    [
+      "they're in love",
+      "Они влюблены."
+    ],
+    [
+      "think about it",
+      "Подумай об этом."
+    ],
+    [
+      "this family's a mess",
+      "В этой семье полный бардак."
+    ],
+    [
+      "this isn't a podcast, right?",
+      "Это ведь не подкаст, верно?"
+    ],
+    [
+      "this one smoked the philosopher's stone",
+      "Этот тип выкурил философский камень."
+    ],
+    [
+      "this sword must value a fortune",
+      "Этот меч, должно быть, стоит целое состояние."
+    ],
+    [
+      "to reset",
+      "Чтобы сбросить"
+    ],
+    [
+      "top diff KEKW",
+      "Разница в классе, KEKW"
+    ],
+    [
+      "toss a holy grenade",
+      "Бросить святую гранату"
+    ],
+    [
+      "toss them a little treat",
+      "Бросить им небольшое угощение"
+    ],
+    [
+      "trade me i dont care",
+      "Обменяй меня, мне всё равно."
+    ],
+    [
+      "trade me right now",
+      "Обменяй меня прямо сейчас."
+    ],
+    [
+      "troll + dwarf",
+      "Тролль + гном"
+    ],
+    [
+      "try to capture him",
+      "Попробовать поймать его"
+    ],
+    [
+      "turns out, she's into women",
+      "Оказалось, ей нравятся женщины."
+    ],
+    [
+      "uihauisdh1902i",
+      "uihauisdh1902i"
+    ],
+    [
+      "ulala",
+      "Улала"
+    ],
+    [
+      "umbilical cord?",
+      "Пуповина?"
+    ],
+    [
+      "unbelievable",
+      "Невероятно"
+    ],
+    [
+      "uniball",
+      "Унибол"
+    ],
+    [
+      "unlucky",
+      "Не повезло"
+    ],
+    [
+      "uos mi lovmiao god oasda bye",
+      "uos mi lovmiao god oasda bye"
     ]
   ]
 }
