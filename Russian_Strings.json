@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 5598,
+  "translated_entries": 5648,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -22396,6 +22396,206 @@
     [
       "its the king your dumb",
       "Это король, тупица."
+    ],
+    [
+      "its the queen",
+      "Это королева."
+    ],
+    [
+      "its time to ride boys",
+      "Пора седлать скакунов, парни!"
+    ],
+    [
+      "its tough fight",
+      "Это тяжёлый бой."
+    ],
+    [
+      "it’s a baby golem",
+      "Это маленький голем."
+    ],
+    [
+      "it’s impossible to be immortal",
+      "Невозможно стать бессмертным."
+    ],
+    [
+      "it’s suicide, dont help him",
+      "Это самоубийство, не помогай ему."
+    ],
+    [
+      "jshfjsfhj ksksjdf 9iweioes (What have I gotten myself into?)",
+      "jshfjsfhj ksksjdf 9iweioes (Во что я только ввязался?)"
+    ],
+    [
+      "just a lone wolf",
+      "Просто волк-одиночка"
+    ],
+    [
+      "just a slave to the almighty dollar",
+      "Просто раб всемогущего доллара."
+    ],
+    [
+      "just adopt her",
+      "Просто усынови её"
+    ],
+    [
+      "just another drunk",
+      "Очередной пьяница"
+    ],
+    [
+      "just groom him, your sword will do",
+      "Просто приведи его в порядок, твой меч сгодится."
+    ],
+    [
+      "just imagine that back",
+      "Только представь эту спинку."
+    ],
+    [
+      "just wanna lounge and sip",
+      "Просто хочу отдыхать и потягивать напиток."
+    ],
+    [
+      "keep moving",
+      "Продолжай двигаться"
+    ],
+    [
+      "keep on walking",
+      "Продолжай идти"
+    ],
+    [
+      "kewk",
+      "Кевк"
+    ],
+    [
+      "kewwk",
+      "Кеввк"
+    ],
+    [
+      "kick him",
+      "Пнуть его"
+    ],
+    [
+      "kidnaaap him! Hurry up!",
+      "ПОХИТИ ЕГО! Скорее!"
+    ],
+    [
+      "kidnap him! Fast",
+      "Похитить его! Быстро!"
+    ],
+    [
+      "kidnap him, so cute",
+      "Похити его, он такой милый."
+    ],
+    [
+      "kidnapped",
+      "Похищен"
+    ],
+    [
+      "kill her",
+      "Убить её"
+    ],
+    [
+      "kill him",
+      "Убить его"
+    ],
+    [
+      "kill him before it’s too late",
+      "Убей его, пока не поздно."
+    ],
+    [
+      "kill the skeleton by drowning it",
+      "Утопить скелета"
+    ],
+    [
+      "kill them",
+      "Убить их"
+    ],
+    [
+      "kill this piece of shit",
+      "Убить эту тварь"
+    ],
+    [
+      "king my ass",
+      "Какой ещё король!"
+    ],
+    [
+      "kisame is that you?",
+      "Кисаме, это ты?"
+    ],
+    [
+      "kiss and break the spell",
+      "Поцеловать и снять заклятие"
+    ],
+    [
+      "kkkkk",
+      "Ккккк"
+    ],
+    [
+      "kkkkusdhfudshf",
+      "kkkkusdhfudshf"
+    ],
+    [
+      "kneel",
+      "Встать на колени"
+    ],
+    [
+      "kneeling",
+      "Стоя на коленях"
+    ],
+    [
+      "knight > archer",
+      "Рыцарь > лучник"
+    ],
+    [
+      "leave her be",
+      "Оставь её в покое"
+    ],
+    [
+      "let them be",
+      "Оставь их в покое"
+    ],
+    [
+      "let's kill it",
+      "Давай убьём его"
+    ],
+    [
+      "lets cook him",
+      "Давай приготовим его"
+    ],
+    [
+      "liars",
+      "Лжецы"
+    ],
+    [
+      "lier",
+      "Лжец"
+    ],
+    [
+      "light up my heart",
+      "Зажги моё сердце"
+    ],
+    [
+      "like my friend",
+      "Как мой друг"
+    ],
+    [
+      "lmfao",
+      "АХАХАХА"
+    ],
+    [
+      "lock me in your room",
+      "Запри меня в своей комнате"
+    ],
+    [
+      "lol",
+      "Лол"
+    ],
+    [
+      "lololol",
+      "Лололол"
+    ],
+    [
+      "look",
+      "Смотри"
     ]
   ]
 }
