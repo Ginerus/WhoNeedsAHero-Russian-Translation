@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 905,
+  "translated_entries": 955,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -3624,6 +3624,206 @@
     [
       "Cool",
       "Круто"
+    ],
+    [
+      "Coooome on! ic!",
+      "Ну же-е-е! Ик!"
+    ],
+    [
+      "Correct. Life will always prevail; it's just our flesh that dies.",
+      "Верно. Жизнь всегда берёт верх — умирает лишь наша плоть."
+    ],
+    [
+      "Could a humble blacksmith like me join your group? Maybe I can forge some swords for you!",
+      "Может ли такой скромный кузнец, как я, присоединиться к вашей группе? Быть может, я смогу выковать для вас пару мечей!"
+    ],
+    [
+      "Could he be Vegan Sharktopus's cousin?",
+      "Неужели он двоюродный брат Веганского Акулаосьминога?"
+    ],
+    [
+      "Could it be... she's beneath us? You humans have this thing called sewers, right? THAT'S IT! Why didn't we think of that? She's lurking right below.",
+      "Неужели... она под нами? У вас, людей, есть такая штука — канализация, верно? ТОЧНО! Почему мы сразу не догадались? Она прячется прямо под нами."
+    ],
+    [
+      "Could this be a figment of our imagination? It seems to be the most plausible reason.",
+      "Может, всё это плод нашего воображения? Похоже, это самое правдоподобное объяснение."
+    ],
+    [
+      "Could use a foot massage here... just keep the tongue to yourself, tickles make me giggle.",
+      "Мне бы не помешал массаж ступней... Только язык оставь при себе: щекотно, и я начинаю хихикать."
+    ],
+    [
+      "Could you ask some of your followers to protect my farm? You never know when the monsters will attack again. I can afford that.",
+      "Не мог бы ты попросить кого-нибудь из своих последователей защитить мою ферму? Никогда не знаешь, когда монстры нападут снова. Я могу за это заплатить."
+    ],
+    [
+      "Could you have a word, pretty please? Oddly, he's a fan of yours. Maybe ask him to cancel my head's solo debut?",
+      "Не мог бы ты поговорить с ним, пожалуйста? Как ни странно, он твой поклонник. Может, попросишь его отменить сольное выступление моей головы?"
+    ],
+    [
+      "Could you look into it for me? I'm underage and can't get in...",
+      "Не мог бы ты разобраться с этим вместо меня? Я несовершеннолетний, и меня не пускают внутрь..."
+    ],
+    [
+      "Count on me",
+      "Можешь на меня рассчитывать"
+    ],
+    [
+      "Countertop",
+      "Столешница"
+    ],
+    [
+      "Counting to three, but go ahead and push me any time before then.",
+      "Считаю до трёх, но можешь толкнуть меня в любой момент до этого."
+    ],
+    [
+      "Cow",
+      "Корова"
+    ],
+    [
+      "Cow Barn",
+      "Коровник"
+    ],
+    [
+      "Coward! Have some balls! ",
+      "Трус! Будь смелее! "
+    ],
+    [
+      "Coward...",
+      "Трус..."
+    ],
+    [
+      "Cracked Vase",
+      "Треснувшая ваза"
+    ],
+    [
+      "Cracking open the tome unleashes a storm of dust and crud right into your eyes. And this ain't your garden-variety dirt—but tiny beetles known for devouring knowledge. They take a bite out of your brain, leaving a flavor that's anything but pleasant. The dumber the brain, the fouler the flavor. Half your gray matter's gone, but hey, you feel just the same as ever.",
+      "Стоит тебе раскрыть фолиант, как прямо в глаза обрушивается буря пыли и грязи. Но это не обычная пыль — в ней прячутся крошечные жуки, пожирающие знания. Они откусывают кусочек твоего мозга, оставляя крайне неприятное послевкусие. Чем глупее мозг, тем отвратительнее вкус. Половина твоего серого вещества исчезла, но, эй, ты чувствуешь себя как обычно."
+    ],
+    [
+      "Crafted from the rare essence of elf moon cycles, this brew might sound off-putting, but it's surprisingly sweet. It fully restores health and stops bleeding.",
+      "Этот напиток создан из редкой эссенции эльфийских лунных циклов. Звучит не слишком аппетитно, но на удивление он сладкий. Полностью восстанавливает здоровье и останавливает кровотечение."
+    ],
+    [
+      "Crazy, right?",
+      "Безумие, правда?"
+    ],
+    [
+      "Created by",
+      "Создатель:"
+    ],
+    [
+      "Created by <color=white>Henrique Faitta</color>",
+      "Создатель: <color=white>Энрике Файтта</color>"
+    ],
+    [
+      "Creepy old guy",
+      "Жуткий старик"
+    ],
+    [
+      "Crippled Thief",
+      "Хромой вор"
+    ],
+    [
+      "Critical Dagger",
+      "Критический кинжал"
+    ],
+    [
+      "Crossing the path of the fire serpent is impossible, it only gets hotter the more you push forward.",
+      "Путь через владения Огненного змея непреодолим: чем дальше ты продвигаешься, тем жарче становится."
+    ],
+    [
+      "Cult?",
+      "Культ?"
+    ],
+    [
+      "Curious about the real me?",
+      "Хочешь узнать, какой я на самом деле?"
+    ],
+    [
+      "Curious if the festival is kicking off soon, eager to know the main event.",
+      "Интересно, скоро ли начнётся фестиваль? Не терпится узнать, что будет главным событием."
+    ],
+    [
+      "Curly",
+      "Кудрявый"
+    ],
+    [
+      "Cursed",
+      "Проклятый"
+    ],
+    [
+      "Customize",
+      "Настроить"
+    ],
+    [
+      "Customize your character! Armor color, hairstyle, skin and hair color. Boost your self-esteem!",
+      "Настрой своего персонажа! Выбери цвет брони, причёску, цвет кожи и волос. Подними свою самооценку!"
+    ],
+    [
+      "Cutie patootie!",
+      "Милашка!"
+    ],
+    [
+      "Cutted Plant",
+      "Срезанное растение"
+    ],
+    [
+      "DAILY LIMIT",
+      "ДНЕВНОЙ ЛИМИТ"
+    ],
+    [
+      "DAMAGE:",
+      "УРОН:"
+    ],
+    [
+      "DARING TO FACE OFF WITH MY BOSS, THE ULTIMATE DEITY!",
+      "ОСМЕЛИЛСЯ БРОСИТЬ ВЫЗОВ МОЕМУ БОССУ — ВЕРХОВНОМУ БОЖЕСТВУ!"
+    ],
+    [
+      "DAY",
+      "ДЕНЬ"
+    ],
+    [
+      "DAY {0} COMPLETE!",
+      "ДЕНЬ {0} ЗАВЕРШЁН!"
+    ],
+    [
+      "DECLARE WAR on THEM",
+      "ОБЪЯВИТЬ ИМ ВОЙНУ"
+    ],
+    [
+      "DEMON SLAYER",
+      "УБИЙЦА ДЕМОНОВ"
+    ],
+    [
+      "DIAAAMONDS, I want Diamonds!!! Do you have any? Give to me now! I'm a Queen!",
+      "БРИЛЛИАААНТЫ! Мне нужны бриллианты!!! У тебя есть? Немедленно отдай их мне! Я же королева!"
+    ],
+    [
+      "DIG DIG DIG",
+      "КОПАЙ, КОПАЙ, КОПАЙ"
+    ],
+    [
+      "DIGLETO",
+      "ДИГЛЕТТО"
+    ],
+    [
+      "DO IT NOW",
+      "СДЕЛАЙ ЭТО СЕЙЧАС"
+    ],
+    [
+      "DO NOT HESITATE",
+      "НЕ МЕДЛИ"
+    ],
+    [
+      "DON'T GIVE UP!",
+      "НЕ СДАВАЙСЯ!"
+    ],
+    [
+      "DON'T LOOK AT ME, DON'T LOOK AT MEEEEEE!",
+      "НЕ СМОТРИ НА МЕНЯ, НЕ СМОТРИ НА МЕЕЕЕНЯ!"
     ]
   ]
 }
