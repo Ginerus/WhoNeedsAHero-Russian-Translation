@@ -2,7 +2,7 @@
   "language": "ru",
   "source": "English_Strings.txt",
   "status": "partial",
-  "translated_entries": 74,
+  "translated_entries": 124,
   "note": "Частичный перевод. Ключ source — точная английская строка; target — русский перевод. Не применять как полный перевод, пока status не станет complete.",
   "translations": [
     [
@@ -300,6 +300,206 @@
     [
       "(What's that smell of death? I know that smell...)",
       "(Что это за запах смерти? Я знаю этот запах...)"
+    ],
+    [
+      "(What? I made it? It seems that my ability to domesticate animals works after all.)",
+      "(Что? У меня получилось? Похоже, я всё-таки умею приручать животных.)"
+    ],
+    [
+      "(Where are the credits?)",
+      "(Где титры?)"
+    ],
+    [
+      "(Where is everyone?)",
+      "(Где все?)"
+    ],
+    [
+      "(Who the ***** left the manhole open??)",
+      "(КТО, ***** , оставил люк открытым??)"
+    ],
+    [
+      "(Will this boat hold? Maybe I should relax and meditate, there's nothing I can do now)",
+      "(Выдержит ли эта лодка? Может, стоит расслабиться и помедитировать — сейчас я всё равно ничего не могу поделать.)"
+    ],
+    [
+      "(does it though?...)",
+      "(А так ли это?.. )"
+    ],
+    [
+      "(hmmm, seafood flavor)",
+      "(Хммм, вкус морепродуктов.)"
+    ],
+    [
+      "*(You drop the notebook on the ground again and keep going.*",
+      "*(Ты снова роняешь блокнот на землю и продолжаешь путь.*"
+    ],
+    [
+      "*A barren hallway, with hardly any options at your disposal*",
+      "*Пустынный коридор, и выбор у тебя почти отсутствует.*"
+    ],
+    [
+      "*A sword getting fire, What am I supposed to do with that?*",
+      "*Меч охвачен пламенем. И что мне теперь с ним делать?*"
+    ],
+    [
+      "*Danger! Troll Forest ahead*",
+      "*Опасность! Впереди Лес троллей.*"
+    ],
+    [
+      "*Driven by fury, you attack the tree in a frenzy, yet it stands unyielding and the apple remains untouched. You're worn out.",
+      "*Охваченный яростью, ты в исступлении набрасываешься на дерево, но оно стоит непоколебимо, а яблоко остаётся на месте. Ты выбился из сил."
+    ],
+    [
+      "*Grave with someone buried*",
+      "*Могила, в которой кто-то похоронен.*"
+    ],
+    [
+      "*Imagine if you had made it into the treasure room? What kind of treasure was in there?*",
+      "*Представь, если бы тебе удалось попасть в сокровищницу! Какие же сокровища там хранились?*"
+    ],
+    [
+      "*Is the ultimate legendary mega incredible super armor from the happy sun?*",
+      "*Неужели это ультимативная легендарная мега-невероятная суперброня от счастливого солнца?*"
+    ],
+    [
+      "*Is the ultimate legendary mega incredible super armor from the happy sun?? How do I open it???*",
+      "*Неужели это ультимативная легендарная мега-невероятная суперброня от счастливого солнца?? Как её открыть???*"
+    ],
+    [
+      "*Looks like this Peco Peco mount is for sale, but unfortunately I haven't learned the proper Riding Skill yet*",
+      "*Похоже, этого Пеко-Пеко продают, но, к сожалению, я ещё не освоил нужный навык верховой езды.*"
+    ],
+    [
+      "*Now it’s just a common chalice, shattered*",
+      "*Теперь это всего лишь обычная разбитая чаша.*"
+    ],
+    [
+      "*Now you must choose, bring back all who perished or claim the chalice’s power for yourself?*",
+      "*Теперь тебе предстоит выбор: воскресить всех погибших или присвоить силу чаши себе?*"
+    ],
+    [
+      "*Sound of lock opening*",
+      "*Звук открывающегося замка.*"
+    ],
+    [
+      "*The Chalice of Reincarnation is finally yours! But with great power comes great responsibility.*",
+      "*Чаша Перерождения наконец твоя! Но великая сила влечёт за собой и великую ответственность.*"
+    ],
+    [
+      "*The chalice is beyond repair, and you end up cutting yourself*",
+      "*Чашу уже не починить, и в итоге ты режешься об её осколки.*"
+    ],
+    [
+      "*The eye seems to ignore you, but blinks three times. It continues to watch you.*",
+      "*Глаз словно не замечает тебя, но трижды моргает. Он продолжает наблюдать за тобой.*"
+    ],
+    [
+      "*The final showdown is near*",
+      "*Решающая битва уже близко.*"
+    ],
+    [
+      "*There's nothing here except the wind in your face.*",
+      "*Здесь ничего нет — только ветер бьёт тебе в лицо.*"
+    ],
+    [
+      "*There’s nothing here, just the smell of old pages.*",
+      "*Здесь ничего нет, только запах старых страниц.*"
+    ],
+    [
+      "*Upon touching the tower, you receive absurd damage, and all your bones shatter. What did you expect? It's an SSS+ magic.*",
+      "*Стоило тебе прикоснуться к башне, как ты получил чудовищный урон и переломал все кости. А чего ты ожидал? Это же магия ранга SSS+.*"
+    ],
+    [
+      "*Using your powerful hands and fingers, you ascend the tree with ease, reaching the top to find the apple as juicy as it looked.*",
+      "*Благодаря своим могучим рукам и пальцам ты без труда забираешься на дерево. Наверху яблоко оказывается таким же сочным, каким и казалось.*"
+    ],
+    [
+      "*Warning! Forest of Ignorant Mushrooms ahead*",
+      "*Внимание! Впереди Лес невежественных грибов.*"
+    ],
+    [
+      "*You clamp your nose shut and hurry past to avoid the stench.*",
+      "*Зажав нос, ты поспешно проходишь мимо, спасаясь от вони.*"
+    ],
+    [
+      "*You could have had money to buy the entire Kingdom*",
+      "*На эти деньги ты мог бы купить целое королевство.*"
+    ],
+    [
+      "*You cross your legs in a meditation pose and attempt to reach out to the divine. They didn’t respond, and a book falls on your head.*",
+      "*Ты скрещиваешь ноги в позе для медитации и пытаешься обратиться к высшим силам. Они не отвечают, зато тебе на голову падает книга.*"
+    ],
+    [
+      "*You feel a cold wind… Perhaps you should turn back…*",
+      "*Ты чувствуешь холодный ветер... Возможно, стоит повернуть назад...*"
+    ],
+    [
+      "*You found a dusty book that fell off the shelf, a rare volume on \"The Forgotten Mathematics\"*",
+      "*Ты нашёл упавшую с полки пыльную книгу — редкий том «Забытой математики».*"
+    ],
+    [
+      "*You found a dusty book, a rare volume on \"The Forgotten Mathematics\"*",
+      "*Ты нашёл пыльную книгу — редкий том «Забытой математики».*"
+    ],
+    [
+      "*You ignore and continue on your journey. Maybe it's all a lie and the God of Abundance is a good person.*",
+      "*Ты не обращаешь на это внимания и продолжаешь путь. Может, всё это ложь, а Бог Изобилия — хороший человек.*"
+    ],
+    [
+      "*You ignore it and continue on your way.*",
+      "*Ты не обращаешь на это внимания и идёшь дальше.*"
+    ],
+    [
+      "*You learned the Bhaskara formula, something tough to remember and that you'll never use in your life.*",
+      "*Ты выучил формулу Бхаскары — её трудно запомнить, да и в жизни она тебе никогда не пригодится.*"
+    ],
+    [
+      "*You open the notebook and realize you can change your character's name just by writing your full name inside.*",
+      "*Открыв блокнот, ты понимаешь, что можешь изменить имя своего персонажа, просто вписав туда своё полное имя.*"
+    ],
+    [
+      "*You play a tune with two sticks you found on the ground, creating a not-so-pretty melody. Yet, you feel inspired.*",
+      "*Ты играешь мелодию на двух палочках, найденных на земле. Получается не слишком красиво, но вдохновение всё же приходит.*"
+    ],
+    [
+      "*You set fire to a flammable magic page. It explodes in your face.*",
+      "*Ты поджигаешь горючую страницу с заклинанием. Она взрывается прямо у тебя перед лицом.*"
+    ],
+    [
+      "*You've found the Ancient Scroll.*",
+      "*Ты нашёл Древний свиток.*"
+    ],
+    [
+      "*blink blink blink*",
+      "*моргание, моргание, моргание*"
+    ],
+    [
+      "*croak croak*",
+      "*ква-ква*"
+    ],
+    [
+      "*text talking about the first god*",
+      "*текст о первом боге*"
+    ],
+    [
+      "*text*",
+      "*текст*"
+    ],
+    [
+      "+1 Karma for each enemy killed.",
+      "+1 к карме за каждого убитого врага."
+    ],
+    [
+      "+1 MAX LIFE",
+      "+1 к МАКС. ЗДОРОВЬЮ"
+    ],
+    [
+      "+1 STRENGHT",
+      "+1 к СИЛЕ"
+    ],
+    [
+      "+10% MOVE SPEED",
+      "+10% к СКОРОСТИ ПЕРЕДВИЖЕНИЯ"
     ]
   ]
 }
